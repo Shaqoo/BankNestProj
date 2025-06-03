@@ -3,271 +3,275 @@
   "WorkspaceRootPath": "C:\\Users\\ADMIN\\OneDrive\\Desktop\\New folder (2)\\BankNestApp\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{1C17F240-9B44-4FD5-BEC4-5BA73AD67AA9}|Host\\Host.csproj|c:\\users\\admin\\onedrive\\desktop\\new folder (2)\\banknestapp\\host\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1C17F240-9B44-4FD5-BEC4-5BA73AD67AA9}|Host\\Host.csproj|solutionrelative:host\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ADMIN\\OneDrive\\Desktop\\New folder (2)\\BankNestApp\\.gitignore||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:.gitignore||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ADMIN\\OneDrive\\Desktop\\New folder (2)\\BankNestApp\\Imfrastructures\\Configurations\\EntityTypeConfiguration\\CustomerEntityTypeConfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Imfrastructures\\Configurations\\EntityTypeConfiguration\\CustomerEntityTypeConfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ADMIN\\OneDrive\\Desktop\\New folder (2)\\BankNestApp\\Host\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Host\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files\\dotnet\\sdk\\9.0.300\\Sdks\\Microsoft.NET.Sdk.StaticWebAssets\\targets\\Microsoft.NET.Sdk.StaticWebAssets.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{2F9E36BD-E111-4CE2-9969-DC3E1CC8DA81}|Imfrastructures\\Infrastructures.csproj|c:\\users\\admin\\onedrive\\desktop\\new folder (2)\\banknestapp\\imfrastructures\\persistence\\repositories\\customerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{2F9E36BD-E111-4CE2-9969-DC3E1CC8DA81}|Imfrastructures\\Infrastructures.csproj|solutionrelative:imfrastructures\\persistence\\repositories\\customerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ADMIN\\OneDrive\\Desktop\\New folder (2)\\BankNestApp\\Imfrastructures\\Persistence\\Repositories\\AccountRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Imfrastructures\\Persistence\\Repositories\\AccountRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{2F9E36BD-E111-4CE2-9969-DC3E1CC8DA81}|Imfrastructures\\Infrastructures.csproj|c:\\users\\admin\\onedrive\\desktop\\new folder (2)\\banknestapp\\imfrastructures\\persistence\\repositories\\accountrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{2F9E36BD-E111-4CE2-9969-DC3E1CC8DA81}|Imfrastructures\\Infrastructures.csproj|solutionrelative:imfrastructures\\persistence\\repositories\\accountrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ADMIN\\OneDrive\\Desktop\\New folder (2)\\BankNestApp\\Imfrastructures\\Persistence\\Repositories\\CustomerRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Imfrastructures\\Persistence\\Repositories\\CustomerRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{2F9E36BD-E111-4CE2-9969-DC3E1CC8DA81}|Imfrastructures\\Infrastructures.csproj|c:\\users\\admin\\onedrive\\desktop\\new folder (2)\\banknestapp\\imfrastructures\\configurations\\entitytypeconfiguration\\customerentitytypeconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{2F9E36BD-E111-4CE2-9969-DC3E1CC8DA81}|Imfrastructures\\Infrastructures.csproj|solutionrelative:imfrastructures\\configurations\\entitytypeconfiguration\\customerentitytypeconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ADMIN\\OneDrive\\Desktop\\New folder (2)\\BankNestApp\\Imfrastructures\\Persistence\\Context\\BankNestContext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Imfrastructures\\Persistence\\Context\\BankNestContext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{2F9E36BD-E111-4CE2-9969-DC3E1CC8DA81}|Imfrastructures\\Infrastructures.csproj|c:\\users\\admin\\onedrive\\desktop\\new folder (2)\\banknestapp\\imfrastructures\\persistence\\context\\banknestcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{2F9E36BD-E111-4CE2-9969-DC3E1CC8DA81}|Imfrastructures\\Infrastructures.csproj|solutionrelative:imfrastructures\\persistence\\context\\banknestcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ADMIN\\OneDrive\\Desktop\\New folder (2)\\BankNestApp\\Host\\Extentions\\ServiceCollectionExtensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Host\\Extentions\\ServiceCollectionExtensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{1C17F240-9B44-4FD5-BEC4-5BA73AD67AA9}|Host\\Host.csproj|c:\\users\\admin\\onedrive\\desktop\\new folder (2)\\banknestapp\\host\\extentions\\servicecollectionextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1C17F240-9B44-4FD5-BEC4-5BA73AD67AA9}|Host\\Host.csproj|solutionrelative:host\\extentions\\servicecollectionextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ADMIN\\OneDrive\\Desktop\\New folder (2)\\BankNestApp\\Application\\Dto\\TransactionDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Application\\Dto\\TransactionDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E4AC1E58-C342-4E3E-8803-47EDD81FC47E}|Application\\Application.csproj|c:\\users\\admin\\onedrive\\desktop\\new folder (2)\\banknestapp\\application\\dto\\transactiondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E4AC1E58-C342-4E3E-8803-47EDD81FC47E}|Application\\Application.csproj|solutionrelative:application\\dto\\transactiondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ADMIN\\OneDrive\\Desktop\\New folder (2)\\BankNestApp\\Application\\Dto\\Extensions\\Extensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Application\\Dto\\Extensions\\Extensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E4AC1E58-C342-4E3E-8803-47EDD81FC47E}|Application\\Application.csproj|c:\\users\\admin\\onedrive\\desktop\\new folder (2)\\banknestapp\\application\\dto\\extensions\\extensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E4AC1E58-C342-4E3E-8803-47EDD81FC47E}|Application\\Application.csproj|solutionrelative:application\\dto\\extensions\\extensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ADMIN\\OneDrive\\Desktop\\New folder (2)\\BankNestApp\\Application\\Service\\UserService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Application\\Service\\UserService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E4AC1E58-C342-4E3E-8803-47EDD81FC47E}|Application\\Application.csproj|c:\\users\\admin\\onedrive\\desktop\\new folder (2)\\banknestapp\\application\\service\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E4AC1E58-C342-4E3E-8803-47EDD81FC47E}|Application\\Application.csproj|solutionrelative:application\\service\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ADMIN\\OneDrive\\Desktop\\New folder (2)\\BankNestApp\\Application\\Service\\LoanService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Application\\Service\\LoanService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E4AC1E58-C342-4E3E-8803-47EDD81FC47E}|Application\\Application.csproj|c:\\users\\admin\\onedrive\\desktop\\new folder (2)\\banknestapp\\application\\service\\loanservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E4AC1E58-C342-4E3E-8803-47EDD81FC47E}|Application\\Application.csproj|solutionrelative:application\\service\\loanservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ADMIN\\OneDrive\\Desktop\\New folder (2)\\BankNestApp\\Application\\Service\\LoanPenaltyService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Application\\Service\\LoanPenaltyService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E4AC1E58-C342-4E3E-8803-47EDD81FC47E}|Application\\Application.csproj|c:\\users\\admin\\onedrive\\desktop\\new folder (2)\\banknestapp\\application\\service\\loanpenaltyservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E4AC1E58-C342-4E3E-8803-47EDD81FC47E}|Application\\Application.csproj|solutionrelative:application\\service\\loanpenaltyservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ADMIN\\OneDrive\\Desktop\\New folder (2)\\BankNestApp\\Application\\Service\\ComplaintService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Application\\Service\\ComplaintService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E4AC1E58-C342-4E3E-8803-47EDD81FC47E}|Application\\Application.csproj|c:\\users\\admin\\onedrive\\desktop\\new folder (2)\\banknestapp\\application\\service\\complaintservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E4AC1E58-C342-4E3E-8803-47EDD81FC47E}|Application\\Application.csproj|solutionrelative:application\\service\\complaintservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ADMIN\\OneDrive\\Desktop\\New folder (2)\\BankNestApp\\Application\\Service\\AccountService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Application\\Service\\AccountService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E4AC1E58-C342-4E3E-8803-47EDD81FC47E}|Application\\Application.csproj|c:\\users\\admin\\onedrive\\desktop\\new folder (2)\\banknestapp\\application\\service\\accountservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E4AC1E58-C342-4E3E-8803-47EDD81FC47E}|Application\\Application.csproj|solutionrelative:application\\service\\accountservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ADMIN\\OneDrive\\Desktop\\New folder (2)\\BankNestApp\\Application\\Service\\AccountTypeService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Application\\Service\\AccountTypeService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E4AC1E58-C342-4E3E-8803-47EDD81FC47E}|Application\\Application.csproj|c:\\users\\admin\\onedrive\\desktop\\new folder (2)\\banknestapp\\application\\service\\accounttypeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E4AC1E58-C342-4E3E-8803-47EDD81FC47E}|Application\\Application.csproj|solutionrelative:application\\service\\accounttypeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ADMIN\\OneDrive\\Desktop\\New folder (2)\\BankNestApp\\Application\\Service\\AccountOfficerService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Application\\Service\\AccountOfficerService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E4AC1E58-C342-4E3E-8803-47EDD81FC47E}|Application\\Application.csproj|c:\\users\\admin\\onedrive\\desktop\\new folder (2)\\banknestapp\\application\\service\\accountofficerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E4AC1E58-C342-4E3E-8803-47EDD81FC47E}|Application\\Application.csproj|solutionrelative:application\\service\\accountofficerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ADMIN\\OneDrive\\Desktop\\New folder (2)\\BankNestApp\\Application\\Service\\TransactionService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Application\\Service\\TransactionService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E4AC1E58-C342-4E3E-8803-47EDD81FC47E}|Application\\Application.csproj|c:\\users\\admin\\onedrive\\desktop\\new folder (2)\\banknestapp\\application\\service\\transactionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E4AC1E58-C342-4E3E-8803-47EDD81FC47E}|Application\\Application.csproj|solutionrelative:application\\service\\transactionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ADMIN\\OneDrive\\Desktop\\New folder (2)\\BankNestApp\\Domain\\Entities\\Transaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Domain\\Entities\\Transaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{14769DF3-127D-4D7F-83EA-009366A41F45}|Domain\\Domain.csproj|c:\\users\\admin\\onedrive\\desktop\\new folder (2)\\banknestapp\\domain\\entities\\transaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{14769DF3-127D-4D7F-83EA-009366A41F45}|Domain\\Domain.csproj|solutionrelative:domain\\entities\\transaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ADMIN\\OneDrive\\Desktop\\New folder (2)\\BankNestApp\\Application\\Interfaces\\Service\\IAccountService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Application\\Interfaces\\Service\\IAccountService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E4AC1E58-C342-4E3E-8803-47EDD81FC47E}|Application\\Application.csproj|c:\\users\\admin\\onedrive\\desktop\\new folder (2)\\banknestapp\\application\\interfaces\\service\\iaccountservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E4AC1E58-C342-4E3E-8803-47EDD81FC47E}|Application\\Application.csproj|solutionrelative:application\\interfaces\\service\\iaccountservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ADMIN\\OneDrive\\Desktop\\New folder (2)\\BankNestApp\\Host\\Controllers\\AccountController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Host\\Controllers\\AccountController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{1C17F240-9B44-4FD5-BEC4-5BA73AD67AA9}|Host\\Host.csproj|c:\\users\\admin\\onedrive\\desktop\\new folder (2)\\banknestapp\\host\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1C17F240-9B44-4FD5-BEC4-5BA73AD67AA9}|Host\\Host.csproj|solutionrelative:host\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ADMIN\\OneDrive\\Desktop\\New folder (2)\\BankNestApp\\Domain\\Entities\\Customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Domain\\Entities\\Customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{14769DF3-127D-4D7F-83EA-009366A41F45}|Domain\\Domain.csproj|c:\\users\\admin\\onedrive\\desktop\\new folder (2)\\banknestapp\\domain\\entities\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{14769DF3-127D-4D7F-83EA-009366A41F45}|Domain\\Domain.csproj|solutionrelative:domain\\entities\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ADMIN\\OneDrive\\Desktop\\New folder (2)\\BankNestApp\\Domain\\Entities\\Account.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Domain\\Entities\\Account.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{14769DF3-127D-4D7F-83EA-009366A41F45}|Domain\\Domain.csproj|c:\\users\\admin\\onedrive\\desktop\\new folder (2)\\banknestapp\\domain\\entities\\account.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{14769DF3-127D-4D7F-83EA-009366A41F45}|Domain\\Domain.csproj|solutionrelative:domain\\entities\\account.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ADMIN\\OneDrive\\Desktop\\New folder (2)\\BankNestApp\\Imfrastructures\\Configurations\\Extensions\\Extensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Imfrastructures\\Configurations\\Extensions\\Extensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{2F9E36BD-E111-4CE2-9969-DC3E1CC8DA81}|Imfrastructures\\Infrastructures.csproj|c:\\users\\admin\\onedrive\\desktop\\new folder (2)\\banknestapp\\imfrastructures\\configurations\\extensions\\extensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{2F9E36BD-E111-4CE2-9969-DC3E1CC8DA81}|Imfrastructures\\Infrastructures.csproj|solutionrelative:imfrastructures\\configurations\\extensions\\extensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ADMIN\\OneDrive\\Desktop\\New folder (2)\\BankNestApp\\Application\\Dto\\AccountDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Application\\Dto\\AccountDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E4AC1E58-C342-4E3E-8803-47EDD81FC47E}|Application\\Application.csproj|c:\\users\\admin\\onedrive\\desktop\\new folder (2)\\banknestapp\\application\\dto\\accountdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E4AC1E58-C342-4E3E-8803-47EDD81FC47E}|Application\\Application.csproj|solutionrelative:application\\dto\\accountdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ADMIN\\OneDrive\\Desktop\\New folder (2)\\BankNestApp\\Application\\Mapping\\LoanMappingProfile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Application\\Mapping\\LoanMappingProfile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E4AC1E58-C342-4E3E-8803-47EDD81FC47E}|Application\\Application.csproj|c:\\users\\admin\\onedrive\\desktop\\new folder (2)\\banknestapp\\application\\mapping\\loanmappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E4AC1E58-C342-4E3E-8803-47EDD81FC47E}|Application\\Application.csproj|solutionrelative:application\\mapping\\loanmappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ADMIN\\OneDrive\\Desktop\\New folder (2)\\BankNestApp\\Domain\\Entities\\LoanRepayment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Domain\\Entities\\LoanRepayment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{2F9E36BD-E111-4CE2-9969-DC3E1CC8DA81}|Imfrastructures\\Infrastructures.csproj|c:\\users\\admin\\onedrive\\desktop\\new folder (2)\\banknestapp\\imfrastructures\\persistence\\repositories\\transactionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{2F9E36BD-E111-4CE2-9969-DC3E1CC8DA81}|Imfrastructures\\Infrastructures.csproj|solutionrelative:imfrastructures\\persistence\\repositories\\transactionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ADMIN\\OneDrive\\Desktop\\New folder (2)\\BankNestApp\\Imfrastructures\\Persistence\\Repositories\\TransactionRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Imfrastructures\\Persistence\\Repositories\\TransactionRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{14769DF3-127D-4D7F-83EA-009366A41F45}|Domain\\Domain.csproj|c:\\users\\admin\\onedrive\\desktop\\new folder (2)\\banknestapp\\domain\\entities\\loanrepayment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{14769DF3-127D-4D7F-83EA-009366A41F45}|Domain\\Domain.csproj|solutionrelative:domain\\entities\\loanrepayment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ADMIN\\OneDrive\\Desktop\\New folder (2)\\BankNestApp\\Application\\Dto\\CurrencyDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Application\\Dto\\CurrencyDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E4AC1E58-C342-4E3E-8803-47EDD81FC47E}|Application\\Application.csproj|c:\\users\\admin\\onedrive\\desktop\\new folder (2)\\banknestapp\\application\\dto\\currencydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E4AC1E58-C342-4E3E-8803-47EDD81FC47E}|Application\\Application.csproj|solutionrelative:application\\dto\\currencydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ADMIN\\OneDrive\\Desktop\\New folder (2)\\BankNestApp\\Host\\appsettings.Development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Host\\appsettings.Development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{1C17F240-9B44-4FD5-BEC4-5BA73AD67AA9}|Host\\Host.csproj|c:\\users\\admin\\onedrive\\desktop\\new folder (2)\\banknestapp\\host\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{1C17F240-9B44-4FD5-BEC4-5BA73AD67AA9}|Host\\Host.csproj|solutionrelative:host\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ADMIN\\OneDrive\\Desktop\\New folder (2)\\BankNestApp\\Application\\Service\\Send\\SendMessage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Application\\Service\\Send\\SendMessage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E4AC1E58-C342-4E3E-8803-47EDD81FC47E}|Application\\Application.csproj|c:\\users\\admin\\onedrive\\desktop\\new folder (2)\\banknestapp\\application\\service\\send\\sendmessage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E4AC1E58-C342-4E3E-8803-47EDD81FC47E}|Application\\Application.csproj|solutionrelative:application\\service\\send\\sendmessage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ADMIN\\OneDrive\\Desktop\\New folder (2)\\BankNestApp\\Application\\Service\\BankService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Application\\Service\\BankService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E4AC1E58-C342-4E3E-8803-47EDD81FC47E}|Application\\Application.csproj|c:\\users\\admin\\onedrive\\desktop\\new folder (2)\\banknestapp\\application\\service\\bankservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E4AC1E58-C342-4E3E-8803-47EDD81FC47E}|Application\\Application.csproj|solutionrelative:application\\service\\bankservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ADMIN\\OneDrive\\Desktop\\New folder (2)\\BankNestApp\\Host\\Controllers\\WeatherForecastController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Host\\Controllers\\WeatherForecastController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{1C17F240-9B44-4FD5-BEC4-5BA73AD67AA9}|Host\\Host.csproj|c:\\users\\admin\\onedrive\\desktop\\new folder (2)\\banknestapp\\host\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1C17F240-9B44-4FD5-BEC4-5BA73AD67AA9}|Host\\Host.csproj|solutionrelative:host\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ADMIN\\OneDrive\\Desktop\\New folder (2)\\BankNestApp\\Host\\Controllers\\TransactionController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Host\\Controllers\\TransactionController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{1C17F240-9B44-4FD5-BEC4-5BA73AD67AA9}|Host\\Host.csproj|c:\\users\\admin\\onedrive\\desktop\\new folder (2)\\banknestapp\\host\\controllers\\transactioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1C17F240-9B44-4FD5-BEC4-5BA73AD67AA9}|Host\\Host.csproj|solutionrelative:host\\controllers\\transactioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ADMIN\\OneDrive\\Desktop\\New folder (2)\\BankNestApp\\Host\\Hubs\\ComplaintChatHub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Host\\Hubs\\ComplaintChatHub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{1C17F240-9B44-4FD5-BEC4-5BA73AD67AA9}|Host\\Host.csproj|c:\\users\\admin\\onedrive\\desktop\\new folder (2)\\banknestapp\\host\\hubs\\complaintchathub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1C17F240-9B44-4FD5-BEC4-5BA73AD67AA9}|Host\\Host.csproj|solutionrelative:host\\hubs\\complaintchathub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ADMIN\\OneDrive\\Desktop\\New folder (2)\\BankNestApp\\Host\\Host.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Host\\Host.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{1C17F240-9B44-4FD5-BEC4-5BA73AD67AA9}|Host\\Host.csproj|c:\\users\\admin\\onedrive\\desktop\\new folder (2)\\banknestapp\\host\\host.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
-      "RelativeMoniker": "D:0:0:{1C17F240-9B44-4FD5-BEC4-5BA73AD67AA9}|Host\\Host.csproj|solutionrelative:host\\host.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ADMIN\\OneDrive\\Desktop\\New folder (2)\\BankNestApp\\Host\\Controllers\\LoanController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Host\\Controllers\\LoanController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{1C17F240-9B44-4FD5-BEC4-5BA73AD67AA9}|Host\\Host.csproj|c:\\users\\admin\\onedrive\\desktop\\new folder (2)\\banknestapp\\host\\controllers\\loancontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1C17F240-9B44-4FD5-BEC4-5BA73AD67AA9}|Host\\Host.csproj|solutionrelative:host\\controllers\\loancontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ADMIN\\OneDrive\\Desktop\\New folder (2)\\BankNestApp\\Host\\Controllers\\ComplaintController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Host\\Controllers\\ComplaintController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{1C17F240-9B44-4FD5-BEC4-5BA73AD67AA9}|Host\\Host.csproj|c:\\users\\admin\\onedrive\\desktop\\new folder (2)\\banknestapp\\host\\controllers\\complaintcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1C17F240-9B44-4FD5-BEC4-5BA73AD67AA9}|Host\\Host.csproj|solutionrelative:host\\controllers\\complaintcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ADMIN\\OneDrive\\Desktop\\New folder (2)\\BankNestApp\\Host\\Controllers\\ComplaintChatController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Host\\Controllers\\ComplaintChatController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{1C17F240-9B44-4FD5-BEC4-5BA73AD67AA9}|Host\\Host.csproj|c:\\users\\admin\\onedrive\\desktop\\new folder (2)\\banknestapp\\host\\controllers\\complaintchatcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1C17F240-9B44-4FD5-BEC4-5BA73AD67AA9}|Host\\Host.csproj|solutionrelative:host\\controllers\\complaintchatcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ADMIN\\OneDrive\\Desktop\\New folder (2)\\BankNestApp\\Application\\DefaultLogger\\LoginAttempts.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Application\\DefaultLogger\\LoginAttempts.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{14769DF3-127D-4D7F-83EA-009366A41F45}|Domain\\Domain.csproj|c:\\users\\admin\\onedrive\\desktop\\new folder (2)\\banknestapp\\domain\\entities\\loan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{14769DF3-127D-4D7F-83EA-009366A41F45}|Domain\\Domain.csproj|solutionrelative:domain\\entities\\loan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ADMIN\\OneDrive\\Desktop\\New folder (2)\\BankNestApp\\Application\\Interfaces\\Service\\ILoanService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Application\\Interfaces\\Service\\ILoanService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E4AC1E58-C342-4E3E-8803-47EDD81FC47E}|Application\\Application.csproj|c:\\users\\admin\\onedrive\\desktop\\new folder (2)\\banknestapp\\application\\defaultlogger\\loginattempts.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{E4AC1E58-C342-4E3E-8803-47EDD81FC47E}|Application\\Application.csproj|solutionrelative:application\\defaultlogger\\loginattempts.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ADMIN\\OneDrive\\Desktop\\New folder (2)\\BankNestApp\\Application\\Dto\\LoanDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Application\\Dto\\LoanDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E4AC1E58-C342-4E3E-8803-47EDD81FC47E}|Application\\Application.csproj|c:\\users\\admin\\onedrive\\desktop\\new folder (2)\\banknestapp\\application\\interfaces\\service\\iloanservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E4AC1E58-C342-4E3E-8803-47EDD81FC47E}|Application\\Application.csproj|solutionrelative:application\\interfaces\\service\\iloanservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ADMIN\\OneDrive\\Desktop\\New folder (2)\\BankNestApp\\Domain\\Entities\\Loan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Domain\\Entities\\Loan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E4AC1E58-C342-4E3E-8803-47EDD81FC47E}|Application\\Application.csproj|c:\\users\\admin\\onedrive\\desktop\\new folder (2)\\banknestapp\\application\\dto\\loandto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E4AC1E58-C342-4E3E-8803-47EDD81FC47E}|Application\\Application.csproj|solutionrelative:application\\dto\\loandto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ADMIN\\OneDrive\\Desktop\\New folder (2)\\BankNestApp\\Imfrastructures\\Migrations\\20250520231914_PPPP.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Imfrastructures\\Migrations\\20250520231914_PPPP.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{2F9E36BD-E111-4CE2-9969-DC3E1CC8DA81}|Imfrastructures\\Infrastructures.csproj|c:\\users\\admin\\onedrive\\desktop\\new folder (2)\\banknestapp\\imfrastructures\\configurations\\entitytypeconfiguration\\loanentitytypeconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{2F9E36BD-E111-4CE2-9969-DC3E1CC8DA81}|Imfrastructures\\Infrastructures.csproj|solutionrelative:imfrastructures\\configurations\\entitytypeconfiguration\\loanentitytypeconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ADMIN\\OneDrive\\Desktop\\New folder (2)\\BankNestApp\\Imfrastructures\\Configurations\\EntityTypeConfiguration\\LoanEntityTypeConfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Imfrastructures\\Configurations\\EntityTypeConfiguration\\LoanEntityTypeConfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{1C17F240-9B44-4FD5-BEC4-5BA73AD67AA9}|Host\\Host.csproj|c:\\users\\admin\\onedrive\\desktop\\new folder (2)\\banknestapp\\host\\hubs\\loannotificationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1C17F240-9B44-4FD5-BEC4-5BA73AD67AA9}|Host\\Host.csproj|solutionrelative:host\\hubs\\loannotificationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ADMIN\\OneDrive\\Desktop\\New folder (2)\\BankNestApp\\Imfrastructures\\Migrations\\20250520231413_LLLLL.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Imfrastructures\\Migrations\\20250520231413_LLLLL.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{1C17F240-9B44-4FD5-BEC4-5BA73AD67AA9}|Host\\Host.csproj|c:\\users\\admin\\onedrive\\desktop\\new folder (2)\\banknestapp\\host\\hubs\\loannotificationhub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1C17F240-9B44-4FD5-BEC4-5BA73AD67AA9}|Host\\Host.csproj|solutionrelative:host\\hubs\\loannotificationhub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ADMIN\\OneDrive\\Desktop\\New folder (2)\\BankNestApp\\Imfrastructures\\Migrations\\20250520231156_LastTime.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Imfrastructures\\Migrations\\20250520231156_LastTime.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E4AC1E58-C342-4E3E-8803-47EDD81FC47E}|Application\\Application.csproj|c:\\users\\admin\\onedrive\\desktop\\new folder (2)\\banknestapp\\application\\dto\\loanrepaymentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E4AC1E58-C342-4E3E-8803-47EDD81FC47E}|Application\\Application.csproj|solutionrelative:application\\dto\\loanrepaymentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ADMIN\\OneDrive\\Desktop\\New folder (2)\\BankNestApp\\Host\\Hubs\\LoanNotificationService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Host\\Hubs\\LoanNotificationService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E4AC1E58-C342-4E3E-8803-47EDD81FC47E}|Application\\Application.csproj|c:\\users\\admin\\onedrive\\desktop\\new folder (2)\\banknestapp\\application\\dto\\result.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E4AC1E58-C342-4E3E-8803-47EDD81FC47E}|Application\\Application.csproj|solutionrelative:application\\dto\\result.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ADMIN\\OneDrive\\Desktop\\New folder (2)\\BankNestApp\\Host\\Hubs\\LoanNotificationHub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Host\\Hubs\\LoanNotificationHub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E4AC1E58-C342-4E3E-8803-47EDD81FC47E}|Application\\Application.csproj|c:\\users\\admin\\onedrive\\desktop\\new folder (2)\\banknestapp\\application\\interfaces\\service\\iloannotificationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E4AC1E58-C342-4E3E-8803-47EDD81FC47E}|Application\\Application.csproj|solutionrelative:application\\interfaces\\service\\iloannotificationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ADMIN\\OneDrive\\Desktop\\New folder (2)\\BankNestApp\\Application\\Dto\\LoanRepaymentDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Application\\Dto\\LoanRepaymentDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{2F9E36BD-E111-4CE2-9969-DC3E1CC8DA81}|Imfrastructures\\Infrastructures.csproj|c:\\users\\admin\\onedrive\\desktop\\new folder (2)\\banknestapp\\imfrastructures\\persistence\\repositories\\loanrepaymentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{2F9E36BD-E111-4CE2-9969-DC3E1CC8DA81}|Imfrastructures\\Infrastructures.csproj|solutionrelative:imfrastructures\\persistence\\repositories\\loanrepaymentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ADMIN\\OneDrive\\Desktop\\New folder (2)\\BankNestApp\\Application\\Dto\\Result.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Application\\Dto\\Result.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{2F9E36BD-E111-4CE2-9969-DC3E1CC8DA81}|Imfrastructures\\Infrastructures.csproj|c:\\users\\admin\\onedrive\\desktop\\new folder (2)\\banknestapp\\imfrastructures\\persistence\\repositories\\loanrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{2F9E36BD-E111-4CE2-9969-DC3E1CC8DA81}|Imfrastructures\\Infrastructures.csproj|solutionrelative:imfrastructures\\persistence\\repositories\\loanrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ADMIN\\OneDrive\\Desktop\\New folder (2)\\BankNestApp\\Application\\Interfaces\\Service\\ILoanNotificationService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Application\\Interfaces\\Service\\ILoanNotificationService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E4AC1E58-C342-4E3E-8803-47EDD81FC47E}|Application\\Application.csproj|c:\\users\\admin\\onedrive\\desktop\\new folder (2)\\banknestapp\\application\\interfaces\\repository\\iloanrepaymentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E4AC1E58-C342-4E3E-8803-47EDD81FC47E}|Application\\Application.csproj|solutionrelative:application\\interfaces\\repository\\iloanrepaymentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ADMIN\\OneDrive\\Desktop\\New folder (2)\\BankNestApp\\Imfrastructures\\Persistence\\Repositories\\LoanRepaymentRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Imfrastructures\\Persistence\\Repositories\\LoanRepaymentRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E4AC1E58-C342-4E3E-8803-47EDD81FC47E}|Application\\Application.csproj|c:\\users\\admin\\onedrive\\desktop\\new folder (2)\\banknestapp\\application\\interfaces\\repository\\iloanrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E4AC1E58-C342-4E3E-8803-47EDD81FC47E}|Application\\Application.csproj|solutionrelative:application\\interfaces\\repository\\iloanrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ADMIN\\OneDrive\\Desktop\\New folder (2)\\BankNestApp\\Imfrastructures\\Persistence\\Repositories\\LoanRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Imfrastructures\\Persistence\\Repositories\\LoanRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{2F9E36BD-E111-4CE2-9969-DC3E1CC8DA81}|Imfrastructures\\Infrastructures.csproj|c:\\users\\admin\\onedrive\\desktop\\new folder (2)\\banknestapp\\imfrastructures\\persistence\\repositories\\complaintrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{2F9E36BD-E111-4CE2-9969-DC3E1CC8DA81}|Imfrastructures\\Infrastructures.csproj|solutionrelative:imfrastructures\\persistence\\repositories\\complaintrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ADMIN\\OneDrive\\Desktop\\New folder (2)\\BankNestApp\\Application\\Interfaces\\Repository\\ILoanRepaymentRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Application\\Interfaces\\Repository\\ILoanRepaymentRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E4AC1E58-C342-4E3E-8803-47EDD81FC47E}|Application\\Application.csproj|c:\\users\\admin\\onedrive\\desktop\\new folder (2)\\banknestapp\\application\\dto\\penaltydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E4AC1E58-C342-4E3E-8803-47EDD81FC47E}|Application\\Application.csproj|solutionrelative:application\\dto\\penaltydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ADMIN\\OneDrive\\Desktop\\New folder (2)\\BankNestApp\\Application\\Interfaces\\Repository\\ILoanRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Application\\Interfaces\\Repository\\ILoanRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E4AC1E58-C342-4E3E-8803-47EDD81FC47E}|Application\\Application.csproj|c:\\users\\admin\\onedrive\\desktop\\new folder (2)\\banknestapp\\application\\dto\\loanapplicationdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E4AC1E58-C342-4E3E-8803-47EDD81FC47E}|Application\\Application.csproj|solutionrelative:application\\dto\\loanapplicationdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ADMIN\\OneDrive\\Desktop\\New folder (2)\\BankNestApp\\Imfrastructures\\Persistence\\Repositories\\ComplaintRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Imfrastructures\\Persistence\\Repositories\\ComplaintRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{14769DF3-127D-4D7F-83EA-009366A41F45}|Domain\\Domain.csproj|c:\\users\\admin\\onedrive\\desktop\\new folder (2)\\banknestapp\\domain\\enums\\documenttype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{14769DF3-127D-4D7F-83EA-009366A41F45}|Domain\\Domain.csproj|solutionrelative:domain\\enums\\documenttype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ADMIN\\OneDrive\\Desktop\\New folder (2)\\BankNestApp\\Application\\Dto\\PenaltyDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Application\\Dto\\PenaltyDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{14769DF3-127D-4D7F-83EA-009366A41F45}|Domain\\Domain.csproj|c:\\users\\admin\\onedrive\\desktop\\new folder (2)\\banknestapp\\domain\\enums\\loanapplicationstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{14769DF3-127D-4D7F-83EA-009366A41F45}|Domain\\Domain.csproj|solutionrelative:domain\\enums\\loanapplicationstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ADMIN\\OneDrive\\Desktop\\New folder (2)\\BankNestApp\\Application\\Dto\\LoanApplicationDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Application\\Dto\\LoanApplicationDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{1C17F240-9B44-4FD5-BEC4-5BA73AD67AA9}|Host\\Host.csproj|c:\\users\\admin\\onedrive\\desktop\\new folder (2)\\banknestapp\\host\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1C17F240-9B44-4FD5-BEC4-5BA73AD67AA9}|Host\\Host.csproj|solutionrelative:host\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ADMIN\\OneDrive\\Desktop\\New folder (2)\\BankNestApp\\Domain\\Enums\\DocumentType.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Domain\\Enums\\DocumentType.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E4AC1E58-C342-4E3E-8803-47EDD81FC47E}|Application\\Application.csproj|c:\\users\\admin\\onedrive\\desktop\\new folder (2)\\banknestapp\\application\\interfaces\\service\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E4AC1E58-C342-4E3E-8803-47EDD81FC47E}|Application\\Application.csproj|solutionrelative:application\\interfaces\\service\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ADMIN\\OneDrive\\Desktop\\New folder (2)\\BankNestApp\\Domain\\Enums\\LoanApplicationStatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Domain\\Enums\\LoanApplicationStatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{2F9E36BD-E111-4CE2-9969-DC3E1CC8DA81}|Imfrastructures\\Infrastructures.csproj|c:\\users\\admin\\onedrive\\desktop\\new folder (2)\\banknestapp\\imfrastructures\\migrations\\20250519095225_email.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{2F9E36BD-E111-4CE2-9969-DC3E1CC8DA81}|Imfrastructures\\Infrastructures.csproj|solutionrelative:imfrastructures\\migrations\\20250519095225_email.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ADMIN\\OneDrive\\Desktop\\New folder (2)\\BankNestApp\\Application\\Dto\\UserDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Application\\Dto\\UserDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E4AC1E58-C342-4E3E-8803-47EDD81FC47E}|Application\\Application.csproj|c:\\users\\admin\\onedrive\\desktop\\new folder (2)\\banknestapp\\application\\dto\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E4AC1E58-C342-4E3E-8803-47EDD81FC47E}|Application\\Application.csproj|solutionrelative:application\\dto\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ADMIN\\OneDrive\\Desktop\\New folder (2)\\BankNestApp\\Imfrastructures\\Migrations\\20250519095225_email.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Imfrastructures\\Migrations\\20250519095225_email.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{14769DF3-127D-4D7F-83EA-009366A41F45}|Domain\\Domain.csproj|c:\\users\\admin\\onedrive\\desktop\\new folder (2)\\banknestapp\\domain\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{14769DF3-127D-4D7F-83EA-009366A41F45}|Domain\\Domain.csproj|solutionrelative:domain\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ADMIN\\OneDrive\\Desktop\\New folder (2)\\BankNestApp\\Host\\Controllers\\UserController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Host\\Controllers\\UserController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E4AC1E58-C342-4E3E-8803-47EDD81FC47E}|Application\\Application.csproj|c:\\users\\admin\\onedrive\\desktop\\new folder (2)\\banknestapp\\application\\interfaces\\service\\icomplaintservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E4AC1E58-C342-4E3E-8803-47EDD81FC47E}|Application\\Application.csproj|solutionrelative:application\\interfaces\\service\\icomplaintservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ADMIN\\OneDrive\\Desktop\\New folder (2)\\BankNestApp\\Application\\Interfaces\\Service\\IUserService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Application\\Interfaces\\Service\\IUserService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{14769DF3-127D-4D7F-83EA-009366A41F45}|Domain\\Domain.csproj|c:\\users\\admin\\onedrive\\desktop\\new folder (2)\\banknestapp\\domain\\entities\\accountofficer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{14769DF3-127D-4D7F-83EA-009366A41F45}|Domain\\Domain.csproj|solutionrelative:domain\\entities\\accountofficer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ADMIN\\OneDrive\\Desktop\\New folder (2)\\BankNestApp\\Domain\\Entities\\User.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Domain\\Entities\\User.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{2F9E36BD-E111-4CE2-9969-DC3E1CC8DA81}|Imfrastructures\\Infrastructures.csproj|c:\\users\\admin\\onedrive\\desktop\\new folder (2)\\banknestapp\\imfrastructures\\migrations\\20250520231914_pppp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{2F9E36BD-E111-4CE2-9969-DC3E1CC8DA81}|Imfrastructures\\Infrastructures.csproj|solutionrelative:imfrastructures\\migrations\\20250520231914_pppp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ADMIN\\OneDrive\\Desktop\\New folder (2)\\BankNestApp\\Application\\Interfaces\\Service\\IComplaintService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Application\\Interfaces\\Service\\IComplaintService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{2F9E36BD-E111-4CE2-9969-DC3E1CC8DA81}|Imfrastructures\\Infrastructures.csproj|c:\\users\\admin\\onedrive\\desktop\\new folder (2)\\banknestapp\\imfrastructures\\migrations\\20250520231413_lllll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{2F9E36BD-E111-4CE2-9969-DC3E1CC8DA81}|Imfrastructures\\Infrastructures.csproj|solutionrelative:imfrastructures\\migrations\\20250520231413_lllll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{2F9E36BD-E111-4CE2-9969-DC3E1CC8DA81}|Imfrastructures\\Infrastructures.csproj|c:\\users\\admin\\onedrive\\desktop\\new folder (2)\\banknestapp\\imfrastructures\\migrations\\20250520231156_lasttime.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{2F9E36BD-E111-4CE2-9969-DC3E1CC8DA81}|Imfrastructures\\Infrastructures.csproj|solutionrelative:imfrastructures\\migrations\\20250520231156_lasttime.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ADMIN\\OneDrive\\Desktop\\New folder (2)\\BankNestApp\\Domain\\Entities\\AccountOfficer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Domain\\Entities\\AccountOfficer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -277,7 +281,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 4,
+          "SelectedChildIndex": 1,
           "Children": [
             {
               "$type": "Bookmark",
@@ -285,19 +289,37 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 0,
+              "Title": ".gitignore",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\OneDrive\\Desktop\\New folder (2)\\BankNestApp\\.gitignore",
+              "RelativeDocumentMoniker": ".gitignore",
+              "ToolTip": "C:\\Users\\ADMIN\\OneDrive\\Desktop\\New folder (2)\\BankNestApp\\.gitignore",
+              "RelativeToolTip": ".gitignore",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-06-03T11:31:11.302Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
               "Title": "CustomerEntityTypeConfiguration.cs",
               "DocumentMoniker": "C:\\Users\\ADMIN\\OneDrive\\Desktop\\New folder (2)\\BankNestApp\\Imfrastructures\\Configurations\\EntityTypeConfiguration\\CustomerEntityTypeConfiguration.cs",
               "RelativeDocumentMoniker": "Imfrastructures\\Configurations\\EntityTypeConfiguration\\CustomerEntityTypeConfiguration.cs",
               "ToolTip": "C:\\Users\\ADMIN\\OneDrive\\Desktop\\New folder (2)\\BankNestApp\\Imfrastructures\\Configurations\\EntityTypeConfiguration\\CustomerEntityTypeConfiguration.cs",
               "RelativeToolTip": "Imfrastructures\\Configurations\\EntityTypeConfiguration\\CustomerEntityTypeConfiguration.cs",
-              "ViewState": "AgIAAA8AAAAAAAAAAAAAABsAAAAaAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAaAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-05-25T08:26:07.874Z"
+              "WhenOpened": "2025-05-25T08:26:07.874Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 4,
               "Title": "AccountRepository.cs",
               "DocumentMoniker": "C:\\Users\\ADMIN\\OneDrive\\Desktop\\New folder (2)\\BankNestApp\\Imfrastructures\\Persistence\\Repositories\\AccountRepository.cs",
               "RelativeDocumentMoniker": "Imfrastructures\\Persistence\\Repositories\\AccountRepository.cs",
@@ -309,7 +331,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 5,
               "Title": "CustomerRepository.cs",
               "DocumentMoniker": "C:\\Users\\ADMIN\\OneDrive\\Desktop\\New folder (2)\\BankNestApp\\Imfrastructures\\Persistence\\Repositories\\CustomerRepository.cs",
               "RelativeDocumentMoniker": "Imfrastructures\\Persistence\\Repositories\\CustomerRepository.cs",
@@ -321,20 +343,20 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 2,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\ADMIN\\OneDrive\\Desktop\\New folder (2)\\BankNestApp\\Host\\Program.cs",
               "RelativeDocumentMoniker": "Host\\Program.cs",
               "ToolTip": "C:\\Users\\ADMIN\\OneDrive\\Desktop\\New folder (2)\\BankNestApp\\Host\\Program.cs",
               "RelativeToolTip": "Host\\Program.cs",
-              "ViewState": "AgIAAD0AAAAAAAAAAAAewEcAAAABAAAAAAAAAA==",
+              "ViewState": "AgIAADcAAAAAAAAAAAAewEcAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-05-19T23:09:43.779Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 3,
               "Title": "Microsoft.NET.Sdk.StaticWebAssets.targets",
               "DocumentMoniker": "C:\\Program Files\\dotnet\\sdk\\9.0.300\\Sdks\\Microsoft.NET.Sdk.StaticWebAssets\\targets\\Microsoft.NET.Sdk.StaticWebAssets.targets",
               "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\..\\Program Files\\dotnet\\sdk\\9.0.300\\Sdks\\Microsoft.NET.Sdk.StaticWebAssets\\targets\\Microsoft.NET.Sdk.StaticWebAssets.targets",
@@ -342,16 +364,11 @@
               "RelativeToolTip": "..\\..\\..\\..\\..\\..\\Program Files\\dotnet\\sdk\\9.0.300\\Sdks\\Microsoft.NET.Sdk.StaticWebAssets\\targets\\Microsoft.NET.Sdk.StaticWebAssets.targets",
               "ViewState": "AgIAAF0CAAAAAAAAAAASwGYCAAAEAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
-              "WhenOpened": "2025-05-25T08:55:03.582Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+              "WhenOpened": "2025-05-25T08:55:03.582Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 6,
               "Title": "BankNestContext.cs",
               "DocumentMoniker": "C:\\Users\\ADMIN\\OneDrive\\Desktop\\New folder (2)\\BankNestApp\\Imfrastructures\\Persistence\\Context\\BankNestContext.cs",
               "RelativeDocumentMoniker": "Imfrastructures\\Persistence\\Context\\BankNestContext.cs",
@@ -363,7 +380,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 7,
               "Title": "ServiceCollectionExtensions.cs",
               "DocumentMoniker": "C:\\Users\\ADMIN\\OneDrive\\Desktop\\New folder (2)\\BankNestApp\\Host\\Extentions\\ServiceCollectionExtensions.cs",
               "RelativeDocumentMoniker": "Host\\Extentions\\ServiceCollectionExtensions.cs",
@@ -375,7 +392,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 8,
               "Title": "TransactionDto.cs",
               "DocumentMoniker": "C:\\Users\\ADMIN\\OneDrive\\Desktop\\New folder (2)\\BankNestApp\\Application\\Dto\\TransactionDto.cs",
               "RelativeDocumentMoniker": "Application\\Dto\\TransactionDto.cs",
@@ -387,7 +404,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 9,
               "Title": "Extensions.cs",
               "DocumentMoniker": "C:\\Users\\ADMIN\\OneDrive\\Desktop\\New folder (2)\\BankNestApp\\Application\\Dto\\Extensions\\Extensions.cs",
               "RelativeDocumentMoniker": "Application\\Dto\\Extensions\\Extensions.cs",
@@ -399,7 +416,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 10,
               "Title": "UserService.cs",
               "DocumentMoniker": "C:\\Users\\ADMIN\\OneDrive\\Desktop\\New folder (2)\\BankNestApp\\Application\\Service\\UserService.cs",
               "RelativeDocumentMoniker": "Application\\Service\\UserService.cs",
@@ -411,7 +428,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 11,
               "Title": "LoanService.cs",
               "DocumentMoniker": "C:\\Users\\ADMIN\\OneDrive\\Desktop\\New folder (2)\\BankNestApp\\Application\\Service\\LoanService.cs",
               "RelativeDocumentMoniker": "Application\\Service\\LoanService.cs",
@@ -423,7 +440,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 12,
               "Title": "LoanPenaltyService.cs",
               "DocumentMoniker": "C:\\Users\\ADMIN\\OneDrive\\Desktop\\New folder (2)\\BankNestApp\\Application\\Service\\LoanPenaltyService.cs",
               "RelativeDocumentMoniker": "Application\\Service\\LoanPenaltyService.cs",
@@ -435,7 +452,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 13,
               "Title": "ComplaintService.cs",
               "DocumentMoniker": "C:\\Users\\ADMIN\\OneDrive\\Desktop\\New folder (2)\\BankNestApp\\Application\\Service\\ComplaintService.cs",
               "RelativeDocumentMoniker": "Application\\Service\\ComplaintService.cs",
@@ -447,7 +464,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 14,
               "Title": "AccountService.cs",
               "DocumentMoniker": "C:\\Users\\ADMIN\\OneDrive\\Desktop\\New folder (2)\\BankNestApp\\Application\\Service\\AccountService.cs",
               "RelativeDocumentMoniker": "Application\\Service\\AccountService.cs",
@@ -459,7 +476,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
+              "DocumentIndex": 15,
               "Title": "AccountTypeService.cs",
               "DocumentMoniker": "C:\\Users\\ADMIN\\OneDrive\\Desktop\\New folder (2)\\BankNestApp\\Application\\Service\\AccountTypeService.cs",
               "RelativeDocumentMoniker": "Application\\Service\\AccountTypeService.cs",
@@ -471,7 +488,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
+              "DocumentIndex": 16,
               "Title": "AccountOfficerService.cs",
               "DocumentMoniker": "C:\\Users\\ADMIN\\OneDrive\\Desktop\\New folder (2)\\BankNestApp\\Application\\Service\\AccountOfficerService.cs",
               "RelativeDocumentMoniker": "Application\\Service\\AccountOfficerService.cs",
@@ -483,7 +500,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 16,
+              "DocumentIndex": 17,
               "Title": "TransactionService.cs",
               "DocumentMoniker": "C:\\Users\\ADMIN\\OneDrive\\Desktop\\New folder (2)\\BankNestApp\\Application\\Service\\TransactionService.cs",
               "RelativeDocumentMoniker": "Application\\Service\\TransactionService.cs",
@@ -495,7 +512,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 17,
+              "DocumentIndex": 18,
               "Title": "Transaction.cs",
               "DocumentMoniker": "C:\\Users\\ADMIN\\OneDrive\\Desktop\\New folder (2)\\BankNestApp\\Domain\\Entities\\Transaction.cs",
               "RelativeDocumentMoniker": "Domain\\Entities\\Transaction.cs",
@@ -507,7 +524,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 18,
+              "DocumentIndex": 19,
               "Title": "IAccountService.cs",
               "DocumentMoniker": "C:\\Users\\ADMIN\\OneDrive\\Desktop\\New folder (2)\\BankNestApp\\Application\\Interfaces\\Service\\IAccountService.cs",
               "RelativeDocumentMoniker": "Application\\Interfaces\\Service\\IAccountService.cs",
@@ -519,7 +536,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 19,
+              "DocumentIndex": 20,
               "Title": "AccountController.cs",
               "DocumentMoniker": "C:\\Users\\ADMIN\\OneDrive\\Desktop\\New folder (2)\\BankNestApp\\Host\\Controllers\\AccountController.cs",
               "RelativeDocumentMoniker": "Host\\Controllers\\AccountController.cs",
@@ -531,7 +548,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 20,
+              "DocumentIndex": 21,
               "Title": "Customer.cs",
               "DocumentMoniker": "C:\\Users\\ADMIN\\OneDrive\\Desktop\\New folder (2)\\BankNestApp\\Domain\\Entities\\Customer.cs",
               "RelativeDocumentMoniker": "Domain\\Entities\\Customer.cs",
@@ -543,7 +560,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 21,
+              "DocumentIndex": 22,
               "Title": "Account.cs",
               "DocumentMoniker": "C:\\Users\\ADMIN\\OneDrive\\Desktop\\New folder (2)\\BankNestApp\\Domain\\Entities\\Account.cs",
               "RelativeDocumentMoniker": "Domain\\Entities\\Account.cs",
@@ -555,7 +572,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 22,
+              "DocumentIndex": 23,
               "Title": "Extensions.cs",
               "DocumentMoniker": "C:\\Users\\ADMIN\\OneDrive\\Desktop\\New folder (2)\\BankNestApp\\Imfrastructures\\Configurations\\Extensions\\Extensions.cs",
               "RelativeDocumentMoniker": "Imfrastructures\\Configurations\\Extensions\\Extensions.cs",
@@ -567,7 +584,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 23,
+              "DocumentIndex": 24,
               "Title": "AccountDto.cs",
               "DocumentMoniker": "C:\\Users\\ADMIN\\OneDrive\\Desktop\\New folder (2)\\BankNestApp\\Application\\Dto\\AccountDto.cs",
               "RelativeDocumentMoniker": "Application\\Dto\\AccountDto.cs",
@@ -579,7 +596,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 24,
+              "DocumentIndex": 25,
               "Title": "LoanMappingProfile.cs",
               "DocumentMoniker": "C:\\Users\\ADMIN\\OneDrive\\Desktop\\New folder (2)\\BankNestApp\\Application\\Mapping\\LoanMappingProfile.cs",
               "RelativeDocumentMoniker": "Application\\Mapping\\LoanMappingProfile.cs",
@@ -603,7 +620,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 25,
+              "DocumentIndex": 27,
               "Title": "TransactionRepository.cs",
               "DocumentMoniker": "C:\\Users\\ADMIN\\OneDrive\\Desktop\\New folder (2)\\BankNestApp\\Imfrastructures\\Persistence\\Repositories\\TransactionRepository.cs",
               "RelativeDocumentMoniker": "Imfrastructures\\Persistence\\Repositories\\TransactionRepository.cs",
@@ -615,7 +632,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 27,
+              "DocumentIndex": 28,
               "Title": "CurrencyDto.cs",
               "DocumentMoniker": "C:\\Users\\ADMIN\\OneDrive\\Desktop\\New folder (2)\\BankNestApp\\Application\\Dto\\CurrencyDto.cs",
               "RelativeDocumentMoniker": "Application\\Dto\\CurrencyDto.cs",
@@ -627,7 +644,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 28,
+              "DocumentIndex": 29,
               "Title": "appsettings.Development.json",
               "DocumentMoniker": "C:\\Users\\ADMIN\\OneDrive\\Desktop\\New folder (2)\\BankNestApp\\Host\\appsettings.Development.json",
               "RelativeDocumentMoniker": "Host\\appsettings.Development.json",
@@ -639,7 +656,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 29,
+              "DocumentIndex": 30,
               "Title": "SendMessage.cs",
               "DocumentMoniker": "C:\\Users\\ADMIN\\OneDrive\\Desktop\\New folder (2)\\BankNestApp\\Application\\Service\\Send\\SendMessage.cs",
               "RelativeDocumentMoniker": "Application\\Service\\Send\\SendMessage.cs",
@@ -651,7 +668,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 30,
+              "DocumentIndex": 31,
               "Title": "BankService.cs",
               "DocumentMoniker": "C:\\Users\\ADMIN\\OneDrive\\Desktop\\New folder (2)\\BankNestApp\\Application\\Service\\BankService.cs",
               "RelativeDocumentMoniker": "Application\\Service\\BankService.cs",
@@ -663,7 +680,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 31,
+              "DocumentIndex": 32,
               "Title": "WeatherForecastController.cs",
               "DocumentMoniker": "C:\\Users\\ADMIN\\OneDrive\\Desktop\\New folder (2)\\BankNestApp\\Host\\Controllers\\WeatherForecastController.cs",
               "RelativeDocumentMoniker": "Host\\Controllers\\WeatherForecastController.cs",
@@ -675,7 +692,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 32,
+              "DocumentIndex": 33,
               "Title": "TransactionController.cs",
               "DocumentMoniker": "C:\\Users\\ADMIN\\OneDrive\\Desktop\\New folder (2)\\BankNestApp\\Host\\Controllers\\TransactionController.cs",
               "RelativeDocumentMoniker": "Host\\Controllers\\TransactionController.cs",
@@ -687,7 +704,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 33,
+              "DocumentIndex": 34,
               "Title": "ComplaintChatHub.cs",
               "DocumentMoniker": "C:\\Users\\ADMIN\\OneDrive\\Desktop\\New folder (2)\\BankNestApp\\Host\\Hubs\\ComplaintChatHub.cs",
               "RelativeDocumentMoniker": "Host\\Hubs\\ComplaintChatHub.cs",
@@ -699,7 +716,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 34,
+              "DocumentIndex": 35,
               "Title": "Host.csproj",
               "DocumentMoniker": "C:\\Users\\ADMIN\\OneDrive\\Desktop\\New folder (2)\\BankNestApp\\Host\\Host.csproj",
               "RelativeDocumentMoniker": "Host\\Host.csproj",
@@ -707,12 +724,11 @@
               "RelativeToolTip": "Host\\Host.csproj",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2025-05-19T23:25:40.617Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-05-19T23:25:40.617Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 35,
+              "DocumentIndex": 36,
               "Title": "LoanController.cs",
               "DocumentMoniker": "C:\\Users\\ADMIN\\OneDrive\\Desktop\\New folder (2)\\BankNestApp\\Host\\Controllers\\LoanController.cs",
               "RelativeDocumentMoniker": "Host\\Controllers\\LoanController.cs",
@@ -724,7 +740,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 36,
+              "DocumentIndex": 37,
               "Title": "ComplaintController.cs",
               "DocumentMoniker": "C:\\Users\\ADMIN\\OneDrive\\Desktop\\New folder (2)\\BankNestApp\\Host\\Controllers\\ComplaintController.cs",
               "RelativeDocumentMoniker": "Host\\Controllers\\ComplaintController.cs",
@@ -736,7 +752,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 37,
+              "DocumentIndex": 38,
               "Title": "ComplaintChatController.cs",
               "DocumentMoniker": "C:\\Users\\ADMIN\\OneDrive\\Desktop\\New folder (2)\\BankNestApp\\Host\\Controllers\\ComplaintChatController.cs",
               "RelativeDocumentMoniker": "Host\\Controllers\\ComplaintChatController.cs",
@@ -784,7 +800,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 38,
+              "DocumentIndex": 42,
               "Title": "Loan.cs",
               "DocumentMoniker": "C:\\Users\\ADMIN\\OneDrive\\Desktop\\New folder (2)\\BankNestApp\\Domain\\Entities\\Loan.cs",
               "RelativeDocumentMoniker": "Domain\\Entities\\Loan.cs",
@@ -796,7 +812,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 64,
+              "DocumentIndex": 43,
               "Title": "20250520231914_PPPP.cs",
               "DocumentMoniker": "C:\\Users\\ADMIN\\OneDrive\\Desktop\\New folder (2)\\BankNestApp\\Imfrastructures\\Migrations\\20250520231914_PPPP.cs",
               "RelativeDocumentMoniker": "Imfrastructures\\Migrations\\20250520231914_PPPP.cs",
@@ -808,7 +824,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 42,
+              "DocumentIndex": 44,
               "Title": "LoanEntityTypeConfiguration.cs",
               "DocumentMoniker": "C:\\Users\\ADMIN\\OneDrive\\Desktop\\New folder (2)\\BankNestApp\\Imfrastructures\\Configurations\\EntityTypeConfiguration\\LoanEntityTypeConfiguration.cs",
               "RelativeDocumentMoniker": "Imfrastructures\\Configurations\\EntityTypeConfiguration\\LoanEntityTypeConfiguration.cs",
@@ -820,7 +836,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 65,
+              "DocumentIndex": 45,
               "Title": "20250520231413_LLLLL.cs",
               "DocumentMoniker": "C:\\Users\\ADMIN\\OneDrive\\Desktop\\New folder (2)\\BankNestApp\\Imfrastructures\\Migrations\\20250520231413_LLLLL.cs",
               "RelativeDocumentMoniker": "Imfrastructures\\Migrations\\20250520231413_LLLLL.cs",
@@ -832,7 +848,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 66,
+              "DocumentIndex": 46,
               "Title": "20250520231156_LastTime.cs",
               "DocumentMoniker": "C:\\Users\\ADMIN\\OneDrive\\Desktop\\New folder (2)\\BankNestApp\\Imfrastructures\\Migrations\\20250520231156_LastTime.cs",
               "RelativeDocumentMoniker": "Imfrastructures\\Migrations\\20250520231156_LastTime.cs",
@@ -844,7 +860,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 43,
+              "DocumentIndex": 47,
               "Title": "LoanNotificationService.cs",
               "DocumentMoniker": "C:\\Users\\ADMIN\\OneDrive\\Desktop\\New folder (2)\\BankNestApp\\Host\\Hubs\\LoanNotificationService.cs",
               "RelativeDocumentMoniker": "Host\\Hubs\\LoanNotificationService.cs",
@@ -856,7 +872,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 44,
+              "DocumentIndex": 48,
               "Title": "LoanNotificationHub.cs",
               "DocumentMoniker": "C:\\Users\\ADMIN\\OneDrive\\Desktop\\New folder (2)\\BankNestApp\\Host\\Hubs\\LoanNotificationHub.cs",
               "RelativeDocumentMoniker": "Host\\Hubs\\LoanNotificationHub.cs",
@@ -868,7 +884,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 45,
+              "DocumentIndex": 49,
               "Title": "LoanRepaymentDto.cs",
               "DocumentMoniker": "C:\\Users\\ADMIN\\OneDrive\\Desktop\\New folder (2)\\BankNestApp\\Application\\Dto\\LoanRepaymentDto.cs",
               "RelativeDocumentMoniker": "Application\\Dto\\LoanRepaymentDto.cs",
@@ -880,7 +896,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 46,
+              "DocumentIndex": 50,
               "Title": "Result.cs",
               "DocumentMoniker": "C:\\Users\\ADMIN\\OneDrive\\Desktop\\New folder (2)\\BankNestApp\\Application\\Dto\\Result.cs",
               "RelativeDocumentMoniker": "Application\\Dto\\Result.cs",
@@ -892,7 +908,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 47,
+              "DocumentIndex": 51,
               "Title": "ILoanNotificationService.cs",
               "DocumentMoniker": "C:\\Users\\ADMIN\\OneDrive\\Desktop\\New folder (2)\\BankNestApp\\Application\\Interfaces\\Service\\ILoanNotificationService.cs",
               "RelativeDocumentMoniker": "Application\\Interfaces\\Service\\ILoanNotificationService.cs",
@@ -904,7 +920,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 48,
+              "DocumentIndex": 52,
               "Title": "LoanRepaymentRepository.cs",
               "DocumentMoniker": "C:\\Users\\ADMIN\\OneDrive\\Desktop\\New folder (2)\\BankNestApp\\Imfrastructures\\Persistence\\Repositories\\LoanRepaymentRepository.cs",
               "RelativeDocumentMoniker": "Imfrastructures\\Persistence\\Repositories\\LoanRepaymentRepository.cs",
@@ -916,7 +932,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 49,
+              "DocumentIndex": 53,
               "Title": "LoanRepository.cs",
               "DocumentMoniker": "C:\\Users\\ADMIN\\OneDrive\\Desktop\\New folder (2)\\BankNestApp\\Imfrastructures\\Persistence\\Repositories\\LoanRepository.cs",
               "RelativeDocumentMoniker": "Imfrastructures\\Persistence\\Repositories\\LoanRepository.cs",
@@ -928,7 +944,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 50,
+              "DocumentIndex": 54,
               "Title": "ILoanRepaymentRepository.cs",
               "DocumentMoniker": "C:\\Users\\ADMIN\\OneDrive\\Desktop\\New folder (2)\\BankNestApp\\Application\\Interfaces\\Repository\\ILoanRepaymentRepository.cs",
               "RelativeDocumentMoniker": "Application\\Interfaces\\Repository\\ILoanRepaymentRepository.cs",
@@ -940,7 +956,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 51,
+              "DocumentIndex": 55,
               "Title": "ILoanRepository.cs",
               "DocumentMoniker": "C:\\Users\\ADMIN\\OneDrive\\Desktop\\New folder (2)\\BankNestApp\\Application\\Interfaces\\Repository\\ILoanRepository.cs",
               "RelativeDocumentMoniker": "Application\\Interfaces\\Repository\\ILoanRepository.cs",
@@ -952,7 +968,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 52,
+              "DocumentIndex": 56,
               "Title": "ComplaintRepository.cs",
               "DocumentMoniker": "C:\\Users\\ADMIN\\OneDrive\\Desktop\\New folder (2)\\BankNestApp\\Imfrastructures\\Persistence\\Repositories\\ComplaintRepository.cs",
               "RelativeDocumentMoniker": "Imfrastructures\\Persistence\\Repositories\\ComplaintRepository.cs",
@@ -964,7 +980,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 53,
+              "DocumentIndex": 57,
               "Title": "PenaltyDto.cs",
               "DocumentMoniker": "C:\\Users\\ADMIN\\OneDrive\\Desktop\\New folder (2)\\BankNestApp\\Application\\Dto\\PenaltyDto.cs",
               "RelativeDocumentMoniker": "Application\\Dto\\PenaltyDto.cs",
@@ -976,7 +992,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 54,
+              "DocumentIndex": 58,
               "Title": "LoanApplicationDto.cs",
               "DocumentMoniker": "C:\\Users\\ADMIN\\OneDrive\\Desktop\\New folder (2)\\BankNestApp\\Application\\Dto\\LoanApplicationDto.cs",
               "RelativeDocumentMoniker": "Application\\Dto\\LoanApplicationDto.cs",
@@ -988,7 +1004,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 55,
+              "DocumentIndex": 59,
               "Title": "DocumentType.cs",
               "DocumentMoniker": "C:\\Users\\ADMIN\\OneDrive\\Desktop\\New folder (2)\\BankNestApp\\Domain\\Enums\\DocumentType.cs",
               "RelativeDocumentMoniker": "Domain\\Enums\\DocumentType.cs",
@@ -1000,7 +1016,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 56,
+              "DocumentIndex": 60,
               "Title": "LoanApplicationStatus.cs",
               "DocumentMoniker": "C:\\Users\\ADMIN\\OneDrive\\Desktop\\New folder (2)\\BankNestApp\\Domain\\Enums\\LoanApplicationStatus.cs",
               "RelativeDocumentMoniker": "Domain\\Enums\\LoanApplicationStatus.cs",
@@ -1012,7 +1028,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 60,
+              "DocumentIndex": 61,
               "Title": "UserDto.cs",
               "DocumentMoniker": "C:\\Users\\ADMIN\\OneDrive\\Desktop\\New folder (2)\\BankNestApp\\Application\\Dto\\UserDto.cs",
               "RelativeDocumentMoniker": "Application\\Dto\\UserDto.cs",
@@ -1024,7 +1040,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 59,
+              "DocumentIndex": 62,
               "Title": "20250519095225_email.cs",
               "DocumentMoniker": "C:\\Users\\ADMIN\\OneDrive\\Desktop\\New folder (2)\\BankNestApp\\Imfrastructures\\Migrations\\20250519095225_email.cs",
               "RelativeDocumentMoniker": "Imfrastructures\\Migrations\\20250519095225_email.cs",
@@ -1036,7 +1052,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 57,
+              "DocumentIndex": 63,
               "Title": "UserController.cs",
               "DocumentMoniker": "C:\\Users\\ADMIN\\OneDrive\\Desktop\\New folder (2)\\BankNestApp\\Host\\Controllers\\UserController.cs",
               "RelativeDocumentMoniker": "Host\\Controllers\\UserController.cs",
@@ -1048,7 +1064,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 58,
+              "DocumentIndex": 64,
               "Title": "IUserService.cs",
               "DocumentMoniker": "C:\\Users\\ADMIN\\OneDrive\\Desktop\\New folder (2)\\BankNestApp\\Application\\Interfaces\\Service\\IUserService.cs",
               "RelativeDocumentMoniker": "Application\\Interfaces\\Service\\IUserService.cs",
@@ -1060,7 +1076,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 61,
+              "DocumentIndex": 65,
               "Title": "User.cs",
               "DocumentMoniker": "C:\\Users\\ADMIN\\OneDrive\\Desktop\\New folder (2)\\BankNestApp\\Domain\\Entities\\User.cs",
               "RelativeDocumentMoniker": "Domain\\Entities\\User.cs",
@@ -1072,7 +1088,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 62,
+              "DocumentIndex": 66,
               "Title": "IComplaintService.cs",
               "DocumentMoniker": "C:\\Users\\ADMIN\\OneDrive\\Desktop\\New folder (2)\\BankNestApp\\Application\\Interfaces\\Service\\IComplaintService.cs",
               "RelativeDocumentMoniker": "Application\\Interfaces\\Service\\IComplaintService.cs",
@@ -1084,7 +1100,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 63,
+              "DocumentIndex": 67,
               "Title": "AccountOfficer.cs",
               "DocumentMoniker": "C:\\Users\\ADMIN\\OneDrive\\Desktop\\New folder (2)\\BankNestApp\\Domain\\Entities\\AccountOfficer.cs",
               "RelativeDocumentMoniker": "Domain\\Entities\\AccountOfficer.cs",
@@ -1093,6 +1109,10 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-05-18T19:45:13.682Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
             }
           ]
         }

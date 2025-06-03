@@ -1,0 +1,13 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\Application",
+    "\\Domain\\Entities",
+    "\\Host",
+    "\\Imfrastructures",
+    "\\Imfrastructures\\Configurations",
+    "\\Imfrastructures\\Configurations\\EntityTypeConfiguration"
+  ],
+  "SelectedNode": "\\Domain",
+  "PreviewInSolutionExplorer": false
+}
