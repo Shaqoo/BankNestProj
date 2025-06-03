@@ -1,0 +1,1035 @@
+2025-05-03 01:03:38.634 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7246/api/AccountType - null null
+2025-05-03 01:03:38.634 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7246/api/Bank - null null
+2025-05-03 01:03:38.667 +02:00 [INF] CORS policy execution successful.
+2025-05-03 01:03:38.667 +02:00 [INF] CORS policy execution successful.
+2025-05-03 01:03:38.670 +02:00 [INF] Executing endpoint 'Host.Controllers.BankController.GetAllBanks (Host)'
+2025-05-03 01:03:38.671 +02:00 [INF] Executing endpoint 'Host.Controllers.AccountTypeController.GetAllAccountTypes (Host)'
+2025-05-03 01:03:38.678 +02:00 [INF] Route matched with {action = "GetAllBanks", controller = "Bank"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllBanks() on controller Host.Controllers.BankController (Host).
+2025-05-03 01:03:38.680 +02:00 [INF] Route matched with {action = "GetAllAccountTypes", controller = "AccountType"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllAccountTypes() on controller Host.Controllers.AccountTypeController (Host).
+2025-05-03 01:03:38.728 +02:00 [INF] Executing action method Host.Controllers.BankController.GetAllBanks (Host) - Validation state: "Valid"
+2025-05-03 01:03:38.768 +02:00 [INF] Executing action method Host.Controllers.AccountTypeController.GetAllAccountTypes (Host) - Validation state: "Valid"
+2025-05-03 01:03:38.893 +02:00 [INF] Executed DbCommand (26ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT b."Id", b."DateCreated", b."Location", b."LogoUrl", b."Name"
+FROM "Bank" AS b
+2025-05-03 01:03:38.894 +02:00 [INF] Executed DbCommand (4ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."CreatedBy", a."DailyLimit", a."DateCreated", a."Description", a."IsDeleted", a."MaximumBalance", a."MinimumBalance", a."Name", a."OpeningBalance"
+FROM "AccountTypes" AS a
+2025-05-03 01:03:38.897 +02:00 [INF] Executed action method Host.Controllers.BankController.GetAllBanks (Host), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 164.7935ms.
+2025-05-03 01:03:38.899 +02:00 [INF] Executed action method Host.Controllers.AccountTypeController.GetAllAccountTypes (Host), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 119.7627ms.
+2025-05-03 01:03:38.901 +02:00 [INF] Executing OkObjectResult, writing value of type 'Application.Dto.Result`1[[System.Collections.Generic.ICollection`1[[Application.Dto.BankDto, Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-05-03 01:03:38.902 +02:00 [INF] Executing OkObjectResult, writing value of type 'Application.Dto.Result`1[[System.Collections.Generic.ICollection`1[[Application.Dto.AccountTypeDto, Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-05-03 01:03:38.906 +02:00 [INF] Executed action Host.Controllers.AccountTypeController.GetAllAccountTypes (Host) in 175.002ms
+2025-05-03 01:03:38.907 +02:00 [INF] Executed endpoint 'Host.Controllers.AccountTypeController.GetAllAccountTypes (Host)'
+2025-05-03 01:03:38.909 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7246/api/AccountType - 200 null application/json; charset=utf-8 276.106ms
+2025-05-03 01:03:38.904 +02:00 [INF] Executed action Host.Controllers.BankController.GetAllBanks (Host) in 221.8067ms
+2025-05-03 01:03:38.914 +02:00 [INF] Executed endpoint 'Host.Controllers.BankController.GetAllBanks (Host)'
+2025-05-03 01:03:38.915 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7246/api/Bank - 200 null application/json; charset=utf-8 282.2208ms
+2025-05-03 01:03:38.931 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7246/images/47ee5b6d-072a-4e2a-9576-54149ba583c3 .jpeg - null null
+2025-05-03 01:03:38.931 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7246/images/2f3687af-183c-4c09-958e-51037c5329e7 .png - null null
+2025-05-03 01:03:38.931 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7246/images/2d8b5f25-bb10-4de2-a450-22cb67b96561 .jpeg - null null
+2025-05-03 01:03:38.931 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7246/images/f9ea47b7-2150-4660-b306-3d45d9afd6b6 .jpeg - null null
+2025-05-03 01:03:38.937 +02:00 [INF] The file /images/47ee5b6d-072a-4e2a-9576-54149ba583c3 .jpeg was not modified
+2025-05-03 01:03:38.938 +02:00 [INF] The file /images/2f3687af-183c-4c09-958e-51037c5329e7 .png was not modified
+2025-05-03 01:03:38.941 +02:00 [INF] The file /images/2d8b5f25-bb10-4de2-a450-22cb67b96561 .jpeg was not modified
+2025-05-03 01:03:38.943 +02:00 [INF] The file /images/f9ea47b7-2150-4660-b306-3d45d9afd6b6 .jpeg was not modified
+2025-05-03 01:03:38.944 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7246/images/47ee5b6d-072a-4e2a-9576-54149ba583c3 .jpeg - 304 null image/jpeg 13.7454ms
+2025-05-03 01:03:38.946 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7246/images/2f3687af-183c-4c09-958e-51037c5329e7 .png - 304 null image/png 14.9515ms
+2025-05-03 01:03:38.947 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7246/images/2d8b5f25-bb10-4de2-a450-22cb67b96561 .jpeg - 304 null image/jpeg 15.9671ms
+2025-05-03 01:03:38.958 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7246/images/1351541d-3421-4399-8f20-e9eddf6ec28a .jpeg - null null
+2025-05-03 01:03:38.951 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7246/images/acc2611a-ccf5-43a8-a85a-8cfa15a83afd .jpeg - null null
+2025-05-03 01:03:38.954 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7246/images/1b907574-e4db-41a9-8d44-32c389466428 .jpeg - null null
+2025-05-03 01:03:38.948 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7246/images/f9ea47b7-2150-4660-b306-3d45d9afd6b6 .jpeg - 304 null image/jpeg 16.9746ms
+2025-05-03 01:03:38.961 +02:00 [INF] The file /images/1351541d-3421-4399-8f20-e9eddf6ec28a .jpeg was not modified
+2025-05-03 01:03:38.963 +02:00 [INF] The file /images/acc2611a-ccf5-43a8-a85a-8cfa15a83afd .jpeg was not modified
+2025-05-03 01:03:38.966 +02:00 [INF] The file /images/1b907574-e4db-41a9-8d44-32c389466428 .jpeg was not modified
+2025-05-03 01:03:38.974 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7246/images/1b907574-e4db-41a9-8d44-32c389466428 .jpeg - 304 null image/jpeg 19.297ms
+2025-05-03 01:03:38.972 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7246/images/acc2611a-ccf5-43a8-a85a-8cfa15a83afd .jpeg - 304 null image/jpeg 21.0666ms
+2025-05-03 01:03:38.971 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7246/images/1351541d-3421-4399-8f20-e9eddf6ec28a .jpeg - 304 null image/jpeg 12.9093ms
+2025-05-03 01:05:42.008 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7246/api/AccountType - null null
+2025-05-03 01:05:42.014 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7246/api/Bank - null null
+2025-05-03 01:05:42.017 +02:00 [INF] CORS policy execution successful.
+2025-05-03 01:05:42.021 +02:00 [INF] Executing endpoint 'Host.Controllers.AccountTypeController.GetAllAccountTypes (Host)'
+2025-05-03 01:05:42.022 +02:00 [INF] Route matched with {action = "GetAllAccountTypes", controller = "AccountType"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllAccountTypes() on controller Host.Controllers.AccountTypeController (Host).
+2025-05-03 01:05:42.020 +02:00 [INF] CORS policy execution successful.
+2025-05-03 01:05:42.029 +02:00 [INF] Executing endpoint 'Host.Controllers.BankController.GetAllBanks (Host)'
+2025-05-03 01:05:42.057 +02:00 [INF] Executing action method Host.Controllers.AccountTypeController.GetAllAccountTypes (Host) - Validation state: "Valid"
+2025-05-03 01:05:42.058 +02:00 [INF] Route matched with {action = "GetAllBanks", controller = "Bank"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllBanks() on controller Host.Controllers.BankController (Host).
+2025-05-03 01:05:42.068 +02:00 [INF] Executed DbCommand (8ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."CreatedBy", a."DailyLimit", a."DateCreated", a."Description", a."IsDeleted", a."MaximumBalance", a."MinimumBalance", a."Name", a."OpeningBalance"
+FROM "AccountTypes" AS a
+2025-05-03 01:05:42.120 +02:00 [INF] Executing action method Host.Controllers.BankController.GetAllBanks (Host) - Validation state: "Valid"
+2025-05-03 01:05:42.137 +02:00 [INF] Executed action method Host.Controllers.AccountTypeController.GetAllAccountTypes (Host), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 77.1326ms.
+2025-05-03 01:05:42.141 +02:00 [INF] Executing OkObjectResult, writing value of type 'Application.Dto.Result`1[[System.Collections.Generic.ICollection`1[[Application.Dto.AccountTypeDto, Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-05-03 01:05:42.144 +02:00 [INF] Executed action Host.Controllers.AccountTypeController.GetAllAccountTypes (Host) in 119.9307ms
+2025-05-03 01:05:42.145 +02:00 [INF] Executed endpoint 'Host.Controllers.AccountTypeController.GetAllAccountTypes (Host)'
+2025-05-03 01:05:42.144 +02:00 [INF] Executed DbCommand (6ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT b."Id", b."DateCreated", b."Location", b."LogoUrl", b."Name"
+FROM "Bank" AS b
+2025-05-03 01:05:42.146 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7246/api/AccountType - 200 null application/json; charset=utf-8 138.4232ms
+2025-05-03 01:05:42.149 +02:00 [INF] Executed action method Host.Controllers.BankController.GetAllBanks (Host), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 11.7638ms.
+2025-05-03 01:05:42.154 +02:00 [INF] Executing OkObjectResult, writing value of type 'Application.Dto.Result`1[[System.Collections.Generic.ICollection`1[[Application.Dto.BankDto, Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-05-03 01:05:42.156 +02:00 [INF] Executed action Host.Controllers.BankController.GetAllBanks (Host) in 90.2498ms
+2025-05-03 01:05:42.157 +02:00 [INF] Executed endpoint 'Host.Controllers.BankController.GetAllBanks (Host)'
+2025-05-03 01:05:42.160 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7246/api/Bank - 200 null application/json; charset=utf-8 145.8437ms
+2025-05-03 01:06:38.305 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7246/api/AccountType - null null
+2025-05-03 01:06:38.305 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7246/api/Bank - null null
+2025-05-03 01:06:38.329 +02:00 [INF] CORS policy execution successful.
+2025-05-03 01:06:38.330 +02:00 [INF] Executing endpoint 'Host.Controllers.BankController.GetAllBanks (Host)'
+2025-05-03 01:06:38.325 +02:00 [INF] CORS policy execution successful.
+2025-05-03 01:06:38.331 +02:00 [INF] Route matched with {action = "GetAllBanks", controller = "Bank"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllBanks() on controller Host.Controllers.BankController (Host).
+2025-05-03 01:06:38.333 +02:00 [INF] Executing endpoint 'Host.Controllers.AccountTypeController.GetAllAccountTypes (Host)'
+2025-05-03 01:06:38.355 +02:00 [INF] Executing action method Host.Controllers.BankController.GetAllBanks (Host) - Validation state: "Valid"
+2025-05-03 01:06:38.356 +02:00 [INF] Route matched with {action = "GetAllAccountTypes", controller = "AccountType"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllAccountTypes() on controller Host.Controllers.AccountTypeController (Host).
+2025-05-03 01:06:38.369 +02:00 [INF] Executed DbCommand (11ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT b."Id", b."DateCreated", b."Location", b."LogoUrl", b."Name"
+FROM "Bank" AS b
+2025-05-03 01:06:38.402 +02:00 [INF] Executing action method Host.Controllers.AccountTypeController.GetAllAccountTypes (Host) - Validation state: "Valid"
+2025-05-03 01:06:38.405 +02:00 [INF] Executed action method Host.Controllers.BankController.GetAllBanks (Host), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 47.867ms.
+2025-05-03 01:06:38.408 +02:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."CreatedBy", a."DailyLimit", a."DateCreated", a."Description", a."IsDeleted", a."MaximumBalance", a."MinimumBalance", a."Name", a."OpeningBalance"
+FROM "AccountTypes" AS a
+2025-05-03 01:06:38.410 +02:00 [INF] Executing OkObjectResult, writing value of type 'Application.Dto.Result`1[[System.Collections.Generic.ICollection`1[[Application.Dto.BankDto, Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-05-03 01:06:38.413 +02:00 [INF] Executed action method Host.Controllers.AccountTypeController.GetAllAccountTypes (Host), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 6.3587ms.
+2025-05-03 01:06:38.415 +02:00 [INF] Executed action Host.Controllers.BankController.GetAllBanks (Host) in 79.6453ms
+2025-05-03 01:06:38.417 +02:00 [INF] Executing OkObjectResult, writing value of type 'Application.Dto.Result`1[[System.Collections.Generic.ICollection`1[[Application.Dto.AccountTypeDto, Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-05-03 01:06:38.419 +02:00 [INF] Executed endpoint 'Host.Controllers.BankController.GetAllBanks (Host)'
+2025-05-03 01:06:38.420 +02:00 [INF] Executed action Host.Controllers.AccountTypeController.GetAllAccountTypes (Host) in 43.4827ms
+2025-05-03 01:06:38.422 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7246/api/Bank - 200 null application/json; charset=utf-8 117.243ms
+2025-05-03 01:06:38.423 +02:00 [INF] Executed endpoint 'Host.Controllers.AccountTypeController.GetAllAccountTypes (Host)'
+2025-05-03 01:06:38.428 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7246/api/AccountType - 200 null application/json; charset=utf-8 124.0499ms
+2025-05-03 01:06:43.234 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7246/api/AccountType - null null
+2025-05-03 01:06:43.235 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7246/api/Bank - null null
+2025-05-03 01:06:43.236 +02:00 [INF] CORS policy execution successful.
+2025-05-03 01:06:43.239 +02:00 [INF] CORS policy execution successful.
+2025-05-03 01:06:43.239 +02:00 [INF] Executing endpoint 'Host.Controllers.AccountTypeController.GetAllAccountTypes (Host)'
+2025-05-03 01:06:43.240 +02:00 [INF] Executing endpoint 'Host.Controllers.BankController.GetAllBanks (Host)'
+2025-05-03 01:06:43.241 +02:00 [INF] Route matched with {action = "GetAllAccountTypes", controller = "AccountType"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllAccountTypes() on controller Host.Controllers.AccountTypeController (Host).
+2025-05-03 01:06:43.242 +02:00 [INF] Route matched with {action = "GetAllBanks", controller = "Bank"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllBanks() on controller Host.Controllers.BankController (Host).
+2025-05-03 01:06:43.267 +02:00 [INF] Executing action method Host.Controllers.AccountTypeController.GetAllAccountTypes (Host) - Validation state: "Valid"
+2025-05-03 01:06:43.291 +02:00 [INF] Executing action method Host.Controllers.BankController.GetAllBanks (Host) - Validation state: "Valid"
+2025-05-03 01:06:43.296 +02:00 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."CreatedBy", a."DailyLimit", a."DateCreated", a."Description", a."IsDeleted", a."MaximumBalance", a."MinimumBalance", a."Name", a."OpeningBalance"
+FROM "AccountTypes" AS a
+2025-05-03 01:06:43.298 +02:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT b."Id", b."DateCreated", b."Location", b."LogoUrl", b."Name"
+FROM "Bank" AS b
+2025-05-03 01:06:43.302 +02:00 [INF] Executed action method Host.Controllers.AccountTypeController.GetAllAccountTypes (Host), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 9.1709ms.
+2025-05-03 01:06:43.304 +02:00 [INF] Executed action method Host.Controllers.BankController.GetAllBanks (Host), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 9.2192ms.
+2025-05-03 01:06:43.306 +02:00 [INF] Executing OkObjectResult, writing value of type 'Application.Dto.Result`1[[System.Collections.Generic.ICollection`1[[Application.Dto.AccountTypeDto, Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-05-03 01:06:43.308 +02:00 [INF] Executing OkObjectResult, writing value of type 'Application.Dto.Result`1[[System.Collections.Generic.ICollection`1[[Application.Dto.BankDto, Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-05-03 01:06:43.309 +02:00 [INF] Executed action Host.Controllers.AccountTypeController.GetAllAccountTypes (Host) in 65.0838ms
+2025-05-03 01:06:43.311 +02:00 [INF] Executed action Host.Controllers.BankController.GetAllBanks (Host) in 40.568ms
+2025-05-03 01:06:43.312 +02:00 [INF] Executed endpoint 'Host.Controllers.AccountTypeController.GetAllAccountTypes (Host)'
+2025-05-03 01:06:43.316 +02:00 [INF] Executed endpoint 'Host.Controllers.BankController.GetAllBanks (Host)'
+2025-05-03 01:06:43.317 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7246/api/AccountType - 200 null application/json; charset=utf-8 83.5111ms
+2025-05-03 01:06:43.318 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7246/api/Bank - 200 null application/json; charset=utf-8 83.2379ms
+2025-05-03 01:07:12.196 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7246/api/Bank - null null
+2025-05-03 01:07:12.196 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7246/api/AccountType - null null
+2025-05-03 01:07:12.215 +02:00 [INF] CORS policy execution successful.
+2025-05-03 01:07:12.217 +02:00 [INF] CORS policy execution successful.
+2025-05-03 01:07:12.218 +02:00 [INF] Executing endpoint 'Host.Controllers.BankController.GetAllBanks (Host)'
+2025-05-03 01:07:12.219 +02:00 [INF] Executing endpoint 'Host.Controllers.AccountTypeController.GetAllAccountTypes (Host)'
+2025-05-03 01:07:12.220 +02:00 [INF] Route matched with {action = "GetAllBanks", controller = "Bank"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllBanks() on controller Host.Controllers.BankController (Host).
+2025-05-03 01:07:12.221 +02:00 [INF] Route matched with {action = "GetAllAccountTypes", controller = "AccountType"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllAccountTypes() on controller Host.Controllers.AccountTypeController (Host).
+2025-05-03 01:07:12.244 +02:00 [INF] Executing action method Host.Controllers.BankController.GetAllBanks (Host) - Validation state: "Valid"
+2025-05-03 01:07:12.264 +02:00 [INF] Executing action method Host.Controllers.AccountTypeController.GetAllAccountTypes (Host) - Validation state: "Valid"
+2025-05-03 01:07:12.267 +02:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT b."Id", b."DateCreated", b."Location", b."LogoUrl", b."Name"
+FROM "Bank" AS b
+2025-05-03 01:07:12.270 +02:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."CreatedBy", a."DailyLimit", a."DateCreated", a."Description", a."IsDeleted", a."MaximumBalance", a."MinimumBalance", a."Name", a."OpeningBalance"
+FROM "AccountTypes" AS a
+2025-05-03 01:07:12.273 +02:00 [INF] Executed action method Host.Controllers.BankController.GetAllBanks (Host), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 7.3083ms.
+2025-05-03 01:07:12.275 +02:00 [INF] Executed action method Host.Controllers.AccountTypeController.GetAllAccountTypes (Host), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 6.7975ms.
+2025-05-03 01:07:12.277 +02:00 [INF] Executing OkObjectResult, writing value of type 'Application.Dto.Result`1[[System.Collections.Generic.ICollection`1[[Application.Dto.BankDto, Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-05-03 01:07:12.279 +02:00 [INF] Executing OkObjectResult, writing value of type 'Application.Dto.Result`1[[System.Collections.Generic.ICollection`1[[Application.Dto.AccountTypeDto, Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-05-03 01:07:12.281 +02:00 [INF] Executed action Host.Controllers.BankController.GetAllBanks (Host) in 56.949ms
+2025-05-03 01:07:12.283 +02:00 [INF] Executed action Host.Controllers.AccountTypeController.GetAllAccountTypes (Host) in 35.0861ms
+2025-05-03 01:07:12.284 +02:00 [INF] Executed endpoint 'Host.Controllers.BankController.GetAllBanks (Host)'
+2025-05-03 01:07:12.285 +02:00 [INF] Executed endpoint 'Host.Controllers.AccountTypeController.GetAllAccountTypes (Host)'
+2025-05-03 01:07:12.287 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7246/api/Bank - 200 null application/json; charset=utf-8 91.1026ms
+2025-05-03 01:07:12.288 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7246/api/AccountType - 200 null application/json; charset=utf-8 92.4907ms
+2025-05-03 01:07:14.119 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7246/api/AccountType - null null
+2025-05-03 01:07:14.127 +02:00 [INF] CORS policy execution successful.
+2025-05-03 01:07:14.128 +02:00 [INF] Executing endpoint 'Host.Controllers.AccountTypeController.GetAllAccountTypes (Host)'
+2025-05-03 01:07:14.129 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7246/api/Bank - null null
+2025-05-03 01:07:14.130 +02:00 [INF] Route matched with {action = "GetAllAccountTypes", controller = "AccountType"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllAccountTypes() on controller Host.Controllers.AccountTypeController (Host).
+2025-05-03 01:07:14.132 +02:00 [INF] CORS policy execution successful.
+2025-05-03 01:07:14.159 +02:00 [INF] Executing action method Host.Controllers.AccountTypeController.GetAllAccountTypes (Host) - Validation state: "Valid"
+2025-05-03 01:07:14.159 +02:00 [INF] Executing endpoint 'Host.Controllers.BankController.GetAllBanks (Host)'
+2025-05-03 01:07:14.162 +02:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."CreatedBy", a."DailyLimit", a."DateCreated", a."Description", a."IsDeleted", a."MaximumBalance", a."MinimumBalance", a."Name", a."OpeningBalance"
+FROM "AccountTypes" AS a
+2025-05-03 01:07:14.162 +02:00 [INF] Route matched with {action = "GetAllBanks", controller = "Bank"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllBanks() on controller Host.Controllers.BankController (Host).
+2025-05-03 01:07:14.166 +02:00 [INF] Executed action method Host.Controllers.AccountTypeController.GetAllAccountTypes (Host), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 4.8492ms.
+2025-05-03 01:07:14.184 +02:00 [INF] Executing action method Host.Controllers.BankController.GetAllBanks (Host) - Validation state: "Valid"
+2025-05-03 01:07:14.185 +02:00 [INF] Executing OkObjectResult, writing value of type 'Application.Dto.Result`1[[System.Collections.Generic.ICollection`1[[Application.Dto.AccountTypeDto, Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-05-03 01:07:14.188 +02:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT b."Id", b."DateCreated", b."Location", b."LogoUrl", b."Name"
+FROM "Bank" AS b
+2025-05-03 01:07:14.190 +02:00 [INF] Executed action Host.Controllers.AccountTypeController.GetAllAccountTypes (Host) in 52.5216ms
+2025-05-03 01:07:14.192 +02:00 [INF] Executed action method Host.Controllers.BankController.GetAllBanks (Host), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 5.703ms.
+2025-05-03 01:07:14.193 +02:00 [INF] Executed endpoint 'Host.Controllers.AccountTypeController.GetAllAccountTypes (Host)'
+2025-05-03 01:07:14.195 +02:00 [INF] Executing OkObjectResult, writing value of type 'Application.Dto.Result`1[[System.Collections.Generic.ICollection`1[[Application.Dto.BankDto, Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-05-03 01:07:14.196 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7246/api/AccountType - 200 null application/json; charset=utf-8 77.641ms
+2025-05-03 01:07:14.198 +02:00 [INF] Executed action Host.Controllers.BankController.GetAllBanks (Host) in 30.0755ms
+2025-05-03 01:07:14.202 +02:00 [INF] Executed endpoint 'Host.Controllers.BankController.GetAllBanks (Host)'
+2025-05-03 01:07:14.204 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7246/api/Bank - 200 null application/json; charset=utf-8 75.0006ms
+2025-05-03 01:07:15.267 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7246/api/AccountType - null null
+2025-05-03 01:07:15.270 +02:00 [INF] CORS policy execution successful.
+2025-05-03 01:07:15.272 +02:00 [INF] Executing endpoint 'Host.Controllers.AccountTypeController.GetAllAccountTypes (Host)'
+2025-05-03 01:07:15.272 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7246/api/Bank - null null
+2025-05-03 01:07:15.273 +02:00 [INF] Route matched with {action = "GetAllAccountTypes", controller = "AccountType"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllAccountTypes() on controller Host.Controllers.AccountTypeController (Host).
+2025-05-03 01:07:15.275 +02:00 [INF] CORS policy execution successful.
+2025-05-03 01:07:15.299 +02:00 [INF] Executing action method Host.Controllers.AccountTypeController.GetAllAccountTypes (Host) - Validation state: "Valid"
+2025-05-03 01:07:15.299 +02:00 [INF] Executing endpoint 'Host.Controllers.BankController.GetAllBanks (Host)'
+2025-05-03 01:07:15.304 +02:00 [INF] Route matched with {action = "GetAllBanks", controller = "Bank"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllBanks() on controller Host.Controllers.BankController (Host).
+2025-05-03 01:07:15.304 +02:00 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."CreatedBy", a."DailyLimit", a."DateCreated", a."Description", a."IsDeleted", a."MaximumBalance", a."MinimumBalance", a."Name", a."OpeningBalance"
+FROM "AccountTypes" AS a
+2025-05-03 01:07:15.327 +02:00 [INF] Executing action method Host.Controllers.BankController.GetAllBanks (Host) - Validation state: "Valid"
+2025-05-03 01:07:15.329 +02:00 [INF] Executed action method Host.Controllers.AccountTypeController.GetAllAccountTypes (Host), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 27.7496ms.
+2025-05-03 01:07:15.332 +02:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT b."Id", b."DateCreated", b."Location", b."LogoUrl", b."Name"
+FROM "Bank" AS b
+2025-05-03 01:07:15.334 +02:00 [INF] Executing OkObjectResult, writing value of type 'Application.Dto.Result`1[[System.Collections.Generic.ICollection`1[[Application.Dto.AccountTypeDto, Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-05-03 01:07:15.338 +02:00 [INF] Executed action method Host.Controllers.BankController.GetAllBanks (Host), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 7.729ms.
+2025-05-03 01:07:15.342 +02:00 [INF] Executed action Host.Controllers.AccountTypeController.GetAllAccountTypes (Host) in 64.4789ms
+2025-05-03 01:07:15.344 +02:00 [INF] Executing OkObjectResult, writing value of type 'Application.Dto.Result`1[[System.Collections.Generic.ICollection`1[[Application.Dto.BankDto, Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-05-03 01:07:15.345 +02:00 [INF] Executed endpoint 'Host.Controllers.AccountTypeController.GetAllAccountTypes (Host)'
+2025-05-03 01:07:15.347 +02:00 [INF] Executed action Host.Controllers.BankController.GetAllBanks (Host) in 38.9023ms
+2025-05-03 01:07:15.348 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7246/api/AccountType - 200 null application/json; charset=utf-8 80.938ms
+2025-05-03 01:07:15.349 +02:00 [INF] Executed endpoint 'Host.Controllers.BankController.GetAllBanks (Host)'
+2025-05-03 01:07:15.354 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7246/api/Bank - 200 null application/json; charset=utf-8 82.0847ms
+2025-05-03 01:07:19.474 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7246/api/AccountType - null null
+2025-05-03 01:07:19.476 +02:00 [INF] CORS policy execution successful.
+2025-05-03 01:07:19.477 +02:00 [INF] Executing endpoint 'Host.Controllers.AccountTypeController.GetAllAccountTypes (Host)'
+2025-05-03 01:07:19.478 +02:00 [INF] Route matched with {action = "GetAllAccountTypes", controller = "AccountType"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllAccountTypes() on controller Host.Controllers.AccountTypeController (Host).
+2025-05-03 01:07:19.523 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7246/api/Bank - null null
+2025-05-03 01:07:19.523 +02:00 [INF] Executing action method Host.Controllers.AccountTypeController.GetAllAccountTypes (Host) - Validation state: "Valid"
+2025-05-03 01:07:19.526 +02:00 [INF] CORS policy execution successful.
+2025-05-03 01:07:19.529 +02:00 [INF] Executing endpoint 'Host.Controllers.BankController.GetAllBanks (Host)'
+2025-05-03 01:07:19.529 +02:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."CreatedBy", a."DailyLimit", a."DateCreated", a."Description", a."IsDeleted", a."MaximumBalance", a."MinimumBalance", a."Name", a."OpeningBalance"
+FROM "AccountTypes" AS a
+2025-05-03 01:07:19.530 +02:00 [INF] Route matched with {action = "GetAllBanks", controller = "Bank"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllBanks() on controller Host.Controllers.BankController (Host).
+2025-05-03 01:07:19.543 +02:00 [INF] Executed action method Host.Controllers.AccountTypeController.GetAllAccountTypes (Host), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 16.0024ms.
+2025-05-03 01:07:19.562 +02:00 [INF] Executing action method Host.Controllers.BankController.GetAllBanks (Host) - Validation state: "Valid"
+2025-05-03 01:07:19.563 +02:00 [INF] Executing OkObjectResult, writing value of type 'Application.Dto.Result`1[[System.Collections.Generic.ICollection`1[[Application.Dto.AccountTypeDto, Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-05-03 01:07:19.566 +02:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT b."Id", b."DateCreated", b."Location", b."LogoUrl", b."Name"
+FROM "Bank" AS b
+2025-05-03 01:07:19.568 +02:00 [INF] Executed action Host.Controllers.AccountTypeController.GetAllAccountTypes (Host) in 87.7907ms
+2025-05-03 01:07:19.571 +02:00 [INF] Executed action method Host.Controllers.BankController.GetAllBanks (Host), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 6.759ms.
+2025-05-03 01:07:19.572 +02:00 [INF] Executed endpoint 'Host.Controllers.AccountTypeController.GetAllAccountTypes (Host)'
+2025-05-03 01:07:19.574 +02:00 [INF] Executing OkObjectResult, writing value of type 'Application.Dto.Result`1[[System.Collections.Generic.ICollection`1[[Application.Dto.BankDto, Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-05-03 01:07:19.575 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7246/api/AccountType - 200 null application/json; charset=utf-8 101.4608ms
+2025-05-03 01:07:19.577 +02:00 [INF] Executed action Host.Controllers.BankController.GetAllBanks (Host) in 31.1348ms
+2025-05-03 01:07:19.581 +02:00 [INF] Executed endpoint 'Host.Controllers.BankController.GetAllBanks (Host)'
+2025-05-03 01:07:19.582 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7246/api/Bank - 200 null application/json; charset=utf-8 58.9096ms
+2025-05-03 01:07:21.457 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7246/api/AccountType - null null
+2025-05-03 01:07:21.460 +02:00 [INF] CORS policy execution successful.
+2025-05-03 01:07:21.461 +02:00 [INF] Executing endpoint 'Host.Controllers.AccountTypeController.GetAllAccountTypes (Host)'
+2025-05-03 01:07:21.462 +02:00 [INF] Route matched with {action = "GetAllAccountTypes", controller = "AccountType"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllAccountTypes() on controller Host.Controllers.AccountTypeController (Host).
+2025-05-03 01:07:21.491 +02:00 [INF] Executing action method Host.Controllers.AccountTypeController.GetAllAccountTypes (Host) - Validation state: "Valid"
+2025-05-03 01:07:21.491 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7246/api/Bank - null null
+2025-05-03 01:07:21.495 +02:00 [INF] Executed DbCommand (3ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."CreatedBy", a."DailyLimit", a."DateCreated", a."Description", a."IsDeleted", a."MaximumBalance", a."MinimumBalance", a."Name", a."OpeningBalance"
+FROM "AccountTypes" AS a
+2025-05-03 01:07:21.505 +02:00 [INF] CORS policy execution successful.
+2025-05-03 01:07:21.510 +02:00 [INF] Executed action method Host.Controllers.AccountTypeController.GetAllAccountTypes (Host), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 17.8464ms.
+2025-05-03 01:07:21.511 +02:00 [INF] Executing endpoint 'Host.Controllers.BankController.GetAllBanks (Host)'
+2025-05-03 01:07:21.513 +02:00 [INF] Executing OkObjectResult, writing value of type 'Application.Dto.Result`1[[System.Collections.Generic.ICollection`1[[Application.Dto.AccountTypeDto, Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-05-03 01:07:21.514 +02:00 [INF] Route matched with {action = "GetAllBanks", controller = "Bank"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllBanks() on controller Host.Controllers.BankController (Host).
+2025-05-03 01:07:21.516 +02:00 [INF] Executed action Host.Controllers.AccountTypeController.GetAllAccountTypes (Host) in 50.8858ms
+2025-05-03 01:07:21.542 +02:00 [INF] Executing action method Host.Controllers.BankController.GetAllBanks (Host) - Validation state: "Valid"
+2025-05-03 01:07:21.543 +02:00 [INF] Executed endpoint 'Host.Controllers.AccountTypeController.GetAllAccountTypes (Host)'
+2025-05-03 01:07:21.545 +02:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT b."Id", b."DateCreated", b."Location", b."LogoUrl", b."Name"
+FROM "Bank" AS b
+2025-05-03 01:07:21.546 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7246/api/AccountType - 200 null application/json; charset=utf-8 89.0045ms
+2025-05-03 01:07:21.549 +02:00 [INF] Executed action method Host.Controllers.BankController.GetAllBanks (Host), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 4.6593ms.
+2025-05-03 01:07:21.554 +02:00 [INF] Executing OkObjectResult, writing value of type 'Application.Dto.Result`1[[System.Collections.Generic.ICollection`1[[Application.Dto.BankDto, Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-05-03 01:07:21.555 +02:00 [INF] Executed action Host.Controllers.BankController.GetAllBanks (Host) in 37.1907ms
+2025-05-03 01:07:21.556 +02:00 [INF] Executed endpoint 'Host.Controllers.BankController.GetAllBanks (Host)'
+2025-05-03 01:07:21.558 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7246/api/Bank - 200 null application/json; charset=utf-8 66.9012ms
+2025-05-03 01:07:25.797 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7246/api/Bank - null null
+2025-05-03 01:07:25.797 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7246/api/AccountType - null null
+2025-05-03 01:07:25.802 +02:00 [INF] CORS policy execution successful.
+2025-05-03 01:07:25.803 +02:00 [INF] CORS policy execution successful.
+2025-05-03 01:07:25.804 +02:00 [INF] Executing endpoint 'Host.Controllers.BankController.GetAllBanks (Host)'
+2025-05-03 01:07:25.805 +02:00 [INF] Executing endpoint 'Host.Controllers.AccountTypeController.GetAllAccountTypes (Host)'
+2025-05-03 01:07:25.806 +02:00 [INF] Route matched with {action = "GetAllBanks", controller = "Bank"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllBanks() on controller Host.Controllers.BankController (Host).
+2025-05-03 01:07:25.807 +02:00 [INF] Route matched with {action = "GetAllAccountTypes", controller = "AccountType"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllAccountTypes() on controller Host.Controllers.AccountTypeController (Host).
+2025-05-03 01:07:25.852 +02:00 [INF] Executing action method Host.Controllers.BankController.GetAllBanks (Host) - Validation state: "Valid"
+2025-05-03 01:07:25.896 +02:00 [INF] Executing action method Host.Controllers.AccountTypeController.GetAllAccountTypes (Host) - Validation state: "Valid"
+2025-05-03 01:07:25.898 +02:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT b."Id", b."DateCreated", b."Location", b."LogoUrl", b."Name"
+FROM "Bank" AS b
+2025-05-03 01:07:25.901 +02:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."CreatedBy", a."DailyLimit", a."DateCreated", a."Description", a."IsDeleted", a."MaximumBalance", a."MinimumBalance", a."Name", a."OpeningBalance"
+FROM "AccountTypes" AS a
+2025-05-03 01:07:25.903 +02:00 [INF] Executed action method Host.Controllers.BankController.GetAllBanks (Host), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 7.0209ms.
+2025-05-03 01:07:25.906 +02:00 [INF] Executed action method Host.Controllers.AccountTypeController.GetAllAccountTypes (Host), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 7.9618ms.
+2025-05-03 01:07:25.908 +02:00 [INF] Executing OkObjectResult, writing value of type 'Application.Dto.Result`1[[System.Collections.Generic.ICollection`1[[Application.Dto.BankDto, Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-05-03 01:07:25.911 +02:00 [INF] Executing OkObjectResult, writing value of type 'Application.Dto.Result`1[[System.Collections.Generic.ICollection`1[[Application.Dto.AccountTypeDto, Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-05-03 01:07:25.914 +02:00 [INF] Executed action Host.Controllers.BankController.GetAllBanks (Host) in 104.5585ms
+2025-05-03 01:07:25.915 +02:00 [INF] Executed action Host.Controllers.AccountTypeController.GetAllAccountTypes (Host) in 60.7025ms
+2025-05-03 01:07:25.918 +02:00 [INF] Executed endpoint 'Host.Controllers.BankController.GetAllBanks (Host)'
+2025-05-03 01:07:25.920 +02:00 [INF] Executed endpoint 'Host.Controllers.AccountTypeController.GetAllAccountTypes (Host)'
+2025-05-03 01:07:25.921 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7246/api/Bank - 200 null application/json; charset=utf-8 124.3469ms
+2025-05-03 01:07:25.922 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7246/api/AccountType - 200 null application/json; charset=utf-8 125.6607ms
+2025-05-03 01:07:36.018 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7246/api/AccountType - null null
+2025-05-03 01:07:36.021 +02:00 [INF] CORS policy execution successful.
+2025-05-03 01:07:36.022 +02:00 [INF] Executing endpoint 'Host.Controllers.AccountTypeController.GetAllAccountTypes (Host)'
+2025-05-03 01:07:36.023 +02:00 [INF] Route matched with {action = "GetAllAccountTypes", controller = "AccountType"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllAccountTypes() on controller Host.Controllers.AccountTypeController (Host).
+2025-05-03 01:07:36.028 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7246/api/Bank - null null
+2025-05-03 01:07:36.058 +02:00 [INF] Executing action method Host.Controllers.AccountTypeController.GetAllAccountTypes (Host) - Validation state: "Valid"
+2025-05-03 01:07:36.060 +02:00 [INF] CORS policy execution successful.
+2025-05-03 01:07:36.062 +02:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."CreatedBy", a."DailyLimit", a."DateCreated", a."Description", a."IsDeleted", a."MaximumBalance", a."MinimumBalance", a."Name", a."OpeningBalance"
+FROM "AccountTypes" AS a
+2025-05-03 01:07:36.063 +02:00 [INF] Executing endpoint 'Host.Controllers.BankController.GetAllBanks (Host)'
+2025-05-03 01:07:36.066 +02:00 [INF] Executed action method Host.Controllers.AccountTypeController.GetAllAccountTypes (Host), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 5.2918ms.
+2025-05-03 01:07:36.067 +02:00 [INF] Route matched with {action = "GetAllBanks", controller = "Bank"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllBanks() on controller Host.Controllers.BankController (Host).
+2025-05-03 01:07:36.069 +02:00 [INF] Executing OkObjectResult, writing value of type 'Application.Dto.Result`1[[System.Collections.Generic.ICollection`1[[Application.Dto.AccountTypeDto, Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-05-03 01:07:36.073 +02:00 [INF] Executed action Host.Controllers.AccountTypeController.GetAllAccountTypes (Host) in 45.3719ms
+2025-05-03 01:07:36.074 +02:00 [INF] Executed endpoint 'Host.Controllers.AccountTypeController.GetAllAccountTypes (Host)'
+2025-05-03 01:07:36.076 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7246/api/AccountType - 200 null application/json; charset=utf-8 57.7103ms
+2025-05-03 01:07:36.114 +02:00 [INF] Executing action method Host.Controllers.BankController.GetAllBanks (Host) - Validation state: "Valid"
+2025-05-03 01:07:36.119 +02:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT b."Id", b."DateCreated", b."Location", b."LogoUrl", b."Name"
+FROM "Bank" AS b
+2025-05-03 01:07:36.124 +02:00 [INF] Executed action method Host.Controllers.BankController.GetAllBanks (Host), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 5.9346ms.
+2025-05-03 01:07:36.126 +02:00 [INF] Executing OkObjectResult, writing value of type 'Application.Dto.Result`1[[System.Collections.Generic.ICollection`1[[Application.Dto.BankDto, Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-05-03 01:07:36.128 +02:00 [INF] Executed action Host.Controllers.BankController.GetAllBanks (Host) in 56.361ms
+2025-05-03 01:07:36.130 +02:00 [INF] Executed endpoint 'Host.Controllers.BankController.GetAllBanks (Host)'
+2025-05-03 01:07:36.131 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7246/api/Bank - 200 null application/json; charset=utf-8 103.1846ms
+2025-05-03 01:07:38.975 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7246/api/AccountType - null null
+2025-05-03 01:07:38.979 +02:00 [INF] CORS policy execution successful.
+2025-05-03 01:07:38.983 +02:00 [INF] Executing endpoint 'Host.Controllers.AccountTypeController.GetAllAccountTypes (Host)'
+2025-05-03 01:07:38.983 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7246/api/Bank - null null
+2025-05-03 01:07:38.984 +02:00 [INF] Route matched with {action = "GetAllAccountTypes", controller = "AccountType"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllAccountTypes() on controller Host.Controllers.AccountTypeController (Host).
+2025-05-03 01:07:38.987 +02:00 [INF] CORS policy execution successful.
+2025-05-03 01:07:38.992 +02:00 [INF] Executing endpoint 'Host.Controllers.BankController.GetAllBanks (Host)'
+2025-05-03 01:07:39.037 +02:00 [INF] Route matched with {action = "GetAllBanks", controller = "Bank"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllBanks() on controller Host.Controllers.BankController (Host).
+2025-05-03 01:07:39.037 +02:00 [INF] Executing action method Host.Controllers.AccountTypeController.GetAllAccountTypes (Host) - Validation state: "Valid"
+2025-05-03 01:07:39.064 +02:00 [INF] Executing action method Host.Controllers.BankController.GetAllBanks (Host) - Validation state: "Valid"
+2025-05-03 01:07:39.068 +02:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."CreatedBy", a."DailyLimit", a."DateCreated", a."Description", a."IsDeleted", a."MaximumBalance", a."MinimumBalance", a."Name", a."OpeningBalance"
+FROM "AccountTypes" AS a
+2025-05-03 01:07:39.071 +02:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT b."Id", b."DateCreated", b."Location", b."LogoUrl", b."Name"
+FROM "Bank" AS b
+2025-05-03 01:07:39.074 +02:00 [INF] Executed action method Host.Controllers.AccountTypeController.GetAllAccountTypes (Host), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 8.5029ms.
+2025-05-03 01:07:39.076 +02:00 [INF] Executed action method Host.Controllers.BankController.GetAllBanks (Host), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 7.4813ms.
+2025-05-03 01:07:39.078 +02:00 [INF] Executing OkObjectResult, writing value of type 'Application.Dto.Result`1[[System.Collections.Generic.ICollection`1[[Application.Dto.AccountTypeDto, Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-05-03 01:07:39.082 +02:00 [INF] Executing OkObjectResult, writing value of type 'Application.Dto.Result`1[[System.Collections.Generic.ICollection`1[[Application.Dto.BankDto, Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-05-03 01:07:39.083 +02:00 [INF] Executed action Host.Controllers.AccountTypeController.GetAllAccountTypes (Host) in 93.1485ms
+2025-05-03 01:07:39.086 +02:00 [INF] Executed action Host.Controllers.BankController.GetAllBanks (Host) in 45.8363ms
+2025-05-03 01:07:39.088 +02:00 [INF] Executed endpoint 'Host.Controllers.AccountTypeController.GetAllAccountTypes (Host)'
+2025-05-03 01:07:39.090 +02:00 [INF] Executed endpoint 'Host.Controllers.BankController.GetAllBanks (Host)'
+2025-05-03 01:07:39.091 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7246/api/AccountType - 200 null application/json; charset=utf-8 116.5842ms
+2025-05-03 01:07:39.092 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7246/api/Bank - 200 null application/json; charset=utf-8 109.1312ms
+2025-05-03 01:07:59.072 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7246/api/AccountType - null null
+2025-05-03 01:07:59.072 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7246/api/Bank - null null
+2025-05-03 01:07:59.078 +02:00 [INF] CORS policy execution successful.
+2025-05-03 01:07:59.075 +02:00 [INF] CORS policy execution successful.
+2025-05-03 01:07:59.078 +02:00 [INF] Executing endpoint 'Host.Controllers.BankController.GetAllBanks (Host)'
+2025-05-03 01:07:59.079 +02:00 [INF] Executing endpoint 'Host.Controllers.AccountTypeController.GetAllAccountTypes (Host)'
+2025-05-03 01:07:59.080 +02:00 [INF] Route matched with {action = "GetAllBanks", controller = "Bank"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllBanks() on controller Host.Controllers.BankController (Host).
+2025-05-03 01:07:59.081 +02:00 [INF] Route matched with {action = "GetAllAccountTypes", controller = "AccountType"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllAccountTypes() on controller Host.Controllers.AccountTypeController (Host).
+2025-05-03 01:07:59.107 +02:00 [INF] Executing action method Host.Controllers.BankController.GetAllBanks (Host) - Validation state: "Valid"
+2025-05-03 01:07:59.128 +02:00 [INF] Executing action method Host.Controllers.AccountTypeController.GetAllAccountTypes (Host) - Validation state: "Valid"
+2025-05-03 01:07:59.129 +02:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT b."Id", b."DateCreated", b."Location", b."LogoUrl", b."Name"
+FROM "Bank" AS b
+2025-05-03 01:07:59.134 +02:00 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."CreatedBy", a."DailyLimit", a."DateCreated", a."Description", a."IsDeleted", a."MaximumBalance", a."MinimumBalance", a."Name", a."OpeningBalance"
+FROM "AccountTypes" AS a
+2025-05-03 01:07:59.137 +02:00 [INF] Executed action method Host.Controllers.BankController.GetAllBanks (Host), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 26.7641ms.
+2025-05-03 01:07:59.140 +02:00 [INF] Executed action method Host.Controllers.AccountTypeController.GetAllAccountTypes (Host), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 8.1806ms.
+2025-05-03 01:07:59.142 +02:00 [INF] Executing OkObjectResult, writing value of type 'Application.Dto.Result`1[[System.Collections.Generic.ICollection`1[[Application.Dto.BankDto, Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-05-03 01:07:59.144 +02:00 [INF] Executing OkObjectResult, writing value of type 'Application.Dto.Result`1[[System.Collections.Generic.ICollection`1[[Application.Dto.AccountTypeDto, Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-05-03 01:07:59.145 +02:00 [INF] Executed action Host.Controllers.BankController.GetAllBanks (Host) in 62.5409ms
+2025-05-03 01:07:59.147 +02:00 [INF] Executed action Host.Controllers.AccountTypeController.GetAllAccountTypes (Host) in 62.1282ms
+2025-05-03 01:07:59.149 +02:00 [INF] Executed endpoint 'Host.Controllers.BankController.GetAllBanks (Host)'
+2025-05-03 01:07:59.150 +02:00 [INF] Executed endpoint 'Host.Controllers.AccountTypeController.GetAllAccountTypes (Host)'
+2025-05-03 01:07:59.151 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7246/api/Bank - 200 null application/json; charset=utf-8 79.3025ms
+2025-05-03 01:07:59.153 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7246/api/AccountType - 200 null application/json; charset=utf-8 80.8538ms
+2025-05-03 01:08:00.845 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7246/api/AccountType - null null
+2025-05-03 01:08:00.846 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7246/api/Bank - null null
+2025-05-03 01:08:00.848 +02:00 [INF] CORS policy execution successful.
+2025-05-03 01:08:00.851 +02:00 [INF] CORS policy execution successful.
+2025-05-03 01:08:00.852 +02:00 [INF] Executing endpoint 'Host.Controllers.AccountTypeController.GetAllAccountTypes (Host)'
+2025-05-03 01:08:00.853 +02:00 [INF] Executing endpoint 'Host.Controllers.BankController.GetAllBanks (Host)'
+2025-05-03 01:08:00.854 +02:00 [INF] Route matched with {action = "GetAllAccountTypes", controller = "AccountType"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllAccountTypes() on controller Host.Controllers.AccountTypeController (Host).
+2025-05-03 01:08:00.856 +02:00 [INF] Route matched with {action = "GetAllBanks", controller = "Bank"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllBanks() on controller Host.Controllers.BankController (Host).
+2025-05-03 01:08:00.889 +02:00 [INF] Executing action method Host.Controllers.AccountTypeController.GetAllAccountTypes (Host) - Validation state: "Valid"
+2025-05-03 01:08:00.910 +02:00 [INF] Executing action method Host.Controllers.BankController.GetAllBanks (Host) - Validation state: "Valid"
+2025-05-03 01:08:00.917 +02:00 [INF] Executed DbCommand (4ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."CreatedBy", a."DailyLimit", a."DateCreated", a."Description", a."IsDeleted", a."MaximumBalance", a."MinimumBalance", a."Name", a."OpeningBalance"
+FROM "AccountTypes" AS a
+2025-05-03 01:08:00.921 +02:00 [INF] Executed DbCommand (3ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT b."Id", b."DateCreated", b."Location", b."LogoUrl", b."Name"
+FROM "Bank" AS b
+2025-05-03 01:08:00.943 +02:00 [INF] Executed action method Host.Controllers.AccountTypeController.GetAllAccountTypes (Host), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 29.5437ms.
+2025-05-03 01:08:00.949 +02:00 [INF] Executed action method Host.Controllers.BankController.GetAllBanks (Host), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 32.21ms.
+2025-05-03 01:08:00.961 +02:00 [INF] Executing OkObjectResult, writing value of type 'Application.Dto.Result`1[[System.Collections.Generic.ICollection`1[[Application.Dto.BankDto, Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-05-03 01:08:00.965 +02:00 [INF] Executed action Host.Controllers.BankController.GetAllBanks (Host) in 102.3172ms
+2025-05-03 01:08:00.968 +02:00 [INF] Executed endpoint 'Host.Controllers.BankController.GetAllBanks (Host)'
+2025-05-03 01:08:00.956 +02:00 [INF] Executing OkObjectResult, writing value of type 'Application.Dto.Result`1[[System.Collections.Generic.ICollection`1[[Application.Dto.AccountTypeDto, Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-05-03 01:08:00.969 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7246/api/Bank - 200 null application/json; charset=utf-8 123.5146ms
+2025-05-03 01:08:00.997 +02:00 [INF] Executed action Host.Controllers.AccountTypeController.GetAllAccountTypes (Host) in 136.8175ms
+2025-05-03 01:08:01.002 +02:00 [INF] Executed endpoint 'Host.Controllers.AccountTypeController.GetAllAccountTypes (Host)'
+2025-05-03 01:08:01.003 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7246/api/AccountType - 200 null application/json; charset=utf-8 158.4789ms
+2025-05-03 01:13:47.522 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7246/api/AccountType - null null
+2025-05-03 01:13:47.522 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7246/api/Bank - null null
+2025-05-03 01:13:47.525 +02:00 [INF] CORS policy execution successful.
+2025-05-03 01:13:47.528 +02:00 [INF] CORS policy execution successful.
+2025-05-03 01:13:47.528 +02:00 [INF] Executing endpoint 'Host.Controllers.AccountTypeController.GetAllAccountTypes (Host)'
+2025-05-03 01:13:47.531 +02:00 [INF] Route matched with {action = "GetAllAccountTypes", controller = "AccountType"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllAccountTypes() on controller Host.Controllers.AccountTypeController (Host).
+2025-05-03 01:13:47.530 +02:00 [INF] Executing endpoint 'Host.Controllers.BankController.GetAllBanks (Host)'
+2025-05-03 01:13:47.575 +02:00 [INF] Executing action method Host.Controllers.AccountTypeController.GetAllAccountTypes (Host) - Validation state: "Valid"
+2025-05-03 01:13:47.577 +02:00 [INF] Route matched with {action = "GetAllBanks", controller = "Bank"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllBanks() on controller Host.Controllers.BankController (Host).
+2025-05-03 01:13:47.658 +02:00 [INF] Executing action method Host.Controllers.BankController.GetAllBanks (Host) - Validation state: "Valid"
+2025-05-03 01:13:47.792 +02:00 [INF] Executed DbCommand (5ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT b."Id", b."DateCreated", b."Location", b."LogoUrl", b."Name"
+FROM "Bank" AS b
+2025-05-03 01:13:47.795 +02:00 [INF] Executed action method Host.Controllers.BankController.GetAllBanks (Host), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 108.2977ms.
+2025-05-03 01:13:47.798 +02:00 [INF] Executing OkObjectResult, writing value of type 'Application.Dto.Result`1[[System.Collections.Generic.ICollection`1[[Application.Dto.BankDto, Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-05-03 01:13:47.800 +02:00 [INF] Executed action Host.Controllers.BankController.GetAllBanks (Host) in 216.8123ms
+2025-05-03 01:13:47.807 +02:00 [INF] Executed endpoint 'Host.Controllers.BankController.GetAllBanks (Host)'
+2025-05-03 01:13:47.812 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7246/api/Bank - 200 null application/json; charset=utf-8 290.4308ms
+2025-05-03 01:13:47.869 +02:00 [INF] Executed DbCommand (4ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."CreatedBy", a."DailyLimit", a."DateCreated", a."Description", a."IsDeleted", a."MaximumBalance", a."MinimumBalance", a."Name", a."OpeningBalance"
+FROM "AccountTypes" AS a
+2025-05-03 01:13:47.874 +02:00 [INF] Executed action method Host.Controllers.AccountTypeController.GetAllAccountTypes (Host), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 294.263ms.
+2025-05-03 01:13:47.876 +02:00 [INF] Executing OkObjectResult, writing value of type 'Application.Dto.Result`1[[System.Collections.Generic.ICollection`1[[Application.Dto.AccountTypeDto, Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-05-03 01:13:47.879 +02:00 [INF] Executed action Host.Controllers.AccountTypeController.GetAllAccountTypes (Host) in 344.3598ms
+2025-05-03 01:13:47.882 +02:00 [INF] Executed endpoint 'Host.Controllers.AccountTypeController.GetAllAccountTypes (Host)'
+2025-05-03 01:13:47.884 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7246/api/AccountType - 200 null application/json; charset=utf-8 362.1624ms
+2025-05-03 01:14:06.317 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7246/api/AccountType - null null
+2025-05-03 01:14:06.320 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7246/api/Bank - null null
+2025-05-03 01:14:06.329 +02:00 [INF] CORS policy execution successful.
+2025-05-03 01:14:06.324 +02:00 [INF] CORS policy execution successful.
+2025-05-03 01:14:06.330 +02:00 [INF] Executing endpoint 'Host.Controllers.BankController.GetAllBanks (Host)'
+2025-05-03 01:14:06.332 +02:00 [INF] Executing endpoint 'Host.Controllers.AccountTypeController.GetAllAccountTypes (Host)'
+2025-05-03 01:14:06.334 +02:00 [INF] Route matched with {action = "GetAllBanks", controller = "Bank"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllBanks() on controller Host.Controllers.BankController (Host).
+2025-05-03 01:14:06.335 +02:00 [INF] Route matched with {action = "GetAllAccountTypes", controller = "AccountType"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllAccountTypes() on controller Host.Controllers.AccountTypeController (Host).
+2025-05-03 01:14:06.380 +02:00 [INF] Executing action method Host.Controllers.BankController.GetAllBanks (Host) - Validation state: "Valid"
+2025-05-03 01:14:06.385 +02:00 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT b."Id", b."DateCreated", b."Location", b."LogoUrl", b."Name"
+FROM "Bank" AS b
+2025-05-03 01:14:06.446 +02:00 [INF] Executing action method Host.Controllers.AccountTypeController.GetAllAccountTypes (Host) - Validation state: "Valid"
+2025-05-03 01:14:06.446 +02:00 [INF] Executed action method Host.Controllers.BankController.GetAllBanks (Host), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 64.6617ms.
+2025-05-03 01:14:06.452 +02:00 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."CreatedBy", a."DailyLimit", a."DateCreated", a."Description", a."IsDeleted", a."MaximumBalance", a."MinimumBalance", a."Name", a."OpeningBalance"
+FROM "AccountTypes" AS a
+2025-05-03 01:14:06.455 +02:00 [INF] Executing OkObjectResult, writing value of type 'Application.Dto.Result`1[[System.Collections.Generic.ICollection`1[[Application.Dto.BankDto, Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-05-03 01:14:06.459 +02:00 [INF] Executed action method Host.Controllers.AccountTypeController.GetAllAccountTypes (Host), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 9.4995ms.
+2025-05-03 01:14:06.462 +02:00 [INF] Executed action Host.Controllers.BankController.GetAllBanks (Host) in 123.0458ms
+2025-05-03 01:14:06.465 +02:00 [INF] Executing OkObjectResult, writing value of type 'Application.Dto.Result`1[[System.Collections.Generic.ICollection`1[[Application.Dto.AccountTypeDto, Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-05-03 01:14:06.467 +02:00 [INF] Executed endpoint 'Host.Controllers.BankController.GetAllBanks (Host)'
+2025-05-03 01:14:06.470 +02:00 [INF] Executed action Host.Controllers.AccountTypeController.GetAllAccountTypes (Host) in 129.2719ms
+2025-05-03 01:14:06.473 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7246/api/Bank - 200 null application/json; charset=utf-8 152.8636ms
+2025-05-03 01:14:06.475 +02:00 [INF] Executed endpoint 'Host.Controllers.AccountTypeController.GetAllAccountTypes (Host)'
+2025-05-03 01:14:06.484 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7246/api/AccountType - 200 null application/json; charset=utf-8 167.2644ms
+2025-05-03 01:14:13.652 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7246/api/AccountType - null null
+2025-05-03 01:14:13.652 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7246/api/Bank - null null
+2025-05-03 01:14:13.669 +02:00 [INF] CORS policy execution successful.
+2025-05-03 01:14:13.670 +02:00 [INF] Executing endpoint 'Host.Controllers.BankController.GetAllBanks (Host)'
+2025-05-03 01:14:13.672 +02:00 [INF] Route matched with {action = "GetAllBanks", controller = "Bank"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllBanks() on controller Host.Controllers.BankController (Host).
+2025-05-03 01:14:13.666 +02:00 [INF] CORS policy execution successful.
+2025-05-03 01:14:13.719 +02:00 [INF] Executing action method Host.Controllers.BankController.GetAllBanks (Host) - Validation state: "Valid"
+2025-05-03 01:14:13.720 +02:00 [INF] Executing endpoint 'Host.Controllers.AccountTypeController.GetAllAccountTypes (Host)'
+2025-05-03 01:14:13.727 +02:00 [INF] Route matched with {action = "GetAllAccountTypes", controller = "AccountType"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllAccountTypes() on controller Host.Controllers.AccountTypeController (Host).
+2025-05-03 01:14:13.728 +02:00 [INF] Executed DbCommand (4ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT b."Id", b."DateCreated", b."Location", b."LogoUrl", b."Name"
+FROM "Bank" AS b
+2025-05-03 01:14:13.733 +02:00 [INF] Executed action method Host.Controllers.BankController.GetAllBanks (Host), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 9.6353ms.
+2025-05-03 01:14:13.735 +02:00 [INF] Executing OkObjectResult, writing value of type 'Application.Dto.Result`1[[System.Collections.Generic.ICollection`1[[Application.Dto.BankDto, Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-05-03 01:14:13.771 +02:00 [INF] Executing action method Host.Controllers.AccountTypeController.GetAllAccountTypes (Host) - Validation state: "Valid"
+2025-05-03 01:14:13.771 +02:00 [INF] Executed action Host.Controllers.BankController.GetAllBanks (Host) in 96.8661ms
+2025-05-03 01:14:13.775 +02:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."CreatedBy", a."DailyLimit", a."DateCreated", a."Description", a."IsDeleted", a."MaximumBalance", a."MinimumBalance", a."Name", a."OpeningBalance"
+FROM "AccountTypes" AS a
+2025-05-03 01:14:13.776 +02:00 [INF] Executed endpoint 'Host.Controllers.BankController.GetAllBanks (Host)'
+2025-05-03 01:14:13.779 +02:00 [INF] Executed action method Host.Controllers.AccountTypeController.GetAllAccountTypes (Host), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 6.2911ms.
+2025-05-03 01:14:13.792 +02:00 [INF] Executing OkObjectResult, writing value of type 'Application.Dto.Result`1[[System.Collections.Generic.ICollection`1[[Application.Dto.AccountTypeDto, Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-05-03 01:14:13.781 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7246/api/Bank - 200 null application/json; charset=utf-8 128.7102ms
+2025-05-03 01:14:13.796 +02:00 [INF] Executed action Host.Controllers.AccountTypeController.GetAllAccountTypes (Host) in 66.2063ms
+2025-05-03 01:14:13.801 +02:00 [INF] Executed endpoint 'Host.Controllers.AccountTypeController.GetAllAccountTypes (Host)'
+2025-05-03 01:14:13.803 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7246/api/AccountType - 200 null application/json; charset=utf-8 150.8363ms
+2025-05-03 01:14:28.687 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7246/api/AccountType - null null
+2025-05-03 01:14:28.688 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7246/api/Bank - null null
+2025-05-03 01:14:28.694 +02:00 [INF] CORS policy execution successful.
+2025-05-03 01:14:28.701 +02:00 [INF] Executing endpoint 'Host.Controllers.AccountTypeController.GetAllAccountTypes (Host)'
+2025-05-03 01:14:28.698 +02:00 [INF] CORS policy execution successful.
+2025-05-03 01:14:28.703 +02:00 [INF] Route matched with {action = "GetAllAccountTypes", controller = "AccountType"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllAccountTypes() on controller Host.Controllers.AccountTypeController (Host).
+2025-05-03 01:14:28.704 +02:00 [INF] Executing endpoint 'Host.Controllers.BankController.GetAllBanks (Host)'
+2025-05-03 01:14:28.710 +02:00 [INF] Route matched with {action = "GetAllBanks", controller = "Bank"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllBanks() on controller Host.Controllers.BankController (Host).
+2025-05-03 01:14:28.752 +02:00 [INF] Executing action method Host.Controllers.AccountTypeController.GetAllAccountTypes (Host) - Validation state: "Valid"
+2025-05-03 01:14:28.790 +02:00 [INF] Executing action method Host.Controllers.BankController.GetAllBanks (Host) - Validation state: "Valid"
+2025-05-03 01:14:28.797 +02:00 [INF] Executed DbCommand (4ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."CreatedBy", a."DailyLimit", a."DateCreated", a."Description", a."IsDeleted", a."MaximumBalance", a."MinimumBalance", a."Name", a."OpeningBalance"
+FROM "AccountTypes" AS a
+2025-05-03 01:14:28.804 +02:00 [INF] Executed DbCommand (4ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT b."Id", b."DateCreated", b."Location", b."LogoUrl", b."Name"
+FROM "Bank" AS b
+2025-05-03 01:14:28.808 +02:00 [INF] Executed action method Host.Controllers.AccountTypeController.GetAllAccountTypes (Host), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 16.0472ms.
+2025-05-03 01:14:28.811 +02:00 [INF] Executed action method Host.Controllers.BankController.GetAllBanks (Host), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 14.9069ms.
+2025-05-03 01:14:28.815 +02:00 [INF] Executing OkObjectResult, writing value of type 'Application.Dto.Result`1[[System.Collections.Generic.ICollection`1[[Application.Dto.AccountTypeDto, Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-05-03 01:14:28.819 +02:00 [INF] Executing OkObjectResult, writing value of type 'Application.Dto.Result`1[[System.Collections.Generic.ICollection`1[[Application.Dto.BankDto, Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-05-03 01:14:28.825 +02:00 [INF] Executed action Host.Controllers.BankController.GetAllBanks (Host) in 70.8406ms
+2025-05-03 01:14:28.821 +02:00 [INF] Executed action Host.Controllers.AccountTypeController.GetAllAccountTypes (Host) in 112.9101ms
+2025-05-03 01:14:28.827 +02:00 [INF] Executed endpoint 'Host.Controllers.BankController.GetAllBanks (Host)'
+2025-05-03 01:14:28.830 +02:00 [INF] Executed endpoint 'Host.Controllers.AccountTypeController.GetAllAccountTypes (Host)'
+2025-05-03 01:14:28.832 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7246/api/Bank - 200 null application/json; charset=utf-8 144.088ms
+2025-05-03 01:14:28.833 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7246/api/AccountType - 200 null application/json; charset=utf-8 145.7443ms
+2025-05-03 01:18:45.968 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7246/api/AccountType - null null
+2025-05-03 01:18:45.968 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7246/api/Bank - null null
+2025-05-03 01:18:46.002 +02:00 [INF] CORS policy execution successful.
+2025-05-03 01:18:45.997 +02:00 [INF] CORS policy execution successful.
+2025-05-03 01:18:46.004 +02:00 [INF] Executing endpoint 'Host.Controllers.BankController.GetAllBanks (Host)'
+2025-05-03 01:18:46.006 +02:00 [INF] Executing endpoint 'Host.Controllers.AccountTypeController.GetAllAccountTypes (Host)'
+2025-05-03 01:18:46.007 +02:00 [INF] Route matched with {action = "GetAllBanks", controller = "Bank"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllBanks() on controller Host.Controllers.BankController (Host).
+2025-05-03 01:18:46.009 +02:00 [INF] Route matched with {action = "GetAllAccountTypes", controller = "AccountType"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllAccountTypes() on controller Host.Controllers.AccountTypeController (Host).
+2025-05-03 01:18:46.045 +02:00 [INF] Executing action method Host.Controllers.BankController.GetAllBanks (Host) - Validation state: "Valid"
+2025-05-03 01:18:46.081 +02:00 [INF] Executing action method Host.Controllers.AccountTypeController.GetAllAccountTypes (Host) - Validation state: "Valid"
+2025-05-03 01:18:46.088 +02:00 [INF] Executed DbCommand (4ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT b."Id", b."DateCreated", b."Location", b."LogoUrl", b."Name"
+FROM "Bank" AS b
+2025-05-03 01:18:46.092 +02:00 [INF] Executed DbCommand (3ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."CreatedBy", a."DailyLimit", a."DateCreated", a."Description", a."IsDeleted", a."MaximumBalance", a."MinimumBalance", a."Name", a."OpeningBalance"
+FROM "AccountTypes" AS a
+2025-05-03 01:18:46.116 +02:00 [INF] Executed action method Host.Controllers.BankController.GetAllBanks (Host), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 33.1604ms.
+2025-05-03 01:18:46.121 +02:00 [INF] Executed action method Host.Controllers.AccountTypeController.GetAllAccountTypes (Host), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 33.712ms.
+2025-05-03 01:18:46.125 +02:00 [INF] Executing OkObjectResult, writing value of type 'Application.Dto.Result`1[[System.Collections.Generic.ICollection`1[[Application.Dto.BankDto, Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-05-03 01:18:46.127 +02:00 [INF] Executing OkObjectResult, writing value of type 'Application.Dto.Result`1[[System.Collections.Generic.ICollection`1[[Application.Dto.AccountTypeDto, Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-05-03 01:18:46.129 +02:00 [INF] Executed action Host.Controllers.BankController.GetAllBanks (Host) in 116.5234ms
+2025-05-03 01:18:46.131 +02:00 [INF] Executed action Host.Controllers.AccountTypeController.GetAllAccountTypes (Host) in 82.2368ms
+2025-05-03 01:18:46.133 +02:00 [INF] Executed endpoint 'Host.Controllers.BankController.GetAllBanks (Host)'
+2025-05-03 01:18:46.136 +02:00 [INF] Executed endpoint 'Host.Controllers.AccountTypeController.GetAllAccountTypes (Host)'
+2025-05-03 01:18:46.140 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7246/api/Bank - 200 null application/json; charset=utf-8 171.8664ms
+2025-05-03 01:18:46.142 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7246/api/AccountType - 200 null application/json; charset=utf-8 174.8107ms
+2025-05-03 01:21:20.921 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7246/api/AccountType - null null
+2025-05-03 01:21:20.928 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7246/api/Bank - null null
+2025-05-03 01:21:20.998 +02:00 [INF] CORS policy execution successful.
+2025-05-03 01:21:21.002 +02:00 [INF] CORS policy execution successful.
+2025-05-03 01:21:21.003 +02:00 [INF] Executing endpoint 'Host.Controllers.AccountTypeController.GetAllAccountTypes (Host)'
+2025-05-03 01:21:21.007 +02:00 [INF] Route matched with {action = "GetAllAccountTypes", controller = "AccountType"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllAccountTypes() on controller Host.Controllers.AccountTypeController (Host).
+2025-05-03 01:21:21.005 +02:00 [INF] Executing endpoint 'Host.Controllers.BankController.GetAllBanks (Host)'
+2025-05-03 01:21:21.058 +02:00 [INF] Executing action method Host.Controllers.AccountTypeController.GetAllAccountTypes (Host) - Validation state: "Valid"
+2025-05-03 01:21:21.058 +02:00 [INF] Route matched with {action = "GetAllBanks", controller = "Bank"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllBanks() on controller Host.Controllers.BankController (Host).
+2025-05-03 01:21:21.107 +02:00 [INF] Executing action method Host.Controllers.BankController.GetAllBanks (Host) - Validation state: "Valid"
+2025-05-03 01:21:21.266 +02:00 [INF] Executed DbCommand (4ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."CreatedBy", a."DailyLimit", a."DateCreated", a."Description", a."IsDeleted", a."MaximumBalance", a."MinimumBalance", a."Name", a."OpeningBalance"
+FROM "AccountTypes" AS a
+2025-05-03 01:21:21.269 +02:00 [INF] Executed action method Host.Controllers.AccountTypeController.GetAllAccountTypes (Host), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 208.9196ms.
+2025-05-03 01:21:21.274 +02:00 [INF] Executing OkObjectResult, writing value of type 'Application.Dto.Result`1[[System.Collections.Generic.ICollection`1[[Application.Dto.AccountTypeDto, Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-05-03 01:21:21.288 +02:00 [INF] Executed DbCommand (6ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT b."Id", b."DateCreated", b."Location", b."LogoUrl", b."Name"
+FROM "Bank" AS b
+2025-05-03 01:21:21.290 +02:00 [INF] Executed action Host.Controllers.AccountTypeController.GetAllAccountTypes (Host) in 279.9495ms
+2025-05-03 01:21:21.293 +02:00 [INF] Executed action method Host.Controllers.BankController.GetAllBanks (Host), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 163.9838ms.
+2025-05-03 01:21:21.295 +02:00 [INF] Executed endpoint 'Host.Controllers.AccountTypeController.GetAllAccountTypes (Host)'
+2025-05-03 01:21:21.300 +02:00 [INF] Executing OkObjectResult, writing value of type 'Application.Dto.Result`1[[System.Collections.Generic.ICollection`1[[Application.Dto.BankDto, Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-05-03 01:21:21.303 +02:00 [INF] Executed action Host.Controllers.BankController.GetAllBanks (Host) in 239.5956ms
+2025-05-03 01:21:21.301 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7246/api/AccountType - 200 null application/json; charset=utf-8 380.5744ms
+2025-05-03 01:21:21.305 +02:00 [INF] Executed endpoint 'Host.Controllers.BankController.GetAllBanks (Host)'
+2025-05-03 01:21:21.311 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7246/api/Bank - 200 null application/json; charset=utf-8 383.1855ms
+2025-05-03 01:40:25.281 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7246/api/AccountType - null null
+2025-05-03 01:40:25.281 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7246/api/Bank - null null
+2025-05-03 01:40:25.310 +02:00 [INF] CORS policy execution successful.
+2025-05-03 01:40:25.315 +02:00 [INF] CORS policy execution successful.
+2025-05-03 01:40:25.317 +02:00 [INF] Executing endpoint 'Host.Controllers.AccountTypeController.GetAllAccountTypes (Host)'
+2025-05-03 01:40:25.319 +02:00 [INF] Executing endpoint 'Host.Controllers.BankController.GetAllBanks (Host)'
+2025-05-03 01:40:25.321 +02:00 [INF] Route matched with {action = "GetAllAccountTypes", controller = "AccountType"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllAccountTypes() on controller Host.Controllers.AccountTypeController (Host).
+2025-05-03 01:40:25.323 +02:00 [INF] Route matched with {action = "GetAllBanks", controller = "Bank"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllBanks() on controller Host.Controllers.BankController (Host).
+2025-05-03 01:40:25.366 +02:00 [INF] Executing action method Host.Controllers.AccountTypeController.GetAllAccountTypes (Host) - Validation state: "Valid"
+2025-05-03 01:40:25.427 +02:00 [INF] Executing action method Host.Controllers.BankController.GetAllBanks (Host) - Validation state: "Valid"
+2025-05-03 01:40:25.521 +02:00 [INF] Executed DbCommand (5ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT b."Id", b."DateCreated", b."Location", b."LogoUrl", b."Name"
+FROM "Bank" AS b
+2025-05-03 01:40:25.521 +02:00 [INF] Executed DbCommand (23ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."CreatedBy", a."DailyLimit", a."DateCreated", a."Description", a."IsDeleted", a."MaximumBalance", a."MinimumBalance", a."Name", a."OpeningBalance"
+FROM "AccountTypes" AS a
+2025-05-03 01:40:25.524 +02:00 [INF] Executed action method Host.Controllers.BankController.GetAllBanks (Host), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 95.5212ms.
+2025-05-03 01:40:25.528 +02:00 [INF] Executed action method Host.Controllers.AccountTypeController.GetAllAccountTypes (Host), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 159.2546ms.
+2025-05-03 01:40:25.530 +02:00 [INF] Executing OkObjectResult, writing value of type 'Application.Dto.Result`1[[System.Collections.Generic.ICollection`1[[Application.Dto.BankDto, Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-05-03 01:40:25.532 +02:00 [INF] Executing OkObjectResult, writing value of type 'Application.Dto.Result`1[[System.Collections.Generic.ICollection`1[[Application.Dto.AccountTypeDto, Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-05-03 01:40:25.536 +02:00 [INF] Executed action Host.Controllers.BankController.GetAllBanks (Host) in 169.9826ms
+2025-05-03 01:40:25.539 +02:00 [INF] Executed action Host.Controllers.AccountTypeController.GetAllAccountTypes (Host) in 211.865ms
+2025-05-03 01:40:25.542 +02:00 [INF] Executed endpoint 'Host.Controllers.BankController.GetAllBanks (Host)'
+2025-05-03 01:40:25.545 +02:00 [INF] Executed endpoint 'Host.Controllers.AccountTypeController.GetAllAccountTypes (Host)'
+2025-05-03 01:40:25.547 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7246/api/Bank - 200 null application/json; charset=utf-8 265.967ms
+2025-05-03 01:40:25.550 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7246/api/AccountType - 200 null application/json; charset=utf-8 269.0033ms
+2025-05-03 02:18:18.031 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7246/api/AccountType - null null
+2025-05-03 02:18:18.031 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7246/api/Bank - null null
+2025-05-03 02:18:18.057 +02:00 [INF] CORS policy execution successful.
+2025-05-03 02:18:18.063 +02:00 [INF] CORS policy execution successful.
+2025-05-03 02:18:18.066 +02:00 [INF] Executing endpoint 'Host.Controllers.BankController.GetAllBanks (Host)'
+2025-05-03 02:18:18.066 +02:00 [INF] Executing endpoint 'Host.Controllers.AccountTypeController.GetAllAccountTypes (Host)'
+2025-05-03 02:18:18.073 +02:00 [INF] Route matched with {action = "GetAllAccountTypes", controller = "AccountType"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllAccountTypes() on controller Host.Controllers.AccountTypeController (Host).
+2025-05-03 02:18:18.073 +02:00 [INF] Route matched with {action = "GetAllBanks", controller = "Bank"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllBanks() on controller Host.Controllers.BankController (Host).
+2025-05-03 02:18:18.216 +02:00 [INF] Executing action method Host.Controllers.BankController.GetAllBanks (Host) - Validation state: "Valid"
+2025-05-03 02:18:18.280 +02:00 [INF] Executing action method Host.Controllers.AccountTypeController.GetAllAccountTypes (Host) - Validation state: "Valid"
+2025-05-03 02:18:18.516 +02:00 [INF] Executed DbCommand (18ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT b."Id", b."DateCreated", b."Location", b."LogoUrl", b."Name"
+FROM "Bank" AS b
+2025-05-03 02:18:18.516 +02:00 [INF] Executed DbCommand (23ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."CreatedBy", a."DailyLimit", a."DateCreated", a."Description", a."IsDeleted", a."MaximumBalance", a."MinimumBalance", a."Name", a."OpeningBalance"
+FROM "AccountTypes" AS a
+2025-05-03 02:18:18.521 +02:00 [INF] Executed action method Host.Controllers.BankController.GetAllBanks (Host), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 301.7266ms.
+2025-05-03 02:18:18.526 +02:00 [INF] Executed action method Host.Controllers.AccountTypeController.GetAllAccountTypes (Host), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 242.7491ms.
+2025-05-03 02:18:18.531 +02:00 [INF] Executing OkObjectResult, writing value of type 'Application.Dto.Result`1[[System.Collections.Generic.ICollection`1[[Application.Dto.BankDto, Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-05-03 02:18:18.534 +02:00 [INF] Executing OkObjectResult, writing value of type 'Application.Dto.Result`1[[System.Collections.Generic.ICollection`1[[Application.Dto.AccountTypeDto, Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-05-03 02:18:18.541 +02:00 [INF] Executed action Host.Controllers.BankController.GetAllBanks (Host) in 459.0978ms
+2025-05-03 02:18:18.543 +02:00 [INF] Executed action Host.Controllers.AccountTypeController.GetAllAccountTypes (Host) in 464.4583ms
+2025-05-03 02:18:18.545 +02:00 [INF] Executed endpoint 'Host.Controllers.BankController.GetAllBanks (Host)'
+2025-05-03 02:18:18.548 +02:00 [INF] Executed endpoint 'Host.Controllers.AccountTypeController.GetAllAccountTypes (Host)'
+2025-05-03 02:18:18.551 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7246/api/Bank - 200 null application/json; charset=utf-8 523.3193ms
+2025-05-03 02:18:18.553 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7246/api/AccountType - 200 null application/json; charset=utf-8 525.4023ms
+2025-05-03 02:18:22.073 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7246/api/AccountType - null null
+2025-05-03 02:18:22.077 +02:00 [INF] CORS policy execution successful.
+2025-05-03 02:18:22.078 +02:00 [INF] Executing endpoint 'Host.Controllers.AccountTypeController.GetAllAccountTypes (Host)'
+2025-05-03 02:18:22.079 +02:00 [INF] Route matched with {action = "GetAllAccountTypes", controller = "AccountType"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllAccountTypes() on controller Host.Controllers.AccountTypeController (Host).
+2025-05-03 02:18:22.082 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7246/api/Bank - null null
+2025-05-03 02:18:22.085 +02:00 [INF] CORS policy execution successful.
+2025-05-03 02:18:22.114 +02:00 [INF] Executing endpoint 'Host.Controllers.BankController.GetAllBanks (Host)'
+2025-05-03 02:18:22.114 +02:00 [INF] Executing action method Host.Controllers.AccountTypeController.GetAllAccountTypes (Host) - Validation state: "Valid"
+2025-05-03 02:18:22.115 +02:00 [INF] Route matched with {action = "GetAllBanks", controller = "Bank"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllBanks() on controller Host.Controllers.BankController (Host).
+2025-05-03 02:18:22.121 +02:00 [INF] Executed DbCommand (4ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."CreatedBy", a."DailyLimit", a."DateCreated", a."Description", a."IsDeleted", a."MaximumBalance", a."MinimumBalance", a."Name", a."OpeningBalance"
+FROM "AccountTypes" AS a
+2025-05-03 02:18:22.156 +02:00 [INF] Executing action method Host.Controllers.BankController.GetAllBanks (Host) - Validation state: "Valid"
+2025-05-03 02:18:22.157 +02:00 [INF] Executed action method Host.Controllers.AccountTypeController.GetAllAccountTypes (Host), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 40.9607ms.
+2025-05-03 02:18:22.165 +02:00 [INF] Executed DbCommand (5ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT b."Id", b."DateCreated", b."Location", b."LogoUrl", b."Name"
+FROM "Bank" AS b
+2025-05-03 02:18:22.166 +02:00 [INF] Executing OkObjectResult, writing value of type 'Application.Dto.Result`1[[System.Collections.Generic.ICollection`1[[Application.Dto.AccountTypeDto, Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-05-03 02:18:22.169 +02:00 [INF] Executed action method Host.Controllers.BankController.GetAllBanks (Host), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 10.8468ms.
+2025-05-03 02:18:22.172 +02:00 [INF] Executed action Host.Controllers.AccountTypeController.GetAllAccountTypes (Host) in 89.7383ms
+2025-05-03 02:18:22.174 +02:00 [INF] Executing OkObjectResult, writing value of type 'Application.Dto.Result`1[[System.Collections.Generic.ICollection`1[[Application.Dto.BankDto, Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-05-03 02:18:22.176 +02:00 [INF] Executed endpoint 'Host.Controllers.AccountTypeController.GetAllAccountTypes (Host)'
+2025-05-03 02:18:22.180 +02:00 [INF] Executed action Host.Controllers.BankController.GetAllBanks (Host) in 58.9506ms
+2025-05-03 02:18:22.182 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7246/api/AccountType - 200 null application/json; charset=utf-8 108.8988ms
+2025-05-03 02:18:22.183 +02:00 [INF] Executed endpoint 'Host.Controllers.BankController.GetAllBanks (Host)'
+2025-05-03 02:18:22.191 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7246/api/Bank - 200 null application/json; charset=utf-8 108.9546ms
+2025-05-03 02:18:23.157 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7246/api/AccountType - null null
+2025-05-03 02:18:23.161 +02:00 [INF] CORS policy execution successful.
+2025-05-03 02:18:23.162 +02:00 [INF] Executing endpoint 'Host.Controllers.AccountTypeController.GetAllAccountTypes (Host)'
+2025-05-03 02:18:23.164 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7246/api/Bank - null null
+2025-05-03 02:18:23.165 +02:00 [INF] Route matched with {action = "GetAllAccountTypes", controller = "AccountType"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllAccountTypes() on controller Host.Controllers.AccountTypeController (Host).
+2025-05-03 02:18:23.168 +02:00 [INF] CORS policy execution successful.
+2025-05-03 02:18:23.206 +02:00 [INF] Executing action method Host.Controllers.AccountTypeController.GetAllAccountTypes (Host) - Validation state: "Valid"
+2025-05-03 02:18:23.206 +02:00 [INF] Executing endpoint 'Host.Controllers.BankController.GetAllBanks (Host)'
+2025-05-03 02:18:23.209 +02:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."CreatedBy", a."DailyLimit", a."DateCreated", a."Description", a."IsDeleted", a."MaximumBalance", a."MinimumBalance", a."Name", a."OpeningBalance"
+FROM "AccountTypes" AS a
+2025-05-03 02:18:23.210 +02:00 [INF] Route matched with {action = "GetAllBanks", controller = "Bank"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllBanks() on controller Host.Controllers.BankController (Host).
+2025-05-03 02:18:23.214 +02:00 [INF] Executed action method Host.Controllers.AccountTypeController.GetAllAccountTypes (Host), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 5.6992ms.
+2025-05-03 02:18:23.246 +02:00 [INF] Executing action method Host.Controllers.BankController.GetAllBanks (Host) - Validation state: "Valid"
+2025-05-03 02:18:23.249 +02:00 [INF] Executing OkObjectResult, writing value of type 'Application.Dto.Result`1[[System.Collections.Generic.ICollection`1[[Application.Dto.AccountTypeDto, Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-05-03 02:18:23.253 +02:00 [INF] Executed action Host.Controllers.AccountTypeController.GetAllAccountTypes (Host) in 81.8621ms
+2025-05-03 02:18:23.255 +02:00 [INF] Executed DbCommand (3ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT b."Id", b."DateCreated", b."Location", b."LogoUrl", b."Name"
+FROM "Bank" AS b
+2025-05-03 02:18:23.266 +02:00 [INF] Executed endpoint 'Host.Controllers.AccountTypeController.GetAllAccountTypes (Host)'
+2025-05-03 02:18:23.277 +02:00 [INF] Executed action method Host.Controllers.BankController.GetAllBanks (Host), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 26.7367ms.
+2025-05-03 02:18:23.278 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7246/api/AccountType - 200 null application/json; charset=utf-8 121.1245ms
+2025-05-03 02:18:23.281 +02:00 [INF] Executing OkObjectResult, writing value of type 'Application.Dto.Result`1[[System.Collections.Generic.ICollection`1[[Application.Dto.BankDto, Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-05-03 02:18:23.290 +02:00 [INF] Executed action Host.Controllers.BankController.GetAllBanks (Host) in 73.4976ms
+2025-05-03 02:18:23.292 +02:00 [INF] Executed endpoint 'Host.Controllers.BankController.GetAllBanks (Host)'
+2025-05-03 02:18:23.294 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7246/api/Bank - 200 null application/json; charset=utf-8 130.0817ms
+2025-05-03 02:19:40.586 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7246/api/AccountType - null null
+2025-05-03 02:19:40.600 +02:00 [INF] CORS policy execution successful.
+2025-05-03 02:19:40.602 +02:00 [INF] Executing endpoint 'Host.Controllers.AccountTypeController.GetAllAccountTypes (Host)'
+2025-05-03 02:19:40.604 +02:00 [INF] Route matched with {action = "GetAllAccountTypes", controller = "AccountType"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllAccountTypes() on controller Host.Controllers.AccountTypeController (Host).
+2025-05-03 02:19:40.658 +02:00 [INF] Executing action method Host.Controllers.AccountTypeController.GetAllAccountTypes (Host) - Validation state: "Valid"
+2025-05-03 02:19:40.659 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7246/api/Bank - null null
+2025-05-03 02:19:40.680 +02:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."CreatedBy", a."DailyLimit", a."DateCreated", a."Description", a."IsDeleted", a."MaximumBalance", a."MinimumBalance", a."Name", a."OpeningBalance"
+FROM "AccountTypes" AS a
+2025-05-03 02:19:40.685 +02:00 [INF] CORS policy execution successful.
+2025-05-03 02:19:40.690 +02:00 [INF] Executed action method Host.Controllers.AccountTypeController.GetAllAccountTypes (Host), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 15.5874ms.
+2025-05-03 02:19:40.691 +02:00 [INF] Executing endpoint 'Host.Controllers.BankController.GetAllBanks (Host)'
+2025-05-03 02:19:40.695 +02:00 [INF] Executing OkObjectResult, writing value of type 'Application.Dto.Result`1[[System.Collections.Generic.ICollection`1[[Application.Dto.AccountTypeDto, Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-05-03 02:19:40.696 +02:00 [INF] Route matched with {action = "GetAllBanks", controller = "Bank"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllBanks() on controller Host.Controllers.BankController (Host).
+2025-05-03 02:19:40.699 +02:00 [INF] Executed action Host.Controllers.AccountTypeController.GetAllAccountTypes (Host) in 89.6223ms
+2025-05-03 02:19:40.768 +02:00 [INF] Executing action method Host.Controllers.BankController.GetAllBanks (Host) - Validation state: "Valid"
+2025-05-03 02:19:40.770 +02:00 [INF] Executed endpoint 'Host.Controllers.AccountTypeController.GetAllAccountTypes (Host)'
+2025-05-03 02:19:40.777 +02:00 [INF] Executed DbCommand (3ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT b."Id", b."DateCreated", b."Location", b."LogoUrl", b."Name"
+FROM "Bank" AS b
+2025-05-03 02:19:40.778 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7246/api/AccountType - 200 null application/json; charset=utf-8 192.1566ms
+2025-05-03 02:19:40.787 +02:00 [INF] Executed action method Host.Controllers.BankController.GetAllBanks (Host), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 12.7734ms.
+2025-05-03 02:19:40.830 +02:00 [INF] Executing OkObjectResult, writing value of type 'Application.Dto.Result`1[[System.Collections.Generic.ICollection`1[[Application.Dto.BankDto, Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-05-03 02:19:40.832 +02:00 [INF] Executed action Host.Controllers.BankController.GetAllBanks (Host) in 106.8348ms
+2025-05-03 02:19:40.833 +02:00 [INF] Executed endpoint 'Host.Controllers.BankController.GetAllBanks (Host)'
+2025-05-03 02:19:40.835 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7246/api/Bank - 200 null application/json; charset=utf-8 176.8703ms
+2025-05-03 02:19:49.549 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7246/api/AccountType - null null
+2025-05-03 02:19:49.553 +02:00 [INF] CORS policy execution successful.
+2025-05-03 02:19:49.554 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7246/api/Bank - null null
+2025-05-03 02:19:49.555 +02:00 [INF] Executing endpoint 'Host.Controllers.AccountTypeController.GetAllAccountTypes (Host)'
+2025-05-03 02:19:49.559 +02:00 [INF] CORS policy execution successful.
+2025-05-03 02:19:49.561 +02:00 [INF] Route matched with {action = "GetAllAccountTypes", controller = "AccountType"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllAccountTypes() on controller Host.Controllers.AccountTypeController (Host).
+2025-05-03 02:19:49.562 +02:00 [INF] Executing endpoint 'Host.Controllers.BankController.GetAllBanks (Host)'
+2025-05-03 02:19:49.574 +02:00 [INF] Route matched with {action = "GetAllBanks", controller = "Bank"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllBanks() on controller Host.Controllers.BankController (Host).
+2025-05-03 02:19:49.622 +02:00 [INF] Executing action method Host.Controllers.AccountTypeController.GetAllAccountTypes (Host) - Validation state: "Valid"
+2025-05-03 02:19:49.671 +02:00 [INF] Executing action method Host.Controllers.BankController.GetAllBanks (Host) - Validation state: "Valid"
+2025-05-03 02:19:49.677 +02:00 [INF] Executed DbCommand (4ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."CreatedBy", a."DailyLimit", a."DateCreated", a."Description", a."IsDeleted", a."MaximumBalance", a."MinimumBalance", a."Name", a."OpeningBalance"
+FROM "AccountTypes" AS a
+2025-05-03 02:19:49.678 +02:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT b."Id", b."DateCreated", b."Location", b."LogoUrl", b."Name"
+FROM "Bank" AS b
+2025-05-03 02:19:49.685 +02:00 [INF] Executed action method Host.Controllers.AccountTypeController.GetAllAccountTypes (Host), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 12.9732ms.
+2025-05-03 02:19:49.690 +02:00 [INF] Executed action method Host.Controllers.BankController.GetAllBanks (Host), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 13.399ms.
+2025-05-03 02:19:49.693 +02:00 [INF] Executing OkObjectResult, writing value of type 'Application.Dto.Result`1[[System.Collections.Generic.ICollection`1[[Application.Dto.AccountTypeDto, Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-05-03 02:19:49.696 +02:00 [INF] Executing OkObjectResult, writing value of type 'Application.Dto.Result`1[[System.Collections.Generic.ICollection`1[[Application.Dto.BankDto, Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-05-03 02:19:49.699 +02:00 [INF] Executed action Host.Controllers.AccountTypeController.GetAllAccountTypes (Host) in 133.7068ms
+2025-05-03 02:19:49.701 +02:00 [INF] Executed action Host.Controllers.BankController.GetAllBanks (Host) in 75.4801ms
+2025-05-03 02:19:49.703 +02:00 [INF] Executed endpoint 'Host.Controllers.AccountTypeController.GetAllAccountTypes (Host)'
+2025-05-03 02:19:49.706 +02:00 [INF] Executed endpoint 'Host.Controllers.BankController.GetAllBanks (Host)'
+2025-05-03 02:19:49.707 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7246/api/AccountType - 200 null application/json; charset=utf-8 158.4955ms
+2025-05-03 02:19:49.708 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7246/api/Bank - 200 null application/json; charset=utf-8 154.2893ms
+2025-05-03 02:20:01.141 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7246/api/AccountType - null null
+2025-05-03 02:20:01.147 +02:00 [INF] CORS policy execution successful.
+2025-05-03 02:20:01.152 +02:00 [INF] Executing endpoint 'Host.Controllers.AccountTypeController.GetAllAccountTypes (Host)'
+2025-05-03 02:20:01.155 +02:00 [INF] Route matched with {action = "GetAllAccountTypes", controller = "AccountType"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllAccountTypes() on controller Host.Controllers.AccountTypeController (Host).
+2025-05-03 02:20:01.206 +02:00 [INF] Executing action method Host.Controllers.AccountTypeController.GetAllAccountTypes (Host) - Validation state: "Valid"
+2025-05-03 02:20:01.207 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7246/api/Bank - null null
+2025-05-03 02:20:01.215 +02:00 [INF] Executed DbCommand (5ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."CreatedBy", a."DailyLimit", a."DateCreated", a."Description", a."IsDeleted", a."MaximumBalance", a."MinimumBalance", a."Name", a."OpeningBalance"
+FROM "AccountTypes" AS a
+2025-05-03 02:20:01.217 +02:00 [INF] CORS policy execution successful.
+2025-05-03 02:20:01.221 +02:00 [INF] Executed action method Host.Controllers.AccountTypeController.GetAllAccountTypes (Host), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 11.6004ms.
+2025-05-03 02:20:01.221 +02:00 [INF] Executing endpoint 'Host.Controllers.BankController.GetAllBanks (Host)'
+2025-05-03 02:20:01.223 +02:00 [INF] Executing OkObjectResult, writing value of type 'Application.Dto.Result`1[[System.Collections.Generic.ICollection`1[[Application.Dto.AccountTypeDto, Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-05-03 02:20:01.225 +02:00 [INF] Route matched with {action = "GetAllBanks", controller = "Bank"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllBanks() on controller Host.Controllers.BankController (Host).
+2025-05-03 02:20:01.227 +02:00 [INF] Executed action Host.Controllers.AccountTypeController.GetAllAccountTypes (Host) in 68.5528ms
+2025-05-03 02:20:01.276 +02:00 [INF] Executing action method Host.Controllers.BankController.GetAllBanks (Host) - Validation state: "Valid"
+2025-05-03 02:20:01.279 +02:00 [INF] Executed endpoint 'Host.Controllers.AccountTypeController.GetAllAccountTypes (Host)'
+2025-05-03 02:20:01.286 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7246/api/AccountType - 200 null application/json; charset=utf-8 145.283ms
+2025-05-03 02:20:01.287 +02:00 [INF] Executed DbCommand (6ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT b."Id", b."DateCreated", b."Location", b."LogoUrl", b."Name"
+FROM "Bank" AS b
+2025-05-03 02:20:01.295 +02:00 [INF] Executed action method Host.Controllers.BankController.GetAllBanks (Host), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 14.7236ms.
+2025-05-03 02:20:01.298 +02:00 [INF] Executing OkObjectResult, writing value of type 'Application.Dto.Result`1[[System.Collections.Generic.ICollection`1[[Application.Dto.BankDto, Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-05-03 02:20:01.300 +02:00 [INF] Executed action Host.Controllers.BankController.GetAllBanks (Host) in 69.3932ms
+2025-05-03 02:20:01.302 +02:00 [INF] Executed endpoint 'Host.Controllers.BankController.GetAllBanks (Host)'
+2025-05-03 02:20:01.303 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7246/api/Bank - 200 null application/json; charset=utf-8 96.1313ms
+2025-05-03 02:20:11.297 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7246/api/AccountType - null null
+2025-05-03 02:20:11.298 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7246/api/Bank - null null
+2025-05-03 02:20:11.303 +02:00 [INF] CORS policy execution successful.
+2025-05-03 02:20:11.308 +02:00 [INF] CORS policy execution successful.
+2025-05-03 02:20:11.310 +02:00 [INF] Executing endpoint 'Host.Controllers.AccountTypeController.GetAllAccountTypes (Host)'
+2025-05-03 02:20:11.314 +02:00 [INF] Route matched with {action = "GetAllAccountTypes", controller = "AccountType"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllAccountTypes() on controller Host.Controllers.AccountTypeController (Host).
+2025-05-03 02:20:11.312 +02:00 [INF] Executing endpoint 'Host.Controllers.BankController.GetAllBanks (Host)'
+2025-05-03 02:20:11.360 +02:00 [INF] Executing action method Host.Controllers.AccountTypeController.GetAllAccountTypes (Host) - Validation state: "Valid"
+2025-05-03 02:20:11.361 +02:00 [INF] Route matched with {action = "GetAllBanks", controller = "Bank"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllBanks() on controller Host.Controllers.BankController (Host).
+2025-05-03 02:20:11.369 +02:00 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."CreatedBy", a."DailyLimit", a."DateCreated", a."Description", a."IsDeleted", a."MaximumBalance", a."MinimumBalance", a."Name", a."OpeningBalance"
+FROM "AccountTypes" AS a
+2025-05-03 02:20:11.415 +02:00 [INF] Executing action method Host.Controllers.BankController.GetAllBanks (Host) - Validation state: "Valid"
+2025-05-03 02:20:11.419 +02:00 [INF] Executed action method Host.Controllers.AccountTypeController.GetAllAccountTypes (Host), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 55.8105ms.
+2025-05-03 02:20:11.422 +02:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT b."Id", b."DateCreated", b."Location", b."LogoUrl", b."Name"
+FROM "Bank" AS b
+2025-05-03 02:20:11.426 +02:00 [INF] Executing OkObjectResult, writing value of type 'Application.Dto.Result`1[[System.Collections.Generic.ICollection`1[[Application.Dto.AccountTypeDto, Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-05-03 02:20:11.429 +02:00 [INF] Executed action method Host.Controllers.BankController.GetAllBanks (Host), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 8.604ms.
+2025-05-03 02:20:11.431 +02:00 [INF] Executed action Host.Controllers.AccountTypeController.GetAllAccountTypes (Host) in 113.586ms
+2025-05-03 02:20:11.433 +02:00 [INF] Executing OkObjectResult, writing value of type 'Application.Dto.Result`1[[System.Collections.Generic.ICollection`1[[Application.Dto.BankDto, Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-05-03 02:20:11.435 +02:00 [INF] Executed endpoint 'Host.Controllers.AccountTypeController.GetAllAccountTypes (Host)'
+2025-05-03 02:20:11.439 +02:00 [INF] Executed action Host.Controllers.BankController.GetAllBanks (Host) in 70.3426ms
+2025-05-03 02:20:11.441 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7246/api/AccountType - 200 null application/json; charset=utf-8 143.7164ms
+2025-05-03 02:20:11.443 +02:00 [INF] Executed endpoint 'Host.Controllers.BankController.GetAllBanks (Host)'
+2025-05-03 02:20:11.453 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7246/api/Bank - 200 null application/json; charset=utf-8 154.2645ms
+2025-05-03 02:20:24.636 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7246/api/AccountType - null null
+2025-05-03 02:20:24.638 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7246/api/Bank - null null
+2025-05-03 02:20:24.642 +02:00 [INF] CORS policy execution successful.
+2025-05-03 02:20:24.648 +02:00 [INF] CORS policy execution successful.
+2025-05-03 02:20:24.649 +02:00 [INF] Executing endpoint 'Host.Controllers.AccountTypeController.GetAllAccountTypes (Host)'
+2025-05-03 02:20:24.650 +02:00 [INF] Executing endpoint 'Host.Controllers.BankController.GetAllBanks (Host)'
+2025-05-03 02:20:24.652 +02:00 [INF] Route matched with {action = "GetAllAccountTypes", controller = "AccountType"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllAccountTypes() on controller Host.Controllers.AccountTypeController (Host).
+2025-05-03 02:20:24.654 +02:00 [INF] Route matched with {action = "GetAllBanks", controller = "Bank"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllBanks() on controller Host.Controllers.BankController (Host).
+2025-05-03 02:20:24.700 +02:00 [INF] Executing action method Host.Controllers.AccountTypeController.GetAllAccountTypes (Host) - Validation state: "Valid"
+2025-05-03 02:20:24.744 +02:00 [INF] Executing action method Host.Controllers.BankController.GetAllBanks (Host) - Validation state: "Valid"
+2025-05-03 02:20:24.749 +02:00 [INF] Executed DbCommand (3ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."CreatedBy", a."DailyLimit", a."DateCreated", a."Description", a."IsDeleted", a."MaximumBalance", a."MinimumBalance", a."Name", a."OpeningBalance"
+FROM "AccountTypes" AS a
+2025-05-03 02:20:24.757 +02:00 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT b."Id", b."DateCreated", b."Location", b."LogoUrl", b."Name"
+FROM "Bank" AS b
+2025-05-03 02:20:24.763 +02:00 [INF] Executed action method Host.Controllers.AccountTypeController.GetAllAccountTypes (Host), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 17.7026ms.
+2025-05-03 02:20:24.772 +02:00 [INF] Executing OkObjectResult, writing value of type 'Application.Dto.Result`1[[System.Collections.Generic.ICollection`1[[Application.Dto.AccountTypeDto, Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-05-03 02:20:24.767 +02:00 [INF] Executed action method Host.Controllers.BankController.GetAllBanks (Host), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 14.0744ms.
+2025-05-03 02:20:24.775 +02:00 [INF] Executed action Host.Controllers.AccountTypeController.GetAllAccountTypes (Host) in 117.7607ms
+2025-05-03 02:20:24.778 +02:00 [INF] Executing OkObjectResult, writing value of type 'Application.Dto.Result`1[[System.Collections.Generic.ICollection`1[[Application.Dto.BankDto, Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-05-03 02:20:24.781 +02:00 [INF] Executed endpoint 'Host.Controllers.AccountTypeController.GetAllAccountTypes (Host)'
+2025-05-03 02:20:24.785 +02:00 [INF] Executed action Host.Controllers.BankController.GetAllBanks (Host) in 82.1125ms
+2025-05-03 02:20:24.787 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7246/api/AccountType - 200 null application/json; charset=utf-8 150.7176ms
+2025-05-03 02:20:24.789 +02:00 [INF] Executed endpoint 'Host.Controllers.BankController.GetAllBanks (Host)'
+2025-05-03 02:20:24.796 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7246/api/Bank - 200 null application/json; charset=utf-8 158.9313ms
+2025-05-03 02:20:28.493 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7246/api/AccountType - null null
+2025-05-03 02:20:28.498 +02:00 [INF] CORS policy execution successful.
+2025-05-03 02:20:28.499 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7246/api/Bank - null null
+2025-05-03 02:20:28.500 +02:00 [INF] Executing endpoint 'Host.Controllers.AccountTypeController.GetAllAccountTypes (Host)'
+2025-05-03 02:20:28.505 +02:00 [INF] CORS policy execution successful.
+2025-05-03 02:20:28.507 +02:00 [INF] Route matched with {action = "GetAllAccountTypes", controller = "AccountType"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllAccountTypes() on controller Host.Controllers.AccountTypeController (Host).
+2025-05-03 02:20:28.509 +02:00 [INF] Executing endpoint 'Host.Controllers.BankController.GetAllBanks (Host)'
+2025-05-03 02:20:28.565 +02:00 [INF] Route matched with {action = "GetAllBanks", controller = "Bank"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllBanks() on controller Host.Controllers.BankController (Host).
+2025-05-03 02:20:28.564 +02:00 [INF] Executing action method Host.Controllers.AccountTypeController.GetAllAccountTypes (Host) - Validation state: "Valid"
+2025-05-03 02:20:28.608 +02:00 [INF] Executing action method Host.Controllers.BankController.GetAllBanks (Host) - Validation state: "Valid"
+2025-05-03 02:20:28.612 +02:00 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."CreatedBy", a."DailyLimit", a."DateCreated", a."Description", a."IsDeleted", a."MaximumBalance", a."MinimumBalance", a."Name", a."OpeningBalance"
+FROM "AccountTypes" AS a
+2025-05-03 02:20:28.617 +02:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT b."Id", b."DateCreated", b."Location", b."LogoUrl", b."Name"
+FROM "Bank" AS b
+2025-05-03 02:20:28.624 +02:00 [INF] Executed action method Host.Controllers.AccountTypeController.GetAllAccountTypes (Host), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 14.4814ms.
+2025-05-03 02:20:28.630 +02:00 [INF] Executed action method Host.Controllers.BankController.GetAllBanks (Host), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 15.037ms.
+2025-05-03 02:20:28.634 +02:00 [INF] Executing OkObjectResult, writing value of type 'Application.Dto.Result`1[[System.Collections.Generic.ICollection`1[[Application.Dto.AccountTypeDto, Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-05-03 02:20:28.643 +02:00 [INF] Executed action Host.Controllers.AccountTypeController.GetAllAccountTypes (Host) in 130.9208ms
+2025-05-03 02:20:28.639 +02:00 [INF] Executing OkObjectResult, writing value of type 'Application.Dto.Result`1[[System.Collections.Generic.ICollection`1[[Application.Dto.BankDto, Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-05-03 02:20:28.646 +02:00 [INF] Executed endpoint 'Host.Controllers.AccountTypeController.GetAllAccountTypes (Host)'
+2025-05-03 02:20:28.650 +02:00 [INF] Executed action Host.Controllers.BankController.GetAllBanks (Host) in 79.6094ms
+2025-05-03 02:20:28.653 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7246/api/AccountType - 200 null application/json; charset=utf-8 160.0353ms
+2025-05-03 02:20:28.656 +02:00 [INF] Executed endpoint 'Host.Controllers.BankController.GetAllBanks (Host)'
+2025-05-03 02:20:28.667 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7246/api/Bank - 200 null application/json; charset=utf-8 167.7471ms
+2025-05-03 02:25:09.424 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7246/api/AccountType - null null
+2025-05-03 02:25:09.507 +02:00 [INF] CORS policy execution successful.
+2025-05-03 02:25:09.522 +02:00 [INF] Executing endpoint 'Host.Controllers.AccountTypeController.GetAllAccountTypes (Host)'
+2025-05-03 02:25:09.426 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7246/api/Bank - null null
+2025-05-03 02:25:09.523 +02:00 [INF] Route matched with {action = "GetAllAccountTypes", controller = "AccountType"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllAccountTypes() on controller Host.Controllers.AccountTypeController (Host).
+2025-05-03 02:25:09.525 +02:00 [INF] CORS policy execution successful.
+2025-05-03 02:25:09.598 +02:00 [INF] Executing action method Host.Controllers.AccountTypeController.GetAllAccountTypes (Host) - Validation state: "Valid"
+2025-05-03 02:25:09.601 +02:00 [INF] Executing endpoint 'Host.Controllers.BankController.GetAllBanks (Host)'
+2025-05-03 02:25:09.641 +02:00 [INF] Route matched with {action = "GetAllBanks", controller = "Bank"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllBanks() on controller Host.Controllers.BankController (Host).
+2025-05-03 02:25:09.690 +02:00 [INF] Executing action method Host.Controllers.BankController.GetAllBanks (Host) - Validation state: "Valid"
+2025-05-03 02:25:09.778 +02:00 [INF] Executed DbCommand (4ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."CreatedBy", a."DailyLimit", a."DateCreated", a."Description", a."IsDeleted", a."MaximumBalance", a."MinimumBalance", a."Name", a."OpeningBalance"
+FROM "AccountTypes" AS a
+2025-05-03 02:25:09.785 +02:00 [INF] Executed action method Host.Controllers.AccountTypeController.GetAllAccountTypes (Host), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 181.4525ms.
+2025-05-03 02:25:09.787 +02:00 [INF] Executing OkObjectResult, writing value of type 'Application.Dto.Result`1[[System.Collections.Generic.ICollection`1[[Application.Dto.AccountTypeDto, Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-05-03 02:25:09.789 +02:00 [INF] Executed action Host.Controllers.AccountTypeController.GetAllAccountTypes (Host) in 252.4286ms
+2025-05-03 02:25:09.791 +02:00 [INF] Executed endpoint 'Host.Controllers.AccountTypeController.GetAllAccountTypes (Host)'
+2025-05-03 02:25:09.793 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7246/api/AccountType - 200 null application/json; charset=utf-8 369.6647ms
+2025-05-03 02:25:09.936 +02:00 [INF] Executed DbCommand (4ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT b."Id", b."DateCreated", b."Location", b."LogoUrl", b."Name"
+FROM "Bank" AS b
+2025-05-03 02:25:09.940 +02:00 [INF] Executed action method Host.Controllers.BankController.GetAllBanks (Host), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 239.155ms.
+2025-05-03 02:25:09.942 +02:00 [INF] Executing OkObjectResult, writing value of type 'Application.Dto.Result`1[[System.Collections.Generic.ICollection`1[[Application.Dto.BankDto, Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-05-03 02:25:09.944 +02:00 [INF] Executed action Host.Controllers.BankController.GetAllBanks (Host) in 298.9785ms
+2025-05-03 02:25:09.950 +02:00 [INF] Executed endpoint 'Host.Controllers.BankController.GetAllBanks (Host)'
+2025-05-03 02:25:09.954 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7246/api/Bank - 200 null application/json; charset=utf-8 527.4038ms
+2025-05-03 02:25:19.823 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7246/api/AccountType - null null
+2025-05-03 02:25:19.828 +02:00 [INF] CORS policy execution successful.
+2025-05-03 02:25:19.830 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7246/api/Bank - null null
+2025-05-03 02:25:19.830 +02:00 [INF] Executing endpoint 'Host.Controllers.AccountTypeController.GetAllAccountTypes (Host)'
+2025-05-03 02:25:19.837 +02:00 [INF] Route matched with {action = "GetAllAccountTypes", controller = "AccountType"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllAccountTypes() on controller Host.Controllers.AccountTypeController (Host).
+2025-05-03 02:25:19.835 +02:00 [INF] CORS policy execution successful.
+2025-05-03 02:25:19.845 +02:00 [INF] Executing endpoint 'Host.Controllers.BankController.GetAllBanks (Host)'
+2025-05-03 02:25:19.890 +02:00 [INF] Executing action method Host.Controllers.AccountTypeController.GetAllAccountTypes (Host) - Validation state: "Valid"
+2025-05-03 02:25:19.892 +02:00 [INF] Route matched with {action = "GetAllBanks", controller = "Bank"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllBanks() on controller Host.Controllers.BankController (Host).
+2025-05-03 02:25:19.900 +02:00 [INF] Executed DbCommand (4ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."CreatedBy", a."DailyLimit", a."DateCreated", a."Description", a."IsDeleted", a."MaximumBalance", a."MinimumBalance", a."Name", a."OpeningBalance"
+FROM "AccountTypes" AS a
+2025-05-03 02:25:19.943 +02:00 [INF] Executing action method Host.Controllers.BankController.GetAllBanks (Host) - Validation state: "Valid"
+2025-05-03 02:25:19.946 +02:00 [INF] Executed action method Host.Controllers.AccountTypeController.GetAllAccountTypes (Host), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 50.5709ms.
+2025-05-03 02:25:19.951 +02:00 [INF] Executed DbCommand (3ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT b."Id", b."DateCreated", b."Location", b."LogoUrl", b."Name"
+FROM "Bank" AS b
+2025-05-03 02:25:19.968 +02:00 [INF] Executing OkObjectResult, writing value of type 'Application.Dto.Result`1[[System.Collections.Generic.ICollection`1[[Application.Dto.AccountTypeDto, Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-05-03 02:25:19.976 +02:00 [INF] Executed action method Host.Controllers.BankController.GetAllBanks (Host), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 28.5735ms.
+2025-05-03 02:25:19.979 +02:00 [INF] Executed action Host.Controllers.AccountTypeController.GetAllAccountTypes (Host) in 136.1454ms
+2025-05-03 02:25:19.982 +02:00 [INF] Executing OkObjectResult, writing value of type 'Application.Dto.Result`1[[System.Collections.Generic.ICollection`1[[Application.Dto.BankDto, Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-05-03 02:25:19.985 +02:00 [INF] Executed endpoint 'Host.Controllers.AccountTypeController.GetAllAccountTypes (Host)'
+2025-05-03 02:25:19.987 +02:00 [INF] Executed action Host.Controllers.BankController.GetAllBanks (Host) in 82.903ms
+2025-05-03 02:25:19.988 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7246/api/AccountType - 200 null application/json; charset=utf-8 165.3885ms
+2025-05-03 02:25:19.990 +02:00 [INF] Executed endpoint 'Host.Controllers.BankController.GetAllBanks (Host)'
+2025-05-03 02:25:19.999 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7246/api/Bank - 200 null application/json; charset=utf-8 169.3705ms
+2025-05-03 02:25:22.330 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7246/api/AccountType - null null
+2025-05-03 02:25:22.331 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7246/api/Bank - null null
+2025-05-03 02:25:22.336 +02:00 [INF] CORS policy execution successful.
+2025-05-03 02:25:22.341 +02:00 [INF] CORS policy execution successful.
+2025-05-03 02:25:22.342 +02:00 [INF] Executing endpoint 'Host.Controllers.AccountTypeController.GetAllAccountTypes (Host)'
+2025-05-03 02:25:22.346 +02:00 [INF] Route matched with {action = "GetAllAccountTypes", controller = "AccountType"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllAccountTypes() on controller Host.Controllers.AccountTypeController (Host).
+2025-05-03 02:25:22.343 +02:00 [INF] Executing endpoint 'Host.Controllers.BankController.GetAllBanks (Host)'
+2025-05-03 02:25:22.353 +02:00 [INF] Route matched with {action = "GetAllBanks", controller = "Bank"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllBanks() on controller Host.Controllers.BankController (Host).
+2025-05-03 02:25:22.402 +02:00 [INF] Executing action method Host.Controllers.AccountTypeController.GetAllAccountTypes (Host) - Validation state: "Valid"
+2025-05-03 02:25:22.441 +02:00 [INF] Executing action method Host.Controllers.BankController.GetAllBanks (Host) - Validation state: "Valid"
+2025-05-03 02:25:22.445 +02:00 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."CreatedBy", a."DailyLimit", a."DateCreated", a."Description", a."IsDeleted", a."MaximumBalance", a."MinimumBalance", a."Name", a."OpeningBalance"
+FROM "AccountTypes" AS a
+2025-05-03 02:25:22.450 +02:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT b."Id", b."DateCreated", b."Location", b."LogoUrl", b."Name"
+FROM "Bank" AS b
+2025-05-03 02:25:22.457 +02:00 [INF] Executed action method Host.Controllers.AccountTypeController.GetAllAccountTypes (Host), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 14.7274ms.
+2025-05-03 02:25:22.461 +02:00 [INF] Executed action method Host.Controllers.BankController.GetAllBanks (Host), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 12.9533ms.
+2025-05-03 02:25:22.466 +02:00 [INF] Executing OkObjectResult, writing value of type 'Application.Dto.Result`1[[System.Collections.Generic.ICollection`1[[Application.Dto.AccountTypeDto, Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-05-03 02:25:22.470 +02:00 [INF] Executing OkObjectResult, writing value of type 'Application.Dto.Result`1[[System.Collections.Generic.ICollection`1[[Application.Dto.BankDto, Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-05-03 02:25:22.473 +02:00 [INF] Executed action Host.Controllers.AccountTypeController.GetAllAccountTypes (Host) in 123.6121ms
+2025-05-03 02:25:22.477 +02:00 [INF] Executed action Host.Controllers.BankController.GetAllBanks (Host) in 72.011ms
+2025-05-03 02:25:22.480 +02:00 [INF] Executed endpoint 'Host.Controllers.AccountTypeController.GetAllAccountTypes (Host)'
+2025-05-03 02:25:22.483 +02:00 [INF] Executed endpoint 'Host.Controllers.BankController.GetAllBanks (Host)'
+2025-05-03 02:25:22.486 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7246/api/AccountType - 200 null application/json; charset=utf-8 155.9136ms
+2025-05-03 02:25:22.489 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7246/api/Bank - 200 null application/json; charset=utf-8 157.6155ms
+2025-05-03 02:25:29.624 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7246/api/AccountType - null null
+2025-05-03 02:25:29.636 +02:00 [INF] CORS policy execution successful.
+2025-05-03 02:25:29.643 +02:00 [INF] Executing endpoint 'Host.Controllers.AccountTypeController.GetAllAccountTypes (Host)'
+2025-05-03 02:25:29.647 +02:00 [INF] Route matched with {action = "GetAllAccountTypes", controller = "AccountType"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllAccountTypes() on controller Host.Controllers.AccountTypeController (Host).
+2025-05-03 02:25:29.707 +02:00 [INF] Executing action method Host.Controllers.AccountTypeController.GetAllAccountTypes (Host) - Validation state: "Valid"
+2025-05-03 02:25:29.707 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7246/api/Bank - null null
+2025-05-03 02:25:29.712 +02:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."CreatedBy", a."DailyLimit", a."DateCreated", a."Description", a."IsDeleted", a."MaximumBalance", a."MinimumBalance", a."Name", a."OpeningBalance"
+FROM "AccountTypes" AS a
+2025-05-03 02:25:29.719 +02:00 [INF] CORS policy execution successful.
+2025-05-03 02:25:29.723 +02:00 [INF] Executed action method Host.Controllers.AccountTypeController.GetAllAccountTypes (Host), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 12.5664ms.
+2025-05-03 02:25:29.724 +02:00 [INF] Executing endpoint 'Host.Controllers.BankController.GetAllBanks (Host)'
+2025-05-03 02:25:29.726 +02:00 [INF] Executing OkObjectResult, writing value of type 'Application.Dto.Result`1[[System.Collections.Generic.ICollection`1[[Application.Dto.AccountTypeDto, Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-05-03 02:25:29.728 +02:00 [INF] Route matched with {action = "GetAllBanks", controller = "Bank"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllBanks() on controller Host.Controllers.BankController (Host).
+2025-05-03 02:25:29.730 +02:00 [INF] Executed action Host.Controllers.AccountTypeController.GetAllAccountTypes (Host) in 79.0471ms
+2025-05-03 02:25:29.770 +02:00 [INF] Executing action method Host.Controllers.BankController.GetAllBanks (Host) - Validation state: "Valid"
+2025-05-03 02:25:29.771 +02:00 [INF] Executed endpoint 'Host.Controllers.AccountTypeController.GetAllAccountTypes (Host)'
+2025-05-03 02:25:29.775 +02:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT b."Id", b."DateCreated", b."Location", b."LogoUrl", b."Name"
+FROM "Bank" AS b
+2025-05-03 02:25:29.780 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7246/api/AccountType - 200 null application/json; charset=utf-8 155.3937ms
+2025-05-03 02:25:29.784 +02:00 [INF] Executed action method Host.Controllers.BankController.GetAllBanks (Host), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 11.1764ms.
+2025-05-03 02:25:29.792 +02:00 [INF] Executing OkObjectResult, writing value of type 'Application.Dto.Result`1[[System.Collections.Generic.ICollection`1[[Application.Dto.BankDto, Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-05-03 02:25:29.794 +02:00 [INF] Executed action Host.Controllers.BankController.GetAllBanks (Host) in 60.7228ms
+2025-05-03 02:25:29.798 +02:00 [INF] Executed endpoint 'Host.Controllers.BankController.GetAllBanks (Host)'
+2025-05-03 02:25:29.799 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7246/api/Bank - 200 null application/json; charset=utf-8 92.2272ms
+2025-05-03 02:26:51.223 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7246/api/AccountType - null null
+2025-05-03 02:26:51.248 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7246/api/Bank - null null
+2025-05-03 02:26:51.262 +02:00 [INF] CORS policy execution successful.
+2025-05-03 02:26:51.277 +02:00 [INF] CORS policy execution successful.
+2025-05-03 02:26:51.279 +02:00 [INF] Executing endpoint 'Host.Controllers.AccountTypeController.GetAllAccountTypes (Host)'
+2025-05-03 02:26:51.280 +02:00 [INF] Executing endpoint 'Host.Controllers.BankController.GetAllBanks (Host)'
+2025-05-03 02:26:51.282 +02:00 [INF] Route matched with {action = "GetAllAccountTypes", controller = "AccountType"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllAccountTypes() on controller Host.Controllers.AccountTypeController (Host).
+2025-05-03 02:26:51.283 +02:00 [INF] Route matched with {action = "GetAllBanks", controller = "Bank"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllBanks() on controller Host.Controllers.BankController (Host).
+2025-05-03 02:26:51.329 +02:00 [INF] Executing action method Host.Controllers.AccountTypeController.GetAllAccountTypes (Host) - Validation state: "Valid"
+2025-05-03 02:26:51.370 +02:00 [INF] Executing action method Host.Controllers.BankController.GetAllBanks (Host) - Validation state: "Valid"
+2025-05-03 02:26:51.378 +02:00 [INF] Executed DbCommand (4ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."CreatedBy", a."DailyLimit", a."DateCreated", a."Description", a."IsDeleted", a."MaximumBalance", a."MinimumBalance", a."Name", a."OpeningBalance"
+FROM "AccountTypes" AS a
+2025-05-03 02:26:51.380 +02:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT b."Id", b."DateCreated", b."Location", b."LogoUrl", b."Name"
+FROM "Bank" AS b
+2025-05-03 02:26:51.405 +02:00 [INF] Executed action method Host.Controllers.AccountTypeController.GetAllAccountTypes (Host), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 33.1979ms.
+2025-05-03 02:26:51.410 +02:00 [INF] Executed action method Host.Controllers.BankController.GetAllBanks (Host), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 34.1307ms.
+2025-05-03 02:26:51.413 +02:00 [INF] Executing OkObjectResult, writing value of type 'Application.Dto.Result`1[[System.Collections.Generic.ICollection`1[[Application.Dto.AccountTypeDto, Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-05-03 02:26:51.416 +02:00 [INF] Executing OkObjectResult, writing value of type 'Application.Dto.Result`1[[System.Collections.Generic.ICollection`1[[Application.Dto.BankDto, Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-05-03 02:26:51.423 +02:00 [INF] Executed action Host.Controllers.BankController.GetAllBanks (Host) in 92.9283ms
+2025-05-03 02:26:51.419 +02:00 [INF] Executed action Host.Controllers.AccountTypeController.GetAllAccountTypes (Host) in 133.3204ms
+2025-05-03 02:26:51.426 +02:00 [INF] Executed endpoint 'Host.Controllers.BankController.GetAllBanks (Host)'
+2025-05-03 02:26:51.428 +02:00 [INF] Executed endpoint 'Host.Controllers.AccountTypeController.GetAllAccountTypes (Host)'
+2025-05-03 02:26:51.431 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7246/api/Bank - 200 null application/json; charset=utf-8 183.1351ms
+2025-05-03 02:26:51.433 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7246/api/AccountType - 200 null application/json; charset=utf-8 211.2196ms
+2025-05-03 02:27:13.664 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7246/api/AccountType - null null
+2025-05-03 02:27:13.671 +02:00 [INF] CORS policy execution successful.
+2025-05-03 02:27:13.673 +02:00 [INF] Executing endpoint 'Host.Controllers.AccountTypeController.GetAllAccountTypes (Host)'
+2025-05-03 02:27:13.676 +02:00 [INF] Route matched with {action = "GetAllAccountTypes", controller = "AccountType"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllAccountTypes() on controller Host.Controllers.AccountTypeController (Host).
+2025-05-03 02:27:13.719 +02:00 [INF] Executing action method Host.Controllers.AccountTypeController.GetAllAccountTypes (Host) - Validation state: "Valid"
+2025-05-03 02:27:13.719 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7246/api/Bank - null null
+2025-05-03 02:27:13.747 +02:00 [INF] CORS policy execution successful.
+2025-05-03 02:27:13.748 +02:00 [INF] Executing endpoint 'Host.Controllers.BankController.GetAllBanks (Host)'
+2025-05-03 02:27:13.742 +02:00 [INF] Executed DbCommand (3ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."CreatedBy", a."DailyLimit", a."DateCreated", a."Description", a."IsDeleted", a."MaximumBalance", a."MinimumBalance", a."Name", a."OpeningBalance"
+FROM "AccountTypes" AS a
+2025-05-03 02:27:13.749 +02:00 [INF] Route matched with {action = "GetAllBanks", controller = "Bank"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllBanks() on controller Host.Controllers.BankController (Host).
+2025-05-03 02:27:13.753 +02:00 [INF] Executed action method Host.Controllers.AccountTypeController.GetAllAccountTypes (Host), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 14.3415ms.
+2025-05-03 02:27:13.789 +02:00 [INF] Executing action method Host.Controllers.BankController.GetAllBanks (Host) - Validation state: "Valid"
+2025-05-03 02:27:13.790 +02:00 [INF] Executing OkObjectResult, writing value of type 'Application.Dto.Result`1[[System.Collections.Generic.ICollection`1[[Application.Dto.AccountTypeDto, Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-05-03 02:27:13.795 +02:00 [INF] Executed action Host.Controllers.AccountTypeController.GetAllAccountTypes (Host) in 114.5659ms
+2025-05-03 02:27:13.795 +02:00 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT b."Id", b."DateCreated", b."Location", b."LogoUrl", b."Name"
+FROM "Bank" AS b
+2025-05-03 02:27:13.805 +02:00 [INF] Executed endpoint 'Host.Controllers.AccountTypeController.GetAllAccountTypes (Host)'
+2025-05-03 02:27:13.814 +02:00 [INF] Executed action method Host.Controllers.BankController.GetAllBanks (Host), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 22.9355ms.
+2025-05-03 02:27:13.815 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7246/api/AccountType - 200 null application/json; charset=utf-8 150.531ms
+2025-05-03 02:27:13.818 +02:00 [INF] Executing OkObjectResult, writing value of type 'Application.Dto.Result`1[[System.Collections.Generic.ICollection`1[[Application.Dto.BankDto, Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-05-03 02:27:13.824 +02:00 [INF] Executed action Host.Controllers.BankController.GetAllBanks (Host) in 68.6564ms
+2025-05-03 02:27:13.826 +02:00 [INF] Executed endpoint 'Host.Controllers.BankController.GetAllBanks (Host)'
+2025-05-03 02:27:13.827 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7246/api/Bank - 200 null application/json; charset=utf-8 107.9278ms
+2025-05-03 02:27:50.075 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7246/api/Bank - null null
+2025-05-03 02:27:50.075 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7246/api/AccountType - null null
+2025-05-03 02:27:50.100 +02:00 [INF] CORS policy execution successful.
+2025-05-03 02:27:50.103 +02:00 [INF] CORS policy execution successful.
+2025-05-03 02:27:50.107 +02:00 [INF] Executing endpoint 'Host.Controllers.AccountTypeController.GetAllAccountTypes (Host)'
+2025-05-03 02:27:50.105 +02:00 [INF] Executing endpoint 'Host.Controllers.BankController.GetAllBanks (Host)'
+2025-05-03 02:27:50.109 +02:00 [INF] Route matched with {action = "GetAllAccountTypes", controller = "AccountType"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllAccountTypes() on controller Host.Controllers.AccountTypeController (Host).
+2025-05-03 02:27:50.111 +02:00 [INF] Route matched with {action = "GetAllBanks", controller = "Bank"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllBanks() on controller Host.Controllers.BankController (Host).
+2025-05-03 02:27:50.160 +02:00 [INF] Executing action method Host.Controllers.AccountTypeController.GetAllAccountTypes (Host) - Validation state: "Valid"
+2025-05-03 02:27:50.198 +02:00 [INF] Executing action method Host.Controllers.BankController.GetAllBanks (Host) - Validation state: "Valid"
+2025-05-03 02:27:50.200 +02:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."CreatedBy", a."DailyLimit", a."DateCreated", a."Description", a."IsDeleted", a."MaximumBalance", a."MinimumBalance", a."Name", a."OpeningBalance"
+FROM "AccountTypes" AS a
+2025-05-03 02:27:50.206 +02:00 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT b."Id", b."DateCreated", b."Location", b."LogoUrl", b."Name"
+FROM "Bank" AS b
+2025-05-03 02:27:50.211 +02:00 [INF] Executed action method Host.Controllers.AccountTypeController.GetAllAccountTypes (Host), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 12.0087ms.
+2025-05-03 02:27:50.215 +02:00 [INF] Executed action method Host.Controllers.BankController.GetAllBanks (Host), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 13.0909ms.
+2025-05-03 02:27:50.218 +02:00 [INF] Executing OkObjectResult, writing value of type 'Application.Dto.Result`1[[System.Collections.Generic.ICollection`1[[Application.Dto.AccountTypeDto, Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-05-03 02:27:50.221 +02:00 [INF] Executing OkObjectResult, writing value of type 'Application.Dto.Result`1[[System.Collections.Generic.ICollection`1[[Application.Dto.BankDto, Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-05-03 02:27:50.224 +02:00 [INF] Executed action Host.Controllers.AccountTypeController.GetAllAccountTypes (Host) in 108.4051ms
+2025-05-03 02:27:50.228 +02:00 [INF] Executed action Host.Controllers.BankController.GetAllBanks (Host) in 64.8993ms
+2025-05-03 02:27:50.243 +02:00 [INF] Executed endpoint 'Host.Controllers.AccountTypeController.GetAllAccountTypes (Host)'
+2025-05-03 02:27:50.253 +02:00 [INF] Executed endpoint 'Host.Controllers.BankController.GetAllBanks (Host)'
+2025-05-03 02:27:50.256 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7246/api/AccountType - 200 null application/json; charset=utf-8 181.0567ms
+2025-05-03 02:27:50.258 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7246/api/Bank - 200 null application/json; charset=utf-8 183.6528ms
+2025-05-03 02:27:52.010 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7246/api/AccountType - null null
+2025-05-03 02:27:52.012 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7246/api/Bank - null null
+2025-05-03 02:27:52.015 +02:00 [INF] CORS policy execution successful.
+2025-05-03 02:27:52.019 +02:00 [INF] CORS policy execution successful.
+2025-05-03 02:27:52.020 +02:00 [INF] Executing endpoint 'Host.Controllers.AccountTypeController.GetAllAccountTypes (Host)'
+2025-05-03 02:27:52.022 +02:00 [INF] Executing endpoint 'Host.Controllers.BankController.GetAllBanks (Host)'
+2025-05-03 02:27:52.024 +02:00 [INF] Route matched with {action = "GetAllAccountTypes", controller = "AccountType"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllAccountTypes() on controller Host.Controllers.AccountTypeController (Host).
+2025-05-03 02:27:52.026 +02:00 [INF] Route matched with {action = "GetAllBanks", controller = "Bank"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllBanks() on controller Host.Controllers.BankController (Host).
+2025-05-03 02:27:52.078 +02:00 [INF] Executing action method Host.Controllers.AccountTypeController.GetAllAccountTypes (Host) - Validation state: "Valid"
+2025-05-03 02:27:52.121 +02:00 [INF] Executing action method Host.Controllers.BankController.GetAllBanks (Host) - Validation state: "Valid"
+2025-05-03 02:27:52.124 +02:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."CreatedBy", a."DailyLimit", a."DateCreated", a."Description", a."IsDeleted", a."MaximumBalance", a."MinimumBalance", a."Name", a."OpeningBalance"
+FROM "AccountTypes" AS a
+2025-05-03 02:27:52.137 +02:00 [INF] Executed action method Host.Controllers.AccountTypeController.GetAllAccountTypes (Host), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 14.7217ms.
+2025-05-03 02:27:52.130 +02:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT b."Id", b."DateCreated", b."Location", b."LogoUrl", b."Name"
+FROM "Bank" AS b
+2025-05-03 02:27:52.140 +02:00 [INF] Executing OkObjectResult, writing value of type 'Application.Dto.Result`1[[System.Collections.Generic.ICollection`1[[Application.Dto.AccountTypeDto, Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-05-03 02:27:52.145 +02:00 [INF] Executed action method Host.Controllers.BankController.GetAllBanks (Host), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 17.7416ms.
+2025-05-03 02:27:52.151 +02:00 [INF] Executing OkObjectResult, writing value of type 'Application.Dto.Result`1[[System.Collections.Generic.ICollection`1[[Application.Dto.BankDto, Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-05-03 02:27:52.156 +02:00 [INF] Executed action Host.Controllers.BankController.GetAllBanks (Host) in 75.2631ms
+2025-05-03 02:27:52.148 +02:00 [INF] Executed action Host.Controllers.AccountTypeController.GetAllAccountTypes (Host) in 118.6257ms
+2025-05-03 02:27:52.157 +02:00 [INF] Executed endpoint 'Host.Controllers.BankController.GetAllBanks (Host)'
+2025-05-03 02:27:52.159 +02:00 [INF] Executed endpoint 'Host.Controllers.AccountTypeController.GetAllAccountTypes (Host)'
+2025-05-03 02:27:52.160 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7246/api/Bank - 200 null application/json; charset=utf-8 148.8908ms
+2025-05-03 02:27:52.161 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7246/api/AccountType - 200 null application/json; charset=utf-8 151.6244ms
+2025-05-03 02:27:54.217 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7246/api/AccountType - null null
+2025-05-03 02:27:54.220 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7246/api/Bank - null null
+2025-05-03 02:27:54.225 +02:00 [INF] CORS policy execution successful.
+2025-05-03 02:27:54.229 +02:00 [INF] CORS policy execution successful.
+2025-05-03 02:27:54.230 +02:00 [INF] Executing endpoint 'Host.Controllers.AccountTypeController.GetAllAccountTypes (Host)'
+2025-05-03 02:27:54.232 +02:00 [INF] Executing endpoint 'Host.Controllers.BankController.GetAllBanks (Host)'
+2025-05-03 02:27:54.234 +02:00 [INF] Route matched with {action = "GetAllAccountTypes", controller = "AccountType"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllAccountTypes() on controller Host.Controllers.AccountTypeController (Host).
+2025-05-03 02:27:54.238 +02:00 [INF] Route matched with {action = "GetAllBanks", controller = "Bank"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllBanks() on controller Host.Controllers.BankController (Host).
+2025-05-03 02:27:54.290 +02:00 [INF] Executing action method Host.Controllers.AccountTypeController.GetAllAccountTypes (Host) - Validation state: "Valid"
+2025-05-03 02:27:54.328 +02:00 [INF] Executing action method Host.Controllers.BankController.GetAllBanks (Host) - Validation state: "Valid"
+2025-05-03 02:27:54.332 +02:00 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id", a."CreatedBy", a."DailyLimit", a."DateCreated", a."Description", a."IsDeleted", a."MaximumBalance", a."MinimumBalance", a."Name", a."OpeningBalance"
+FROM "AccountTypes" AS a
+2025-05-03 02:27:54.336 +02:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT b."Id", b."DateCreated", b."Location", b."LogoUrl", b."Name"
+FROM "Bank" AS b
+2025-05-03 02:27:54.341 +02:00 [INF] Executed action method Host.Controllers.AccountTypeController.GetAllAccountTypes (Host), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 11.4252ms.
+2025-05-03 02:27:54.347 +02:00 [INF] Executed action method Host.Controllers.BankController.GetAllBanks (Host), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 12.9612ms.
+2025-05-03 02:27:54.351 +02:00 [INF] Executing OkObjectResult, writing value of type 'Application.Dto.Result`1[[System.Collections.Generic.ICollection`1[[Application.Dto.AccountTypeDto, Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-05-03 02:27:54.354 +02:00 [INF] Executing OkObjectResult, writing value of type 'Application.Dto.Result`1[[System.Collections.Generic.ICollection`1[[Application.Dto.BankDto, Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-05-03 02:27:54.357 +02:00 [INF] Executed action Host.Controllers.AccountTypeController.GetAllAccountTypes (Host) in 112.8739ms
+2025-05-03 02:27:54.361 +02:00 [INF] Executed action Host.Controllers.BankController.GetAllBanks (Host) in 67.3587ms
+2025-05-03 02:27:54.364 +02:00 [INF] Executed endpoint 'Host.Controllers.AccountTypeController.GetAllAccountTypes (Host)'
+2025-05-03 02:27:54.366 +02:00 [INF] Executed endpoint 'Host.Controllers.BankController.GetAllBanks (Host)'
+2025-05-03 02:27:54.368 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7246/api/AccountType - 200 null application/json; charset=utf-8 150.6569ms
+2025-05-03 02:27:54.370 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7246/api/Bank - 200 null application/json; charset=utf-8 150.0929ms

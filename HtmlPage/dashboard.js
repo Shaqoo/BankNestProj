@@ -1,0 +1,1 @@
+document.getElementById('DisplayEmail').textContent = localStorage.getItem('email');

@@ -1,0 +1,76 @@
+*{
+    margin: 0;
+    border: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: whitesmoke;
+    height: 100vh;
+    margin: 0;
+    padding: 50px 80px 50px 80px;
+    display: flex;  
+    overflow: hidden;
+}
+#inner1{
+    width: 100%;
+    flex: 0 0 20%;
+    background-color: rgb(43, 112, 241);
+    display: flex;
+    flex-direction: column;
+}
+#inner11{
+  flex: 0 0 7%;  
+  color: azure;
+  display: flex;
+}
+#imag{
+    width: 30px;
+    margin-top: 10px;
+    margin-left: 10px;
+    border-radius: 20px;
+    margin-right: 10px;
+}
+#text{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    
+} 
+#inner12{
+  flex: 0 0 25%;
+  color: white;
+  margin-top: 10px;
+  margin-right: 10px; 
+  margin-left: 10px;
+}
+ 
+#button{
+    margin-right: 10px; 
+    margin-left: 40px;
+    background-color: rgb(43, 112, 241);
+    color: beige;
+}
+.grow-btn:hover{
+    background-color: rgb(43, 112, 241);
+    transform: scale(1.1);
+}
+#inner13{
+    flex: 0 0 25%;
+    color: white;
+    margin-top: 10px;
+    margin-right: 10px; 
+    margin-left: 10px; 
+}
+#inner14{
+    flex:  0 0 8%;
+}
+#inner15{
+  flex: 0 0 20%;
+  color: white;
+  margin-top: 10px;
+  margin-right: 10px; 
+  margin-left: 10px; 
+} 
+#inner2{
+    width: 100%;
+    flex: 0 0 80%;
+    background-color: white;
+}

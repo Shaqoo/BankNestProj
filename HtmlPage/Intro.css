@@ -1,0 +1,38 @@
+*{
+    margin: 0;
+    border:  0;
+    box-sizing: border-box;
+}
+body{
+    height: 100vh;
+    padding:  5px;
+    display: flex;
+    background-color: black;
+    border: solid black;
+    border-radius: 10px;
+}
+#background{
+    width: 100%;
+    background-image: url('real.avif') ;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed; 
+    display: flex;
+    flex-direction: column;
+    padding: 25px 500px 2px 550px; 
+}
+.logo {
+    width: 150px;  
+    height: auto;
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    border-radius: 100px;
+  }
+#login{
+    flex: 0 0 5%;
+    background-color: black;
+    border-radius: 50px;
+}
+ 
