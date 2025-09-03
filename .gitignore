@@ -4,3 +4,4 @@
 
 /.vs/BankNestApp/FileContentIndex
 appsettings.json
+appsettings.Development.json

@@ -1,0 +1,27 @@
+2025-06-07 22:17:05.680 +01:00 [INF] User profile is available. Using 'C:\Users\ADMIN\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-06-07 22:17:07.239 +01:00 [INF] Running loan penalty service...
+2025-06-07 22:17:10.705 +01:00 [INF] Executed DbCommand (71ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT l."Id", l."AccountId", l."Amount", l."DateCreated", l."EndDate", l."InterestRate", l."PenaltyAmount", l."StartDate", l."Status", l."TermInMonths", l."TotalAmountWithInterest", l1."Id", l1."LoanId", l1."RemainingBalance", l1."RepaymentAmount", l1."RepaymentDate"
+FROM "Loans" AS l
+LEFT JOIN "LoanRepayments" AS l1 ON l."Id" = l1."LoanId"
+WHERE l."Status" = 1 AND l."EndDate" < now() AND l."TotalAmountWithInterest" > (
+    SELECT COALESCE(sum(l0."RepaymentAmount"), 0.0)
+    FROM "LoanRepayments" AS l0
+    WHERE l."Id" = l0."LoanId")
+ORDER BY l."Id"
+2025-06-07 22:17:10.822 +01:00 [INF] Loan penalty service completed.
+2025-06-07 22:17:10.849 +01:00 [INF] Now listening on: https://localhost:7246
+2025-06-07 22:17:10.851 +01:00 [INF] Now listening on: http://localhost:5025
+2025-06-07 22:17:11.107 +01:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-06-07 22:17:11.120 +01:00 [INF] Hosting environment: Development
+2025-06-07 22:17:11.124 +01:00 [INF] Content root path: C:\Users\ADMIN\OneDrive\Desktop\New folder (2)\BankNestApp\Host
+2025-06-07 22:17:13.305 +01:00 [INF] Request starting HTTP/2 GET https://localhost:7246/_vs/browserLink - null null
+2025-06-07 22:17:13.305 +01:00 [INF] Request starting HTTP/2 GET https://localhost:7246/_framework/aspnetcore-browser-refresh.js - null null
+2025-06-07 22:17:13.357 +01:00 [INF] Request finished HTTP/2 GET https://localhost:7246/_framework/aspnetcore-browser-refresh.js - 200 13744 application/javascript; charset=utf-8 69.3474ms
+2025-06-07 22:17:13.582 +01:00 [INF] Request finished HTTP/2 GET https://localhost:7246/_vs/browserLink - 200 null text/javascript; charset=UTF-8 296.1922ms
+2025-06-07 22:17:13.717 +01:00 [INF] Request starting HTTP/2 GET https://localhost:7246/swagger/v1/swagger.json - null null
+2025-06-07 22:17:14.105 +01:00 [INF] Request finished HTTP/2 GET https://localhost:7246/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 388.5028ms
+2025-06-07 22:19:28.374 +01:00 [INF] Request starting HTTP/2 OPTIONS https://localhost:7246/api/User - null null
+2025-06-07 22:19:28.405 +01:00 [INF] CORS policy execution failed.
+2025-06-07 22:19:28.409 +01:00 [INF] Request origin http://127.0.0.1:5501 does not have permission to access the resource.
+2025-06-07 22:19:28.412 +01:00 [INF] Request finished HTTP/2 OPTIONS https://localhost:7246/api/User - 204 null null 38.2067ms
